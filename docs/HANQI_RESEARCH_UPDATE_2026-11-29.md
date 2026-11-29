@@ -84,11 +84,11 @@ archive layout, event ordering, instructions and question wording together; a
 separately frozen study could cross those components to localize the failure.
 Refitting or prompt changes on this bank cannot make it fresh confirmation.
 
-CREATE would enable a matched BF16 precision check: the local 16 GB GPU cannot
-hold an 8B model's roughly 16 GB of BF16 weights plus inference state. A shared
-40 GB A100 can accommodate the intended comparison. This is a proposed numerical
-robustness check, with profiling before allocation, not evidence of novelty or
-a completed replication. See the [existing CREATE plan](CREATE_ADAPTATION_REPLICATION_PLAN_V1.md).
+CREATE would enable a matched BF16 precision check: the local 16 GB GPU leaves
+little headroom for an 8B model's BF16 weights, runtime and activations. A shared
+40 GB A100 provides room for the planned capture, subject to profiling. This is
+a proposed numerical robustness check, not evidence of novelty or a completed
+replication. See the [existing CREATE plan](CREATE_ADAPTATION_REPLICATION_PLAN_V1.md).
 
 [Complete evidence and replay](results/transport-2026-11-29/README.md) ·
 [Vector figure](results/transport-2026-11-29/report/transport.pdf) ·
