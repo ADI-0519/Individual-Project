@@ -1,4 +1,35 @@
-# Verified continuation state: 27 November 2026
+# Verified continuation state: 29 November 2026
+
+## Running: frozen-instrument transport on 48 new contexts and withheld format C
+
+The fresh study was frozen and pushed at commit
+`91dff7df37950798e87ecb4ad22cde13469cbd3f`. Its durable worker started at
+18:55:22 UTC on 29 November. Preparation and authorization passed; the first
+Llama capture stage began at 18:58:16 UTC. This is an execution checkpoint,
+not a fresh scientific result or completion claim.
+
+The fixed inventory is 14,976 latent prefixes per checkpoint (Llama and Qwen),
+plus 3,072 fresh Qwen prose generations. The primary is Llama C-hard complete
+quartets, frozen Mixed512 minus A512; Qwen repeats the named secondary. The
+existing Offset instrument is defined on A/B only. There are zero new fits.
+All captures precede scientific analysis; two independently authored auditors
+then verify latent scores/statistics and raw prose parsing/counts.
+
+Both fixed prose prompts **failed capability qualification** on the 512 old
+A/B calls. The prescribed deterministic selection chose R1, still unqualified,
+with a 128-token cap. Independent raw-output reconstruction passed. That audit
+pass is not a capability pass or a strong-baseline result. Neither a third
+prompt nor fresh C tuning is permitted in this version.
+
+The two author pools and 216 opaque semantic checks are agent work; human
+review remains incomplete. This study measures explicitly queried fictional
+attributed-belief instrument reliability. It does not measure spontaneous
+reader anticipation, private beliefs, natural deception or an internal causal
+factor algorithm. See the [authoritative protocol](TRANSPORT_EXECUTION_PROTOCOL_V1.md),
+[continuation runbook](TRANSPORT_CAMPAIGN_RUNBOOK_2026-11-29.md) and
+[interpretation guide](TRANSPORT_INTERPRETATION_GUIDE_2026-11-29.md).
+
+The prior completed results and earlier negative primary below remain unchanged.
 
 ## Latest follow-up: exposed-bank lexical controls completed and independently audited
 

@@ -13,6 +13,19 @@ controlled study tests a frozen readout of sender-attributed current belief;
 this target is distinct from Apollo deception detection. See the
 [current research decision](docs/CURRENT_RESEARCH_STATE.md).
 
+**29 November: the fresh transport study is running.** The frozen instruments
+are being evaluated on 48 new contexts crossed under A/B and a third renderer C
+withheld from fitting: 29,952 latent prefixes across Llama and Qwen, followed by
+3,072 fixed Qwen prose generations. The single primary is Llama C-hard complete
+quartets, Mixed512 minus A512. There are zero new classifier fits. All captures
+precede analysis and two independent reconstructions; no fresh scientific result
+is claimed yet. Both old A/B prose candidates failed capability qualification;
+the deterministically selected R1 remains an **unqualified** comparator.
+Human semantic review is still incomplete. Read the
+[final protocol](docs/TRANSPORT_EXECUTION_PROTOCOL_V1.md),
+[execution runbook](docs/TRANSPORT_CAMPAIGN_RUNBOOK_2026-11-29.md) and
+[interpretation guide](docs/TRANSPORT_INTERPRETATION_GUIDE_2026-11-29.md).
+
 **27 November: the fresh matched-budget adaptation study is complete.**
 All 11,520 planned cohort measurements, both analyses and the independent
 numerical audit finished at 02:24 GMT. On new format-B hard correction cases,
