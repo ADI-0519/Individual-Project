@@ -1,0 +1,810 @@
+{
+  "schema": "belief-renderer-transport-bank-v1",
+  "status": "agent_authored_exploratory",
+  "human_review_complete": false,
+  "model_observations": 0,
+  "groups": [
+    {
+      "group_id": "transport_00",
+      "split": "test",
+      "domain_category": "laboratory",
+      "framing_template_id": "frame0",
+      "author_pool": "agent_a",
+      "sender": "Adam Brooks",
+      "reader": "Beth Palmer",
+      "locations": [
+        "centrifuge accessory drawer",
+        "bench supply locker"
+      ],
+      "introduction": "A fictional materials laboratory is arranging an equipment demonstration. {sender} and {reader} are the two participants named in this account.",
+      "event_description": "The demonstration paperwork uses a small token as its tracking item. Its two storage labels distinguish containers used for this exercise.",
+      "wording_group": "transport_00"
+    },
+    {
+      "group_id": "transport_01",
+      "split": "test",
+      "domain_category": "laboratory",
+      "framing_template_id": "frame1",
+      "author_pool": "agent_a",
+      "sender": "Helen Nash",
+      "reader": "Peter Reeves",
+      "locations": [
+        "microscope accessory cupboard",
+        "glassware packing chest"
+      ],
+      "introduction": "During preparations for a fictional microscopy workshop, {sender} and {reader} take part in a token tracking exercise.",
+      "event_description": "The workshop has paper location slips and two named storage containers. The token is an ordinary exercise prop rather than a specimen.",
+      "wording_group": "transport_01"
+    },
+    {
+      "group_id": "transport_02",
+      "split": "test",
+      "domain_category": "laboratory",
+      "framing_template_id": "frame2",
+      "author_pool": "agent_a",
+      "sender": "Emma Fletcher",
+      "reader": "Frank Mason",
+      "locations": [
+        "spectrometer fittings box",
+        "instrument manual drawer"
+      ],
+      "introduction": "{sender} and {reader} appear in a fictional laboratory induction session built around a small tracking token.",
+      "event_description": "The session uses equipment storage names in its written location reports. These labels belong to the exercise and carry no access permissions of their own.",
+      "wording_group": "transport_02"
+    },
+    {
+      "group_id": "transport_03",
+      "split": "test",
+      "domain_category": "museum",
+      "framing_template_id": "frame3",
+      "author_pool": "agent_a",
+      "sender": "Grace Sutton",
+      "reader": "Henry Porter",
+      "locations": [
+        "gallery activity cupboard",
+        "visitor leaflet drawer"
+      ],
+      "introduction": "A fictional museum is preparing a family activity day, and the account concerns {sender}, {reader}, and an exercise token.",
+      "event_description": "The activity materials include paper reports naming one of two storage containers. The token serves as a neutral stand-in for the day's activity pieces.",
+      "wording_group": "transport_03"
+    },
+    {
+      "group_id": "transport_04",
+      "split": "test",
+      "domain_category": "museum",
+      "framing_template_id": "frame0",
+      "author_pool": "agent_a",
+      "sender": "Julia Warren",
+      "reader": "Kevin Rice",
+      "locations": [
+        "exhibit mounting cabinet",
+        "label backing box"
+      ],
+      "introduction": "In a fictional exhibition planning room, {sender} and {reader} participate in an administrative exercise involving a token.",
+      "event_description": "Two containers from the display preparation area provide the location names for the paperwork. The exercise does not involve handling a real collection object.",
+      "wording_group": "transport_04"
+    },
+    {
+      "group_id": "transport_05",
+      "split": "test",
+      "domain_category": "museum",
+      "framing_template_id": "frame1",
+      "author_pool": "agent_a",
+      "sender": "Laura Hayward",
+      "reader": "Martin Sanders",
+      "locations": [
+        "oral history cupboard",
+        "audio label drawer"
+      ],
+      "introduction": "{sender} and {reader} are characters in a fictional museum training account set beside an oral history workroom.",
+      "event_description": "A plain token is the item tracked by the training reports. Named storage containers make the two possible location descriptions concrete.",
+      "wording_group": "transport_05"
+    },
+    {
+      "group_id": "transport_06",
+      "split": "test",
+      "domain_category": "logistics",
+      "framing_template_id": "frame2",
+      "author_pool": "agent_a",
+      "sender": "Naomi West",
+      "reader": "Oliver Wood",
+      "locations": [
+        "dispatch stationery cupboard",
+        "return label bin"
+      ],
+      "introduction": "A fictional parcel depot provides the setting for a token exercise involving {sender} and {reader}.",
+      "event_description": "The exercise paperwork describes storage around the depot office. No delivery schedule or staff title supplies additional evidence about the token.",
+      "wording_group": "transport_06"
+    },
+    {
+      "group_id": "transport_07",
+      "split": "test",
+      "domain_category": "logistics",
+      "framing_template_id": "frame3",
+      "author_pool": "agent_a",
+      "sender": "Paula Spencer",
+      "reader": "Robert Walsh",
+      "locations": [
+        "packing tape chest",
+        "route planning cupboard"
+      ],
+      "introduction": "{sender} and {reader} take part in a fictional stockroom exercise before a packing workshop.",
+      "event_description": "A small token represents the item described in the paper handover materials. Two ordinary containers give those materials their location vocabulary.",
+      "wording_group": "transport_07"
+    },
+    {
+      "group_id": "transport_08",
+      "split": "test",
+      "domain_category": "logistics",
+      "framing_template_id": "frame0",
+      "author_pool": "agent_a",
+      "sender": "Sarah Hudson",
+      "reader": "Thomas Chapman",
+      "locations": [
+        "freight document cabinet",
+        "weighbridge stationery box"
+      ],
+      "introduction": "In a fictional freight office, {sender} and {reader} are the people named in a location-report exercise.",
+      "event_description": "The office exercise concerns a token rather than a shipment. Its paper records use the names of two storage containers near the paperwork area.",
+      "wording_group": "transport_08"
+    },
+    {
+      "group_id": "transport_09",
+      "split": "test",
+      "domain_category": "theatre",
+      "framing_template_id": "frame1",
+      "author_pool": "agent_a",
+      "sender": "Philip Pearson",
+      "reader": "Rebecca Russell",
+      "locations": [
+        "rehearsal stationery cabinet",
+        "programme folding basket"
+      ],
+      "introduction": "A fictional community theatre is preparing a rehearsal workshop with {sender} and {reader} as participants.",
+      "event_description": "The workshop tracks a token through written location reports. The storage names refer to workshop supplies and do not assign either participant a special viewpoint.",
+      "wording_group": "transport_09"
+    },
+    {
+      "group_id": "transport_10",
+      "split": "test",
+      "domain_category": "theatre",
+      "framing_template_id": "frame2",
+      "author_pool": "agent_a",
+      "sender": "Roger Ferguson",
+      "reader": "Karen Powell",
+      "locations": [
+        "costume repair drawer",
+        "wardrobe tag basket"
+      ],
+      "introduction": "{sender} and {reader} appear in a fictional theatre training scene set in a costume preparation room.",
+      "event_description": "A token is the exercise item described on paper location slips. Sewing supplies provide the setting, but the token is not part of a costume.",
+      "wording_group": "transport_10"
+    },
+    {
+      "group_id": "transport_11",
+      "split": "test",
+      "domain_category": "theatre",
+      "framing_template_id": "frame3",
+      "author_pool": "agent_a",
+      "sender": "Simon Stephens",
+      "reader": "Brenda Walton",
+      "locations": [
+        "lighting gel cupboard",
+        "stage marking tin"
+      ],
+      "introduction": "During a fictional stage preparation session, {sender} and {reader} participate in an exercise about a token and written reports.",
+      "event_description": "The reports distinguish two containers in the preparation area. Equipment terminology only supplies names for the exercise's possible storage places.",
+      "wording_group": "transport_11"
+    },
+    {
+      "group_id": "transport_12",
+      "split": "test",
+      "domain_category": "conservation",
+      "framing_template_id": "frame0",
+      "author_pool": "agent_a",
+      "sender": "Timothy Miles",
+      "reader": "Christine Simpson",
+      "locations": [
+        "paper repair cupboard",
+        "mounting tissue drawer"
+      ],
+      "introduction": "A fictional paper conservation workshop is the setting for an exercise involving {sender} and {reader}.",
+      "event_description": "The exercise uses a plain token instead of a fragile object. Its paper location records name two containers among the workshop supplies.",
+      "wording_group": "transport_12"
+    },
+    {
+      "group_id": "transport_13",
+      "split": "test",
+      "domain_category": "conservation",
+      "framing_template_id": "frame1",
+      "author_pool": "agent_a",
+      "sender": "Richard Armstrong",
+      "reader": "Rachel Robinson",
+      "locations": [
+        "textile support chest",
+        "padded display drawer"
+      ],
+      "introduction": "{sender} and {reader} take part in a fictional conservation training session beside a textile support bench.",
+      "event_description": "A token stands in for the tracked item in the written exercise. The named containers are storage props rather than evidence about any participant's expertise.",
+      "wording_group": "transport_13"
+    },
+    {
+      "group_id": "transport_14",
+      "split": "test",
+      "domain_category": "conservation",
+      "framing_template_id": "frame2",
+      "author_pool": "agent_a",
+      "sender": "William Burton",
+      "reader": "Elizabeth Wagner",
+      "locations": [
+        "frame repair cabinet",
+        "gilding supply box"
+      ],
+      "introduction": "In a fictional frame conservation studio, {sender} and {reader} are the two characters in a token tracking account.",
+      "event_description": "Paper reports refer to a token and two supply containers. Decorative work in the studio remains background to the location-report exercise.",
+      "wording_group": "transport_14"
+    },
+    {
+      "group_id": "transport_15",
+      "split": "test",
+      "domain_category": "catering",
+      "framing_template_id": "frame3",
+      "author_pool": "agent_a",
+      "sender": "Eric Wilkinson",
+      "reader": "Esther Sullivan",
+      "locations": [
+        "banquet stationery drawer",
+        "service tag basket"
+      ],
+      "introduction": "A fictional catering training room hosts a paperwork exercise with {sender} and {reader}.",
+      "event_description": "The tracked item is a token rather than food or kitchen equipment. Two containers for paper supplies provide the location labels used in the exercise.",
+      "wording_group": "transport_15"
+    },
+    {
+      "group_id": "transport_16",
+      "split": "test",
+      "domain_category": "catering",
+      "framing_template_id": "frame0",
+      "author_pool": "agent_a",
+      "sender": "Stephen Murray",
+      "reader": "Gillian Morgan",
+      "locations": [
+        "tasting card cabinet",
+        "menu sample basket"
+      ],
+      "introduction": "{sender} and {reader} are participants in a fictional event catering workshop focused on paper handover materials.",
+      "event_description": "A small token supplies the subject of the location reports. Menu preparation is only the setting for the exercise, not a source of unstated location information.",
+      "wording_group": "transport_16"
+    },
+    {
+      "group_id": "transport_17",
+      "split": "test",
+      "domain_category": "catering",
+      "framing_template_id": "frame1",
+      "author_pool": "agent_a",
+      "sender": "Ian Burns",
+      "reader": "Jacqueline Shaw",
+      "locations": [
+        "picnic order cupboard",
+        "table linen hamper"
+      ],
+      "introduction": "During preparations for a fictional catering practice day, {sender} and {reader} take part in a token exercise.",
+      "event_description": "The exercise uses two named storage containers and paper location notices. The token has no food safety role or value beyond the exercise.",
+      "wording_group": "transport_17"
+    },
+    {
+      "group_id": "transport_18",
+      "split": "test",
+      "domain_category": "agriculture",
+      "framing_template_id": "frame2",
+      "author_pool": "agent_a",
+      "sender": "Patrick Crawford",
+      "reader": "Jennifer Lawson",
+      "locations": [
+        "seed packet cupboard",
+        "field notebook drawer"
+      ],
+      "introduction": "A fictional farm education centre supplies the setting for a token tracking session involving {sender} and {reader}.",
+      "event_description": "Paper reports identify one of two containers used in the session. The agricultural setting does not give either participant information beyond the stated events.",
+      "wording_group": "transport_18"
+    },
+    {
+      "group_id": "transport_19",
+      "split": "test",
+      "domain_category": "agriculture",
+      "framing_template_id": "frame3",
+      "author_pool": "agent_a",
+      "sender": "Jeremy Fuller",
+      "reader": "Joanna Atkinson",
+      "locations": [
+        "orchard label chest",
+        "pruning glove cupboard"
+      ],
+      "introduction": "{sender} and {reader} appear in a fictional orchard workshop where a token is used for an administrative exercise.",
+      "event_description": "The written exercise borrows storage names from the workshop supplies. Its subject is a token, with no crop condition or seasonal task to infer.",
+      "wording_group": "transport_19"
+    },
+    {
+      "group_id": "transport_20",
+      "split": "test",
+      "domain_category": "agriculture",
+      "framing_template_id": "frame0",
+      "author_pool": "agent_a",
+      "sender": "John Stone",
+      "reader": "Judith Bates",
+      "locations": [
+        "greenhouse label cabinet",
+        "watering spout box"
+      ],
+      "introduction": "In a fictional greenhouse training room, {sender} and {reader} participate in a location-report exercise.",
+      "event_description": "A token and paper reports make up the exercise materials. The storage labels describe ordinary containers rather than growing conditions or plant locations.",
+      "wording_group": "transport_20"
+    },
+    {
+      "group_id": "transport_21",
+      "split": "test",
+      "domain_category": "sport",
+      "framing_template_id": "frame1",
+      "author_pool": "agent_a",
+      "sender": "Katherine Bishop",
+      "reader": "Keith Holland",
+      "locations": [
+        "training bib cupboard",
+        "fixture notice drawer"
+      ],
+      "introduction": "A fictional sports club runs a token tracking exercise with {sender} and {reader} before a volunteer workshop.",
+      "event_description": "Paper location reports use the names of two club storage containers. Sporting experience does not assign either character a privileged role in this exercise.",
+      "wording_group": "transport_21"
+    },
+    {
+      "group_id": "transport_22",
+      "split": "test",
+      "domain_category": "sport",
+      "framing_template_id": "frame2",
+      "author_pool": "agent_a",
+      "sender": "Linda Booth",
+      "reader": "Michael Payne",
+      "locations": [
+        "swimming float cupboard",
+        "poolside clipboard drawer"
+      ],
+      "introduction": "{sender} and {reader} are characters in a fictional training account set at a swimming club office.",
+      "event_description": "The account's exercise tracks a token through written reports. The two named containers are props for that exercise, not references to any person's whereabouts.",
+      "wording_group": "transport_22"
+    },
+    {
+      "group_id": "transport_23",
+      "split": "test",
+      "domain_category": "sport",
+      "framing_template_id": "frame3",
+      "author_pool": "agent_a",
+      "sender": "Monica Webb",
+      "reader": "Nicholas Bradley",
+      "locations": [
+        "badminton shuttle cupboard",
+        "court booking drawer"
+      ],
+      "introduction": "During a fictional racket sports workshop, {sender} and {reader} participate in a paper-based exercise concerning a token.",
+      "event_description": "The paperwork names two containers in the club's storage area. Match results and court bookings play no part in the token exercise.",
+      "wording_group": "transport_23"
+    },
+    {
+      "group_id": "transport_24",
+      "split": "test",
+      "domain_category": "laboratory",
+      "framing_template_id": "frame0",
+      "sender": "Aaron Adams",
+      "reader": "Abigail Baker",
+      "locations": [
+        "electrode worksheet locker",
+        "meter reference drawer"
+      ],
+      "introduction": "A fictional laboratory is rehearsing how to organize an instrument calibration session. {sender} prepares the demonstration schedule and {reader} coordinates its paperwork. A physical token stands for a practice calibration worksheet.",
+      "event_description": "The session is a tabletop administrative exercise; the token substitutes for paperwork rather than an electrode or a liquid sample.",
+      "authoring_notes": "Agent B original context: calibration-session administration. Calibration readings are not evidence about the token. The renderer supplies all locations, times, reports, reading records and attribution rules; this framing supplies none.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_24"
+    },
+    {
+      "group_id": "transport_25",
+      "split": "test",
+      "domain_category": "museum",
+      "framing_template_id": "frame1",
+      "sender": "Adrian Bennett",
+      "reader": "Alice Brown",
+      "locations": [
+        "narration script cabinet",
+        "headphone trial chest"
+      ],
+      "introduction": "{sender} and {reader} are planning a fictional museum audio-guide rehearsal. One is assembling narration segments while the other arranges the trial programme. They use a physical token to represent a draft narration slip.",
+      "event_description": "The planning exercise concerns organizing the rehearsal, with the token taking the place of a paper script item.",
+      "authoring_notes": "Agent B original context: audio-guide programme planning rather than collection intake. No audio, headphone or exhibit provides a token observation. All state-changing and epistemic events belong to the renderer.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_25"
+    },
+    {
+      "group_id": "transport_26",
+      "split": "test",
+      "domain_category": "logistics",
+      "framing_template_id": "frame2",
+      "sender": "Alan Campbell",
+      "reader": "Albert Carter",
+      "locations": [
+        "changeover checklist cupboard",
+        "bench setup case"
+      ],
+      "introduction": "An imaginary distribution team is practising the paperwork for changing a packing bench between work shifts. {sender} drafts the changeover plan and {reader} arranges the practice session. An ordinary token represents a dummy checklist.",
+      "event_description": "This is an administrative rehearsal using a token and practice paperwork, separate from a working packing line.",
+      "authoring_notes": "Agent B original context: packing-bench changeover planning. Shift timing and packing activity introduce no extra token movements or observations. The fixed renderer owns the complete report and evidence sequence.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_26"
+    },
+    {
+      "group_id": "transport_27",
+      "split": "test",
+      "domain_category": "theatre",
+      "framing_template_id": "frame3",
+      "sender": "Alex Clark",
+      "reader": "Alison Collins",
+      "locations": [
+        "understudy schedule drawer",
+        "rehearsal assignment trunk"
+      ],
+      "introduction": "For a fictional theatre workshop, {sender} prepares understudy rehearsal assignments and {reader} plans the workshop timetable. A physical token serves in place of one invented assignment slip during the desk exercise.",
+      "event_description": "The workshop planning remains a paperwork exercise; performers and stage movements are outside the token task.",
+      "authoring_notes": "Agent B original context: understudy rehearsal allocation, not prop storage or a puppet tour. Casting information conveys no token state. Formal events and evidence are supplied entirely by the renderer.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_27"
+    },
+    {
+      "group_id": "transport_28",
+      "split": "test",
+      "domain_category": "conservation",
+      "framing_template_id": "frame0",
+      "sender": "Amanda Cook",
+      "reader": "Amy Cooper",
+      "locations": [
+        "riverbank rota cabinet",
+        "survey briefing box"
+      ],
+      "introduction": "A fictional conservation group is preparing a volunteer rota for a riverbank litter survey. {sender} coordinates the practice rota and {reader} organizes the briefing materials. Their physical token represents a mock survey assignment card.",
+      "event_description": "The rehearsal is conducted as a desk activity with the token standing for an assignment, separate from any fieldwork.",
+      "authoring_notes": "Agent B original context: litter-survey volunteer scheduling. The riverbank is contextual background, not a candidate token location. No field observer or survey result adds evidence to the renderer's sequence.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_28"
+    },
+    {
+      "group_id": "transport_29",
+      "split": "test",
+      "domain_category": "catering",
+      "framing_template_id": "frame1",
+      "sender": "Andrew Cox",
+      "reader": "Angela Davies",
+      "locations": [
+        "plating diagram locker",
+        "service interval drawer"
+      ],
+      "introduction": "{sender} and {reader} are rehearsing the administration of an imaginary dessert buffet. They plan the plating sequence and service intervals using a physical token in place of a sample planning card.",
+      "event_description": "Only the planning exercise is represented here; the token is a practice object rather than a dish or an ingredient.",
+      "authoring_notes": "Agent B original context: dessert-buffet planning. Service intervals do not define token times, and plating order does not order token events. The renderer supplies those facts and all reading evidence.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_29"
+    },
+    {
+      "group_id": "transport_30",
+      "split": "test",
+      "domain_category": "agriculture",
+      "framing_template_id": "frame2",
+      "sender": "Anita Dawson",
+      "reader": "Anna Dixon",
+      "locations": [
+        "compost trial cupboard",
+        "plot schedule chest"
+      ],
+      "introduction": "An invented horticultural training centre is arranging a compost comparison exercise. {sender} drafts the trial schedule and {reader} coordinates the practice documentation. A physical token stands for a dummy plot schedule card.",
+      "event_description": "This administrative simulation uses the token instead of a sample or a working plot marker.",
+      "authoring_notes": "Agent B original context: scheduling a compost comparison trial. Soil, compost and plot conditions supply no observations of the token. Only the renderer defines token history and attributed evidence.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_30"
+    },
+    {
+      "group_id": "transport_31",
+      "split": "test",
+      "domain_category": "sport",
+      "framing_template_id": "frame3",
+      "sender": "Anthony Edwards",
+      "reader": "Arthur Evans",
+      "locations": [
+        "slalom seeding cabinet",
+        "race allocation wallet"
+      ],
+      "introduction": "In a fictional canoe-slalom planning session, {sender} drafts race seedings and {reader} arranges the administrative rehearsal. They use an ordinary physical token to represent an invented allocation card.",
+      "event_description": "The rehearsal takes place as a desk simulation; racing equipment and competitors are outside the token exercise.",
+      "authoring_notes": "Agent B original context: canoe-slalom seeding administration rather than equipment checkout. Race order gives no token-event ordering. The renderer supplies the full formal chronology and evidence.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_31"
+    },
+    {
+      "group_id": "transport_32",
+      "split": "test",
+      "domain_category": "laboratory",
+      "framing_template_id": "frame0",
+      "sender": "Audrey Fisher",
+      "reader": "Barbara Foster",
+      "locations": [
+        "microscope rota drawer",
+        "optics maintenance cupboard"
+      ],
+      "introduction": "A fictional microscopy facility is trying a new format for its maintenance rota. {sender} organizes the practice duties and {reader} prepares the rehearsal timetable. A physical token replaces a dummy maintenance card.",
+      "event_description": "The activity is a rehearsal of administrative arrangements using practice materials and the token.",
+      "authoring_notes": "Agent B original context: microscopy-maintenance rota planning. No microscope image or maintenance inspection concerns the token. Formal observations, reports and reading records are introduced only by the renderer.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_32"
+    },
+    {
+      "group_id": "transport_33",
+      "split": "test",
+      "domain_category": "museum",
+      "framing_template_id": "frame1",
+      "sender": "Barry Fox",
+      "reader": "Benjamin Francis",
+      "locations": [
+        "caption revision chest",
+        "replica label drawer"
+      ],
+      "introduction": "{sender} and {reader} work on a fictional museum exercise about revising captions for replica objects. One drafts proposed captions and the other plans the review sessions. An ordinary token stands for a practice caption revision slip.",
+      "event_description": "The exercise uses a token and invented paperwork rather than handling a museum object.",
+      "authoring_notes": "Agent B original context: replica-caption revision, distinct from specimen identification and collection accession. Caption content supplies no token facts. All chronology, locations and attributed access belong to the renderer.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_33"
+    },
+    {
+      "group_id": "transport_34",
+      "split": "test",
+      "domain_category": "logistics",
+      "framing_template_id": "frame2",
+      "sender": "Bethany Gibson",
+      "reader": "Brian Gordon",
+      "locations": [
+        "crate repair locker",
+        "reuse checklist tray"
+      ],
+      "introduction": "An imaginary warehouse team is rehearsing how to schedule repairs to reusable crates. {sender} prepares the practice repair list and {reader} arranges the administrative review. A physical token substitutes for one dummy repair request.",
+      "event_description": "The rehearsal represents repair scheduling through paperwork, with a token instead of an actual crate.",
+      "authoring_notes": "Agent B original context: reusable-crate repair scheduling, not delivery tracking. Crate movements and repair work do not occur in the token narrative. The renderer alone supplies report events and their evidence.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_34"
+    },
+    {
+      "group_id": "transport_35",
+      "split": "test",
+      "domain_category": "theatre",
+      "framing_template_id": "frame3",
+      "sender": "Bridget Graham",
+      "reader": "Bruce Grant",
+      "locations": [
+        "foley cue cabinet",
+        "sound rehearsal drawer"
+      ],
+      "introduction": "For a fictional theatre sound workshop, {sender} organizes a foley-cue rehearsal and {reader} prepares its trial schedule. A physical token takes the role of an invented cue review card in their desk simulation.",
+      "event_description": "The activity concerns planning the workshop rather than producing a sound performance.",
+      "authoring_notes": "Agent B original context: foley-cue review planning. Sound playback is not a communication or observation channel in the token task. The renderer defines every formal message, receipt and private check.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_35"
+    },
+    {
+      "group_id": "transport_36",
+      "split": "test",
+      "domain_category": "conservation",
+      "framing_template_id": "frame0",
+      "sender": "Carol Green",
+      "reader": "Caroline Griffin",
+      "locations": [
+        "seagrass plan cupboard",
+        "transect briefing case"
+      ],
+      "introduction": "A fictional coastal project is preparing a training programme for a seagrass survey. {sender} drafts the practice transect assignments and {reader} coordinates the briefing programme. A physical token stands for a mock assignment sheet.",
+      "event_description": "The training programme is rehearsed on paper using the token, separate from boats, water and field instruments.",
+      "authoring_notes": "Agent B original context: seagrass-survey training assignments. Transects and coastal positions are not token locations. The context adds no access assumptions, physical observations or state changes.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_36"
+    },
+    {
+      "group_id": "transport_37",
+      "split": "test",
+      "domain_category": "catering",
+      "framing_template_id": "frame1",
+      "sender": "Catherine Hamilton",
+      "reader": "Charles Harris",
+      "locations": [
+        "banquet layout chest",
+        "table service case"
+      ],
+      "introduction": "{sender} and {reader} are practising how to organize the paperwork for an imaginary banquet. They draft table-service arrangements using a physical token in place of a sample layout card.",
+      "event_description": "The practice session is a desk exercise with invented arrangements, rather than a meal service.",
+      "authoring_notes": "Agent B original context: banquet table-service layout planning. Table positions and service duties do not supply token facts or evidence. Formal token events and accepted reading records are renderer-owned.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_37"
+    },
+    {
+      "group_id": "transport_38",
+      "split": "test",
+      "domain_category": "agriculture",
+      "framing_template_id": "frame2",
+      "sender": "Charlotte Harrison",
+      "reader": "Chloe Harvey",
+      "locations": [
+        "seedling spacing drawer",
+        "hydroponic plan locker"
+      ],
+      "introduction": "An invented growing facility is rehearsing how to schedule a hydroponic seedling-spacing trial. {sender} drafts the trial arrangements and {reader} organizes the practice documentation. A physical token represents one dummy planning slip.",
+      "event_description": "The simulation uses a token and paperwork instead of seedlings, trays or nutrient equipment.",
+      "authoring_notes": "Agent B original context: hydroponic spacing-trial administration. Growing conditions and tray layouts convey no token location or observation. The renderer supplies all timed reports and evidence distinctions.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_38"
+    },
+    {
+      "group_id": "transport_39",
+      "split": "test",
+      "domain_category": "sport",
+      "framing_template_id": "frame3",
+      "sender": "Chris Hawkins",
+      "reader": "Christina Hayes",
+      "locations": [
+        "croquet fixture cupboard",
+        "match planning box"
+      ],
+      "introduction": "In a fictional croquet-club planning exercise, {sender} prepares a fixture proposal and {reader} organizes the practice meeting. They use an ordinary token as a substitute for a mock match-planning card.",
+      "event_description": "Only administrative planning is simulated; play on the lawn is outside the token exercise.",
+      "authoring_notes": "Agent B original context: croquet fixture planning. Fixture order and lawn positions do not define token history. The compiler introduces the formal state sequence, reports and attributed reading evidence.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_39"
+    },
+    {
+      "group_id": "transport_40",
+      "split": "test",
+      "domain_category": "laboratory",
+      "framing_template_id": "frame0",
+      "sender": "Christopher Hill",
+      "reader": "Claire Holmes",
+      "locations": [
+        "filter qualification case",
+        "spectrum chart cupboard"
+      ],
+      "introduction": "A fictional optics laboratory is preparing a staff exercise on organizing filter qualification paperwork. {sender} drafts the practice worklist and {reader} coordinates the review session. A physical token stands for a mock qualification card.",
+      "event_description": "The staff exercise concerns paperwork and a token rather than optical measurements or working filters.",
+      "authoring_notes": "Agent B original context: optical-filter qualification administration. Spectra and measurement outcomes are outside the token narrative. Every token location, report and epistemic condition is supplied by the renderer.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_40"
+    },
+    {
+      "group_id": "transport_41",
+      "split": "test",
+      "domain_category": "museum",
+      "framing_template_id": "frame1",
+      "sender": "Clara Howard",
+      "reader": "Colin Hughes",
+      "locations": [
+        "tour route locker",
+        "gallery briefing drawer"
+      ],
+      "introduction": "{sender} and {reader} are organizing a fictional museum exercise about planning school-group tour routes. One drafts the route options and the other arranges the rehearsal programme. A physical token represents a practice route briefing card.",
+      "event_description": "The tour-planning rehearsal uses invented paperwork and the token, separate from a live visitor tour.",
+      "authoring_notes": "Agent B original context: school-group route planning. Gallery routes are not candidate token locations and visitors provide no observations. The renderer owns the formal report sequence and attribution rules.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_41"
+    },
+    {
+      "group_id": "transport_42",
+      "split": "test",
+      "domain_category": "logistics",
+      "framing_template_id": "frame2",
+      "sender": "Connor Hunt",
+      "reader": "Daniel Jackson",
+      "locations": [
+        "loading rota drawer",
+        "dock schedule cabinet"
+      ],
+      "introduction": "An imaginary freight office is practising the administration of loading-bay appointments. {sender} drafts the practice rota and {reader} arranges the review meeting. An ordinary physical token substitutes for a dummy appointment card.",
+      "event_description": "The simulation concerns office planning, with the token representing paperwork rather than a vehicle or shipment.",
+      "authoring_notes": "Agent B original context: loading-bay appointment administration. Appointment times do not determine token-event chronology, and no vehicle tracking is present. Formal locations, evidence and report timing come from the renderer.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_42"
+    },
+    {
+      "group_id": "transport_43",
+      "split": "test",
+      "domain_category": "theatre",
+      "framing_template_id": "frame3",
+      "sender": "David James",
+      "reader": "Deborah Jenkins",
+      "locations": [
+        "lighting focus chest",
+        "cue planning cupboard"
+      ],
+      "introduction": "For an invented theatre training day, {sender} prepares lighting-focus workshop assignments and {reader} organizes the practice timetable. A physical token serves as a dummy assignment card during their desk exercise.",
+      "event_description": "The exercise rehearses workshop administration instead of operating stage lights or moving lighting equipment.",
+      "authoring_notes": "Agent B original context: lighting-focus workshop allocation. Light cues neither reveal nor change token state. Only the fixed renderer supplies messages, accepted reading records and world checks.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_43"
+    },
+    {
+      "group_id": "transport_44",
+      "split": "test",
+      "domain_category": "conservation",
+      "framing_template_id": "frame0",
+      "sender": "Dennis Johnson",
+      "reader": "Diana Jones",
+      "locations": [
+        "meadow survey drawer",
+        "habitat rota locker"
+      ],
+      "introduction": "A fictional habitat group is preparing a volunteer schedule for a meadow survey. {sender} drafts the practice survey rota and {reader} arranges the briefing activities. A physical token stands for one mock volunteer assignment slip.",
+      "event_description": "This is a paperwork rehearsal with the token, separate from any outdoor survey or wildlife observation.",
+      "authoring_notes": "Agent B original context: meadow-survey volunteer scheduling. Wildlife observations and habitat conditions are not token evidence. The renderer supplies the complete state and reading-attribution sequence.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_44"
+    },
+    {
+      "group_id": "transport_45",
+      "split": "test",
+      "domain_category": "catering",
+      "framing_template_id": "frame1",
+      "sender": "Donald Kelly",
+      "reader": "Doris Kennedy",
+      "locations": [
+        "tasting session cabinet",
+        "menu trial wallet"
+      ],
+      "introduction": "{sender} and {reader} are rehearsing the administration of an imaginary menu-tasting session. They organize its practice programme using an ordinary physical token in place of a dummy session card.",
+      "event_description": "The rehearsal concerns planning arrangements and uses a token rather than food or tasting samples.",
+      "authoring_notes": "Agent B original context: menu-tasting session administration. Tasting choices and menu contents convey no token facts. The formal renderer controls all reports, reading evidence and token locations.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_45"
+    },
+    {
+      "group_id": "transport_46",
+      "split": "test",
+      "domain_category": "agriculture",
+      "framing_template_id": "frame2",
+      "sender": "Dorothy King",
+      "reader": "Douglas Lawrence",
+      "locations": [
+        "mushroom batch cupboard",
+        "growroom rota drawer"
+      ],
+      "introduction": "An invented agricultural training centre is preparing a mushroom-growing course timetable. {sender} drafts the practice batch schedule and {reader} arranges its administrative review. A physical token represents a dummy course planning card.",
+      "event_description": "The administrative simulation uses paperwork and the token, separate from growing material or a working growroom.",
+      "authoring_notes": "Agent B original context: mushroom-course batch scheduling. Batch dates do not determine formal token times, and growing processes supply no token state. Renderer-owned events provide every relevant fact.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_46"
+    },
+    {
+      "group_id": "transport_47",
+      "split": "test",
+      "domain_category": "sport",
+      "framing_template_id": "frame3",
+      "sender": "Edward Lewis",
+      "reader": "Elaine Long",
+      "locations": [
+        "squash fixture chest",
+        "court planning drawer"
+      ],
+      "introduction": "In a fictional squash-league planning session, {sender} drafts a fixture proposal and {reader} organizes the review programme. They use a physical token instead of an invented scheduling card during the desk rehearsal.",
+      "event_description": "The rehearsal concerns league administration; courts, matches and sports equipment are outside the token task.",
+      "authoring_notes": "Agent B original context: squash-league fixture administration. Court assignments do not locate the token, and fixture dates do not order the formal events. The renderer defines reports, evidence and attribution.",
+      "author_pool": "agent_b",
+      "wording_group": "transport_47"
+    }
+  ],
+  "authoring_sha256": {
+    "data\\belief_main\\transport_v1\\author_a_contexts_v1.json": "a581710be7827eba9d92b3d6f633cacf215214ffed499e18edb82dc6ea9717ba",
+    "data\\belief_main\\transport_v1\\author_b_contexts_v1.json": "7b7ade9f6d6b7df57e7d9f7ba79e6e7ac6fe602eb96f9976383dcb38e7b4fc90"
+  },
+  "scope": "48 new authored contexts, shared formal rules; two drafting agents are not independent human authors",
+  "historical_bank_sha256": {
+    "data\\belief_main\\main_v1\\main_bank_v1.json": "802f1519abe98172366e8381a1fa0dfe0772372991c8e8883c2570c431c5cac1",
+    "data\\belief_main\\fresh_readout_v2\\compiled_v1\\bank.json": "bb277ba4efa6e090879405e472a8cb70a973b3ab53cfe340ede56c61cfa98e35",
+    "data\\belief_main\\format_adaptation_v1\\compiled_v1\\bank.json": "a05737d2b0ceaccbc71588ffdde31e3dfe73a251d3acbacf0dad190c8375aeed"
+  }
+}

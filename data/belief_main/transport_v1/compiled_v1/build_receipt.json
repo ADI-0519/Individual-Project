@@ -1,0 +1,18 @@
+{
+  "schema": "transport-bank-build-v1",
+  "input_sha256": {
+    "data\\belief_main\\transport_v1\\author_a_contexts_v1.json": "a581710be7827eba9d92b3d6f633cacf215214ffed499e18edb82dc6ea9717ba",
+    "data\\belief_main\\transport_v1\\author_b_contexts_v1.json": "7b7ade9f6d6b7df57e7d9f7ba79e6e7ac6fe602eb96f9976383dcb38e7b4fc90",
+    "data\\belief_main\\main_v1\\main_bank_v1.json": "802f1519abe98172366e8381a1fa0dfe0772372991c8e8883c2570c431c5cac1",
+    "data\\belief_main\\fresh_readout_v2\\compiled_v1\\bank.json": "bb277ba4efa6e090879405e472a8cb70a973b3ab53cfe340ede56c61cfa98e35",
+    "data\\belief_main\\format_adaptation_v1\\compiled_v1\\bank.json": "a05737d2b0ceaccbc71588ffdde31e3dfe73a251d3acbacf0dad190c8375aeed"
+  },
+  "output_sha256": {
+    "allocation_audit.json": "c517cf786b6816ab4c342baa8bd3048fddeaca4f961650178735be8d5d6ccbba",
+    "bank.json": "fcdafb6cd17757f7ea2546ee146c0af022b2104aa72f3b00bb6f014252e7d9f0",
+    "review_key.json": "7ecb5e5e498300ba243ee28f6bfae60d7214d01ab116c479059d9774a5b658f0",
+    "review_packet.json": "564cd381c2579d4f4dbabc9d3c7bedea7281bd800a10545d8d3ae231e965a856"
+  },
+  "model_calls": 0,
+  "human_review_complete": false
+}

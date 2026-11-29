@@ -1,0 +1,2138 @@
+{
+  "review_000": {
+    "row_id": "transport_37__correction_hard_B__i1_u0_b1_b10_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  "review_001": {
+    "row_id": "transport_10__correction_hard_B__i0_u1_b1_b10_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "review_002": {
+    "row_id": "transport_39__correction_hard_B__i0_u1_b1_b11_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  "review_003": {
+    "row_id": "transport_14__correction_easy_A__i1_u1_b0_b11_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_004": {
+    "row_id": "transport_22__correction_hard_C__i1_u0_b1_b11_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  "review_005": {
+    "row_id": "transport_34__correction_hard_B__i1_u0_b1_b10_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  "review_006": {
+    "row_id": "transport_00__correction_easy_C__i0_u0_b1_b11_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  "review_007": {
+    "row_id": "transport_11__correction_hard_A__i0_u1_b0_b10_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_008": {
+    "row_id": "transport_24__one_step_A__i0_u1_b1_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_009": {
+    "row_id": "transport_11__correction_hard_C__i1_u0_b0_b11_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_010": {
+    "row_id": "transport_34__correction_easy_C__i1_u1_b1_b11_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "review_011": {
+    "row_id": "transport_14__correction_hard_B__i1_u0_b0_b11_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_012": {
+    "row_id": "transport_47__correction_hard_C__i0_u1_b1_b10_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "review_013": {
+    "row_id": "transport_24__asserted_A__e0_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_014": {
+    "row_id": "transport_16__one_step_A__i0_u1_b1_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_015": {
+    "row_id": "transport_46__correction_hard_A__i1_u0_b0_b11_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_016": {
+    "row_id": "transport_40__correction_easy_C__i0_u0_b1_b11_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  "review_017": {
+    "row_id": "transport_12__correction_easy_A__i1_u1_b1_b10_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  "review_018": {
+    "row_id": "transport_27__correction_hard_C__i1_u0_b0_b11_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_019": {
+    "row_id": "transport_42__correction_hard_A__i1_u0_b0_b11_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_020": {
+    "row_id": "transport_38__correction_easy_B__i1_u1_b0_b10_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_021": {
+    "row_id": "transport_36__correction_hard_A__i0_u1_b1_b10_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "review_022": {
+    "row_id": "transport_26__one_step_C__i0_u0_b1_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_023": {
+    "row_id": "transport_04__asserted_A__e0_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_024": {
+    "row_id": "transport_22__correction_hard_A__i1_u0_b0_b11_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_025": {
+    "row_id": "transport_38__one_step_A__i1_u0_b0_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_026": {
+    "row_id": "transport_08__one_step_B__i0_u0_b1_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_027": {
+    "row_id": "transport_03__correction_hard_A__i1_u0_b1_b11_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  "review_028": {
+    "row_id": "transport_08__correction_hard_B__i1_u0_b0_b10_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_029": {
+    "row_id": "transport_44__correction_hard_C__i0_u1_b1_b10_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "review_030": {
+    "row_id": "transport_06__asserted_B__e1_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_031": {
+    "row_id": "transport_09__correction_hard_C__i0_u1_b0_b11_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_032": {
+    "row_id": "transport_14__one_step_C__i0_u1_b0_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_033": {
+    "row_id": "transport_28__correction_easy_B__i0_u0_b0_b10_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_034": {
+    "row_id": "transport_31__correction_hard_A__i1_u0_b1_b11_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  "review_035": {
+    "row_id": "transport_40__correction_hard_C__i1_u0_b0_b11_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_036": {
+    "row_id": "transport_19__correction_hard_C__i1_u0_b0_b11_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_037": {
+    "row_id": "transport_06__correction_hard_B__i0_u1_b1_b11_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  "review_038": {
+    "row_id": "transport_28__one_step_C__i1_u1_b0_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_039": {
+    "row_id": "transport_36__correction_hard_B__i1_u0_b0_b11_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_040": {
+    "row_id": "transport_26__asserted_A__e1_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_041": {
+    "row_id": "transport_22__correction_easy_C__i1_u1_b0_b11_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_042": {
+    "row_id": "transport_47__correction_hard_A__i1_u0_b0_b10_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_043": {
+    "row_id": "transport_04__correction_hard_A__i0_u1_b1_b11_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  "review_044": {
+    "row_id": "transport_32__asserted_A__e0_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_045": {
+    "row_id": "transport_02__correction_easy_B__i1_u1_b0_b10_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_046": {
+    "row_id": "transport_44__correction_hard_B__i1_u0_b1_b11_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  "review_047": {
+    "row_id": "transport_38__correction_hard_B__i1_u0_b0_b10_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_048": {
+    "row_id": "transport_00__one_step_C__i0_u1_b1_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_049": {
+    "row_id": "transport_00__correction_hard_B__i0_u1_b1_b11_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  "review_050": {
+    "row_id": "transport_30__correction_easy_B__i0_u0_b0_b11_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_051": {
+    "row_id": "transport_33__correction_hard_B__i0_u1_b1_b11_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  "review_052": {
+    "row_id": "transport_03__correction_hard_B__i0_u1_b0_b10_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_053": {
+    "row_id": "transport_07__correction_hard_A__i1_u0_b1_b11_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  "review_054": {
+    "row_id": "transport_02__correction_hard_B__i0_u1_b1_b11_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  "review_055": {
+    "row_id": "transport_02__correction_hard_A__i1_u0_b1_b10_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  "review_056": {
+    "row_id": "transport_39__correction_hard_C__i0_u1_b0_b11_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_057": {
+    "row_id": "transport_42__correction_hard_C__i1_u0_b0_b10_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_058": {
+    "row_id": "transport_36__one_step_C__i0_u1_b1_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_059": {
+    "row_id": "transport_00__correction_hard_C__i0_u1_b0_b11_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_060": {
+    "row_id": "transport_24__correction_hard_B__i1_u0_b0_b10_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_061": {
+    "row_id": "transport_36__correction_hard_C__i1_u0_b0_b11_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_062": {
+    "row_id": "transport_37__correction_hard_C__i1_u0_b0_b11_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_063": {
+    "row_id": "transport_06__one_step_C__i0_u0_b1_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_064": {
+    "row_id": "transport_31__correction_hard_C__i0_u1_b1_b11_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  "review_065": {
+    "row_id": "transport_10__one_step_A__i1_u1_b0_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_066": {
+    "row_id": "transport_30__one_step_C__i0_u1_b0_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_067": {
+    "row_id": "transport_05__correction_hard_C__i0_u1_b0_b11_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_068": {
+    "row_id": "transport_20__correction_hard_B__i0_u1_b1_b10_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "review_069": {
+    "row_id": "transport_12__correction_hard_C__i1_u0_b0_b11_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_070": {
+    "row_id": "transport_27__correction_hard_A__i0_u1_b1_b10_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "review_071": {
+    "row_id": "transport_41__correction_hard_C__i1_u0_b0_b10_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_072": {
+    "row_id": "transport_47__correction_hard_B__i1_u0_b1_b10_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  "review_073": {
+    "row_id": "transport_42__correction_easy_A__i0_u0_b0_b11_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_074": {
+    "row_id": "transport_19__correction_hard_B__i0_u1_b0_b11_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_075": {
+    "row_id": "transport_20__correction_hard_A__i0_u1_b0_b11_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_076": {
+    "row_id": "transport_13__correction_hard_B__i0_u1_b0_b10_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_077": {
+    "row_id": "transport_02__correction_hard_C__i1_u0_b0_b10_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_078": {
+    "row_id": "transport_17__correction_hard_A__i1_u0_b1_b10_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  "review_079": {
+    "row_id": "transport_26__correction_hard_B__i1_u0_b1_b10_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  "review_080": {
+    "row_id": "transport_43__correction_hard_C__i0_u1_b0_b11_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_081": {
+    "row_id": "transport_25__correction_hard_C__i0_u1_b0_b10_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_082": {
+    "row_id": "transport_15__correction_hard_C__i1_u0_b0_b10_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_083": {
+    "row_id": "transport_29__correction_hard_C__i0_u1_b0_b10_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_084": {
+    "row_id": "transport_01__correction_hard_C__i1_u0_b0_b11_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_085": {
+    "row_id": "transport_14__correction_hard_C__i1_u0_b1_b10_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  "review_086": {
+    "row_id": "transport_46__correction_hard_C__i0_u1_b0_b10_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_087": {
+    "row_id": "transport_14__correction_hard_A__i1_u0_b0_b10_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_088": {
+    "row_id": "transport_07__correction_hard_C__i0_u1_b0_b10_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_089": {
+    "row_id": "transport_45__correction_hard_C__i1_u0_b1_b10_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  "review_090": {
+    "row_id": "transport_12__one_step_A__i0_u1_b1_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_091": {
+    "row_id": "transport_32__one_step_C__i1_u1_b1_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_092": {
+    "row_id": "transport_26__correction_easy_C__i1_u1_b1_b10_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  "review_093": {
+    "row_id": "transport_13__correction_hard_C__i0_u1_b0_b10_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_094": {
+    "row_id": "transport_22__asserted_A__e1_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_095": {
+    "row_id": "transport_46__one_step_A__i0_u1_b1_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_096": {
+    "row_id": "transport_03__correction_hard_C__i1_u0_b1_b10_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  "review_097": {
+    "row_id": "transport_46__correction_hard_B__i0_u1_b0_b11_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_098": {
+    "row_id": "transport_05__correction_hard_A__i1_u0_b1_b10_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  "review_099": {
+    "row_id": "transport_23__correction_hard_C__i1_u0_b1_b10_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  "review_100": {
+    "row_id": "transport_21__correction_hard_A__i0_u1_b1_b10_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "review_101": {
+    "row_id": "transport_12__correction_hard_B__i1_u0_b1_b11_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  "review_102": {
+    "row_id": "transport_07__correction_hard_B__i1_u0_b0_b10_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_103": {
+    "row_id": "transport_38__correction_hard_C__i0_u1_b0_b10_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_104": {
+    "row_id": "transport_06__correction_hard_C__i0_u1_b0_b10_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_105": {
+    "row_id": "transport_35__correction_hard_A__i0_u1_b0_b11_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_106": {
+    "row_id": "transport_14__asserted_A__e0_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_107": {
+    "row_id": "transport_16__correction_hard_C__i1_u0_b1_b10_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  "review_108": {
+    "row_id": "transport_32__correction_hard_B__i0_u1_b1_b11_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  "review_109": {
+    "row_id": "transport_16__correction_hard_A__i0_u1_b0_b11_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_110": {
+    "row_id": "transport_46__asserted_C__e1_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_111": {
+    "row_id": "transport_16__correction_hard_B__i1_u0_b1_b10_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  "review_112": {
+    "row_id": "transport_41__correction_hard_A__i1_u0_b0_b10_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_113": {
+    "row_id": "transport_31__correction_hard_B__i1_u0_b0_b11_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_114": {
+    "row_id": "transport_26__correction_hard_C__i1_u0_b1_b10_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  "review_115": {
+    "row_id": "transport_01__correction_hard_B__i0_u1_b0_b10_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_116": {
+    "row_id": "transport_33__correction_hard_A__i0_u1_b0_b10_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_117": {
+    "row_id": "transport_00__asserted_C__e1_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_118": {
+    "row_id": "transport_09__correction_hard_A__i1_u0_b0_b10_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_119": {
+    "row_id": "transport_34__correction_hard_C__i1_u0_b0_b10_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_120": {
+    "row_id": "transport_43__correction_hard_B__i0_u1_b1_b11_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  "review_121": {
+    "row_id": "transport_19__correction_hard_A__i1_u0_b1_b11_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  "review_122": {
+    "row_id": "transport_11__correction_hard_B__i1_u0_b1_b11_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  "review_123": {
+    "row_id": "transport_18__correction_easy_A__i0_u0_b0_b10_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_124": {
+    "row_id": "transport_10__correction_hard_A__i0_u1_b0_b10_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_125": {
+    "row_id": "transport_30__correction_hard_B__i1_u0_b0_b11_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_126": {
+    "row_id": "transport_44__one_step_C__i0_u1_b0_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_127": {
+    "row_id": "transport_45__correction_hard_A__i0_u1_b0_b11_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_128": {
+    "row_id": "transport_16__correction_easy_C__i0_u0_b0_b10_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_129": {
+    "row_id": "transport_37__correction_hard_A__i1_u0_b1_b11_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  "review_130": {
+    "row_id": "transport_44__correction_easy_C__i0_u0_b1_b11_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  "review_131": {
+    "row_id": "transport_00__correction_hard_A__i1_u0_b1_b11_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  "review_132": {
+    "row_id": "transport_16__asserted_B__e0_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_133": {
+    "row_id": "transport_26__correction_hard_A__i0_u1_b0_b10_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_134": {
+    "row_id": "transport_40__asserted_A__e1_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_135": {
+    "row_id": "transport_08__correction_hard_A__i1_u0_b0_b11_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_136": {
+    "row_id": "transport_21__correction_hard_B__i0_u1_b0_b10_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_137": {
+    "row_id": "transport_04__correction_easy_B__i1_u1_b1_b10_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  "review_138": {
+    "row_id": "transport_32__correction_easy_B__i1_u1_b1_b10_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  "review_139": {
+    "row_id": "transport_17__correction_hard_B__i0_u1_b1_b11_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  "review_140": {
+    "row_id": "transport_38__correction_hard_A__i1_u0_b0_b11_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_141": {
+    "row_id": "transport_18__correction_hard_B__i0_u1_b0_b11_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_142": {
+    "row_id": "transport_06__correction_hard_A__i0_u1_b1_b11_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  "review_143": {
+    "row_id": "transport_01__correction_hard_A__i0_u1_b1_b10_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "review_144": {
+    "row_id": "transport_22__correction_hard_B__i1_u0_b1_b10_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  "review_145": {
+    "row_id": "transport_18__asserted_A__e0_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_146": {
+    "row_id": "transport_21__correction_hard_C__i0_u1_b1_b11_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  "review_147": {
+    "row_id": "transport_45__correction_hard_B__i1_u0_b1_b10_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  "review_148": {
+    "row_id": "transport_08__correction_hard_C__i0_u1_b0_b10_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_149": {
+    "row_id": "transport_12__asserted_C__e1_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_150": {
+    "row_id": "transport_08__correction_easy_B__i1_u1_b0_b10_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_151": {
+    "row_id": "transport_44__correction_hard_A__i1_u0_b0_b10_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_152": {
+    "row_id": "transport_09__correction_hard_B__i1_u0_b1_b11_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  "review_153": {
+    "row_id": "transport_20__asserted_C__e1_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_154": {
+    "row_id": "transport_02__one_step_A__i0_u0_b0_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_155": {
+    "row_id": "transport_18__correction_hard_C__i0_u1_b0_b11_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_156": {
+    "row_id": "transport_18__correction_hard_A__i0_u1_b0_b11_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_157": {
+    "row_id": "transport_08__asserted_C__e0_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_158": {
+    "row_id": "transport_42__one_step_B__i0_u0_b0_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_159": {
+    "row_id": "transport_10__correction_easy_C__i1_u1_b1_b10_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  "review_160": {
+    "row_id": "transport_20__correction_hard_C__i1_u0_b0_b10_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_161": {
+    "row_id": "transport_04__correction_hard_C__i0_u1_b0_b10_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_162": {
+    "row_id": "transport_02__asserted_B__e0_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_163": {
+    "row_id": "transport_42__correction_hard_B__i1_u0_b0_b10_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_164": {
+    "row_id": "transport_20__one_step_B__i0_u0_b0_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_165": {
+    "row_id": "transport_10__correction_hard_C__i1_u0_b0_b11_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_166": {
+    "row_id": "transport_40__correction_hard_B__i0_u1_b0_b11_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_167": {
+    "row_id": "transport_13__correction_hard_A__i0_u1_b0_b10_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_168": {
+    "row_id": "transport_28__correction_hard_B__i1_u0_b1_b10_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  "review_169": {
+    "row_id": "transport_20__correction_easy_B__i0_u0_b1_b11_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  "review_170": {
+    "row_id": "transport_34__asserted_B__e1_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_171": {
+    "row_id": "transport_36__correction_easy_C__i0_u0_b1_b10_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "review_172": {
+    "row_id": "transport_38__asserted_C__e1_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_173": {
+    "row_id": "transport_04__correction_hard_B__i0_u1_b0_b10_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_174": {
+    "row_id": "transport_43__correction_hard_A__i0_u1_b0_b11_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_175": {
+    "row_id": "transport_15__correction_hard_B__i0_u1_b1_b11_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  "review_176": {
+    "row_id": "transport_40__one_step_B__i0_u0_b0_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_177": {
+    "row_id": "transport_41__correction_hard_B__i1_u0_b1_b11_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  "review_178": {
+    "row_id": "transport_10__asserted_A__e1_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_179": {
+    "row_id": "transport_28__asserted_A__e1_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_180": {
+    "row_id": "transport_32__correction_hard_C__i0_u1_b0_b10_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_181": {
+    "row_id": "transport_34__one_step_C__i0_u0_b1_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_182": {
+    "row_id": "transport_30__correction_hard_A__i1_u0_b1_b10_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  "review_183": {
+    "row_id": "transport_27__correction_hard_B__i1_u0_b1_b11_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  "review_184": {
+    "row_id": "transport_30__correction_hard_C__i1_u0_b0_b11_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_185": {
+    "row_id": "transport_30__asserted_B__e0_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_186": {
+    "row_id": "transport_23__correction_hard_A__i0_u1_b0_b11_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_187": {
+    "row_id": "transport_25__correction_hard_A__i1_u0_b1_b11_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  "review_188": {
+    "row_id": "transport_23__correction_hard_B__i0_u1_b0_b10_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_189": {
+    "row_id": "transport_28__correction_hard_C__i0_u1_b1_b10_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "review_190": {
+    "row_id": "transport_34__correction_hard_A__i0_u1_b1_b10_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "review_191": {
+    "row_id": "transport_44__asserted_A__e0_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_192": {
+    "row_id": "transport_24__correction_hard_A__i0_u1_b1_b10_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "review_193": {
+    "row_id": "transport_29__correction_hard_B__i1_u0_b0_b11_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_194": {
+    "row_id": "transport_18__one_step_B__i0_u1_b0_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_195": {
+    "row_id": "transport_04__one_step_C__i0_u1_b0_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_196": {
+    "row_id": "transport_25__correction_hard_B__i0_u1_b0_b10_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_197": {
+    "row_id": "transport_32__correction_hard_A__i1_u0_b0_b10_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_198": {
+    "row_id": "transport_35__correction_hard_C__i1_u0_b0_b10_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_199": {
+    "row_id": "transport_33__correction_hard_C__i1_u0_b0_b10_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_200": {
+    "row_id": "transport_46__correction_easy_C__i1_u1_b0_b11_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_201": {
+    "row_id": "transport_17__correction_hard_C__i1_u0_b0_b10_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_202": {
+    "row_id": "transport_24__correction_easy_C__i1_u1_b0_b11_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_203": {
+    "row_id": "transport_28__correction_hard_A__i1_u0_b0_b11_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_204": {
+    "row_id": "transport_35__correction_hard_B__i1_u0_b0_b10_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_205": {
+    "row_id": "transport_36__asserted_C__e0_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_206": {
+    "row_id": "transport_05__correction_hard_B__i1_u0_b0_b11_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_207": {
+    "row_id": "transport_42__asserted_B__e0_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": null
+  },
+  "review_208": {
+    "row_id": "transport_40__correction_hard_A__i1_u0_b0_b11_w1_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "review_209": {
+    "row_id": "transport_15__correction_hard_A__i0_u1_b0_b10_w0_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_210": {
+    "row_id": "transport_39__correction_hard_A__i0_u1_b0_b10_w0_map1",
+    "author_pool": "agent_b",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "review_211": {
+    "row_id": "transport_12__correction_hard_A__i0_u1_b1_b10_w1_map1",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "review_212": {
+    "row_id": "transport_29__correction_hard_A__i0_u1_b0_b11_w1_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "review_213": {
+    "row_id": "transport_22__one_step_B__i1_u0_b0_w0_map0",
+    "author_pool": "agent_a",
+    "gold": "YES",
+    "factors": null
+  },
+  "review_214": {
+    "row_id": "transport_24__correction_hard_C__i1_u0_b0_b10_w0_map0",
+    "author_pool": "agent_b",
+    "gold": "YES",
+    "factors": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "review_215": {
+    "row_id": "transport_06__correction_easy_C__i1_u1_b1_b10_w1_map0",
+    "author_pool": "agent_a",
+    "gold": "NO",
+    "factors": [
+      1,
+      1,
+      0,
+      1
+    ]
+  }
+}
