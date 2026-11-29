@@ -117,6 +117,8 @@ jobs:
         run: uv run --locked --extra slides python -m pytest tests/test_main_study_progress2.py -q
       - name: Check format-adaptation slide provenance and four-slide layout
         run: uv run --locked --extra slides python -m pytest tests/test_format_adaptation_progress2.py -q
+      - name: Check fresh-transport slide provenance and outcome-neutral layout
+        run: uv run --locked --extra slides python -m pytest tests/test_transport_progress2.py -q
       - name: Rebuild the completed audited format-adaptation update
         run: >-
           uv run --locked --extra slides python scripts/build_format_adaptation_progress2.py
