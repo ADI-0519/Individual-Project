@@ -361,6 +361,23 @@ def slides(summary, bindings):
             True,
             max_height=0.62,
         )
+    b_counts = {
+        key: summary["models"][key]["hard"]["B"]["Mixed512"]["complete_quartets"] for key in MODELS
+    }
+    c_counts = {
+        key: summary["models"][key]["hard"]["C"]["Mixed512"]["complete_quartets"] for key in MODELS
+    }
+    progress.text(
+        f"Mixed B → C panels: Llama {b_counts['llama']} → {c_counts['llama']}; "
+        f"Qwen {b_counts['qwen']} → {c_counts['qwen']} (of 384).",
+        0.85,
+        4.43,
+        11.7,
+        15,
+        style.TEAL,
+        True,
+        max_height=0.31,
+    )
     progress.text(
         "29,952 latent forwards + 3,072 fresh text generations completed.",
         0.85,
@@ -399,7 +416,7 @@ def slides(summary, bindings):
         max_height=0.28,
     )
     progress.notes = (
-        "C was withheld from probe fitting. A512 and Mixed512 are the previously frozen instruments; no fresh site, scaler, coefficient, threshold or prompt selection was fitted on C. The fixed primary is Llama Mixed512 minus A512 on C hard quartets; Qwen is a named secondary checkpoint. The 95% intervals resample 48 paired authored contexts and condition on the frozen fits, templates and bank. They exclude fitting/selection uncertainty. Both checkpoints share the contexts, so there are not 96 independent test contexts.\n\nAll fixed hard counts:\n"
+        "C was withheld from probe fitting. A512 and Mixed512 are the previously frozen instruments; no fresh site, scaler, coefficient, threshold or prompt selection was fitted on C. The fixed primary is Llama Mixed512 minus A512 on C hard quartets; Qwen is a named secondary checkpoint. Read absolute complete-panel rates alongside the paired contrast: a positive difference alone does not establish practical reliability. The displayed B-to-C counts describe the same Mixed512 instrument on the same context bank, not a new primary test. The 95% intervals resample 48 paired authored contexts and condition on the frozen fits, templates and bank. They exclude fitting/selection uncertainty. Both checkpoints share the contexts, so there are not 96 independent test contexts.\n\nAll fixed hard counts:\n"
         + json.dumps({key: summary["models"][key]["hard"] for key in MODELS}, indent=2)
         + provenance
     )
@@ -409,9 +426,16 @@ def slides(summary, bindings):
     text = {
         renderer: summary["prose"]["baseline"][renderer]["aggregate"] for renderer in ("B", "C")
     }
-    source = {
-        key: summary["models"][key]["source_A_Mixed_minus_A512"]["difference"] for key in MODELS
-    }
+    source = {key: summary["models"][key]["source_A_Mixed_minus_A512"] for key in MODELS}
+
+    def source_line(key, label):
+        value = source[key]
+        low, high = value["conditional_percentile_interval_95"]
+        return (
+            f"{label} Mixed - A512: {100 * value['difference']:+.2f} pp; "
+            f"95% CI [{100 * low:+.2f}, {100 * high:+.2f}] pp."
+        )
+
     control = {
         key: " / ".join(
             str(
@@ -435,7 +459,7 @@ def slides(summary, bindings):
         ),
         (
             "Source A change",
-            f"Source A change, Mixed - A512: Llama {100 * source['llama']:+.2f} pp; Qwen {100 * source['qwen']:+.2f} pp.\nA source counts and every fixed arm remain in the bound report.",
+            source_line("llama", "Llama") + "\n" + source_line("qwen", "Qwen"),
         ),
         (
             "Control transfer",
@@ -501,7 +525,7 @@ def slides(summary, bindings):
         next_steps.text(body, 1.6, y + 0.46, 10.6, 16, style.MUTED, max_height=0.65)
     next_steps.rect(0.75, 5.97, 11.8, 0.4, style.PALE)
     next_steps.text(
-        "PLAN: audited transfer complete > human validation + scoped BSPR > prospective replication",
+        "PLAN: audited test complete > human validation + scoped BSPR > prospective replication",
         0.95,
         6.04,
         11.35,

@@ -75,6 +75,11 @@ jobs:
           uv run --locked python scripts/replay_format_adaptation_text.py
           --report docs/results/lexical-controls-2026-11-27
           --output lexical-control-ci-fit-replay
+      - name: Replay complete fresh-transport metrics and raw prose decisions
+        run: >-
+          uv run --locked python docs/results/transport-2026-11-29/replay/replay_transport.py
+          --bundle docs/results/transport-2026-11-29/replay
+          --output transport-ci-replay.json
       - name: Retain coverage report
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
@@ -84,6 +89,7 @@ jobs:
             format-adaptation-ci-replay.json
             lexical-control-ci-audit/audit_receipt.json
             lexical-control-ci-fit-replay/replay_receipt.json
+            transport-ci-replay.json
           if-no-files-found: error
           retention-days: 14
 
@@ -119,6 +125,12 @@ jobs:
         run: uv run --locked --extra slides python -m pytest tests/test_format_adaptation_progress2.py -q
       - name: Check fresh-transport slide provenance and outcome-neutral layout
         run: uv run --locked --extra slides python -m pytest tests/test_transport_progress2.py -q
+      - name: Rebuild the completed audited fresh-transport update
+        run: >-
+          uv run --locked --extra slides python scripts/build_transport_progress2.py
+          --summary docs/results/transport-2026-11-29/report/summary.json
+          --manifest docs/results/transport-2026-11-29/report/manifest.json
+          --output .cache/transport-progress2-check
       - name: Rebuild the completed audited format-adaptation update
         run: >-
           uv run --locked --extra slides python scripts/build_format_adaptation_progress2.py
@@ -148,6 +160,7 @@ jobs:
             .cache/main-study-progress2-check/*
             .cache/main-study-progress2-complete-check/*
             .cache/format-adaptation-progress2-check/*
+            .cache/transport-progress2-check/*
           if-no-files-found: error
           retention-days: 14
 

@@ -274,10 +274,15 @@ def test_exact_four_slide_content_keeps_failure_both_sources_and_all_controls(tm
     assert "Aditya Ranjan" in strings[0] and "Listener Beliefs" in strings[0]
     assert "192/384" in strings[1] and "144/384" in strings[1]
     assert "+25.00 pp" in strings[1] and "29,952" in strings[1]
+    assert "Mixed B → C panels: Llama 192 → 192; Qwen 192 → 144 (of 384)." in strings[1]
     assert "UNQUALIFIED" in strings[2] and "32/1,536" in strings[2] and "64/1,536" in strings[2]
     assert "-12.50 pp" in strings[2] and "-25.00 pp" in strings[2]
+    assert "95% CI [-17.50, -7.50] pp" in strings[2]
+    assert "95% CI [-30.00, -20.00] pp" in strings[2]
     assert "96 / 96 / 96" in strings[2] and "48 / 48 / 48" in strings[2]
     assert "BF16 on CREATE (proposed)" in strings[3] and "has not been performed" in strings[3]
+    assert "audited test complete" in strings[3]
+    assert "positive difference alone does not establish practical reliability" in slides[1].notes
     assert all("SOFTWARE FIXTURE" in text for text in strings)
 
 
@@ -330,6 +335,7 @@ def test_positive_source_changes_keep_outcome_neutral_slide_wording(tmp_path):
     )
     notes = "\n".join(slide.notes for slide in slides)
     assert "Source A change" in text and text.count("+25.00 pp") >= 2
+    assert "95% CI [+20.00, +30.00] pp" in text
     assert "Source trade-off" not in text and "source costs" not in notes
     assert "withheld prompt format" in text and "unseen prompt format" not in text
     assert "Completed test: withheld format C" in text

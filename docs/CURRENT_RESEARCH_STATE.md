@@ -1,19 +1,26 @@
 # Verified continuation state: 29 November 2026
 
-## Running: frozen-instrument transport on 48 new contexts and withheld format C
+## Complete: repair repeats on B, but withheld C remains unreliable
 
-The fresh study was frozen and pushed at commit
-`91dff7df37950798e87ecb4ad22cde13469cbd3f`. Its durable worker started at
-18:55:22 UTC on 29 November. Preparation and authorization passed; the first
-Llama capture stage began at 18:58:16 UTC. This is an execution checkpoint,
-not a fresh scientific result or completion claim.
+The fresh study was frozen at commit `91dff7df37950798e87ecb4ad22cde13469cbd3f`
+before cohort calls. All eight stages completed; the main worker exited zero at
+21:22:42 UTC on 29 November. Reporting and native saved-score replay exited zero
+at 21:23:13. Both independently authored numerical audits passed. All 62 collected
+export/instrument files copied byte-exactly; relocated Windows replay passed with
+maximum metric discrepancy 2.22e−16. No current-study model worker remains active.
 
-The fixed inventory is 14,976 latent prefixes per checkpoint (Llama and Qwen),
-plus 3,072 fresh Qwen prose generations. The primary is Llama C-hard complete
-quartets, frozen Mixed512 minus A512; Qwen repeats the named secondary. The
-existing Offset instrument is defined on A/B only. There are zero new fits.
-All captures precede scientific analysis; two independently authored auditors
-then verify latent scores/statistics and raw prose parsing/counts.
+The completed inventory is 14,976 latent prefixes per checkpoint plus 3,072 fresh
+Qwen prose generations, with zero new fits. The shared 48 contexts are crossed
+under known A/B and withheld C. B hard panels improve 4→208/384 for Llama and
+4→147/384 for Qwen. Mixed C completes only 4/384 and 8/384: paired C-minus-B is
+−53.13 pp [−60.16, −46.09] and −36.20 pp [−41.41, −30.99].
+
+Retain the specified Llama C primary: Mixed-minus-A512 is +1.04 pp [+0.26, +2.08].
+This tiny positive difference is not reliable absolute transfer. Qwen's named
+secondary is +1.56 pp [+0.00, +3.12]. Offset is defined on A/B only. Source-A
+changes +3.12/−4.43 pp have intervals crossing zero, so no repeated source cost
+is established. Llama A512 C row accuracy is 75% but zero panels, all with three
+correct cells. Mixed C world changes flip 288/768 Llama and 286/768 Qwen verdicts.
 
 Both fixed prose prompts **failed capability qualification** on the 512 old
 A/B calls. The prescribed deterministic selection chose R1, still unqualified,
@@ -30,6 +37,9 @@ factor algorithm. See the [authoritative protocol](TRANSPORT_EXECUTION_PROTOCOL_
 [interpretation guide](TRANSPORT_INTERPRETATION_GUIDE_2026-11-29.md).
 
 The prior completed results and earlier negative primary below remain unchanged.
+Read the [new completed report and portable replay](results/transport-2026-11-29/README.md),
+[Hanqi briefing](HANQI_RESEARCH_UPDATE_2026-11-29.md) and
+[four-slide PDF](../presentations/progress2-transport-2026-11-29/Progress-2-fresh-context-transport.pdf).
 
 ## Latest follow-up: exposed-bank lexical controls completed and independently audited
 

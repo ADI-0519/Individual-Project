@@ -1,11 +1,19 @@
 # Fresh transport campaign: execution and continuation
 
+**Completed 29 November 2026.** All three captures and both analyses finished;
+both independent audits passed. The main worker exited zero at 21:22:42 UTC;
+reporting and native portable replay exited zero at 21:23:13. Relocated Windows
+saved-score replay also passed. These workers no longer need monitoring. See the
+[completed evidence package](results/transport-2026-11-29/README.md) and
+[Hanqi update](HANQI_RESEARCH_UPDATE_2026-11-29.md). The paths below preserve
+execution history and are not restart instructions for a new cohort.
+
 The scientific source and both independent auditors were frozen at commit
 `91dff7df37950798e87ecb4ad22cde13469cbd3f`, before any new-cohort forward.
 The branch is `research/matched-belief-main-study-v1`; PR 3 remains a draft.
 The [execution protocol](TRANSPORT_EXECUTION_PROTOCOL_V1.md) is authoritative.
 
-## What is running
+## Historical worker and frozen inputs
 
 The Windows-owned detached WSL worker started on **29 November 2026 at
 18:55:22 UTC**. Its Windows process ID at launch was 46348, parent 22672;

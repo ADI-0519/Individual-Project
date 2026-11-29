@@ -13,17 +13,29 @@ controlled study tests a frozen readout of sender-attributed current belief;
 this target is distinct from Apollo deception detection. See the
 [current research decision](docs/CURRENT_RESEARCH_STATE.md).
 
-**29 November: the fresh transport study is running.** The frozen instruments
-are being evaluated on 48 new contexts crossed under A/B and a third renderer C
-withheld from fitting: 29,952 latent prefixes across Llama and Qwen, followed by
-3,072 fixed Qwen prose generations. The single primary is Llama C-hard complete
-quartets, Mixed512 minus A512. There are zero new classifier fits. All captures
-precede analysis and two independent reconstructions; no fresh scientific result
-is claimed yet. Both old A/B prose candidates failed capability qualification;
-the deterministically selected R1 remains an **unqualified** comparator.
-Human semantic review is still incomplete. Read the
-[final protocol](docs/TRANSPORT_EXECUTION_PROTOCOL_V1.md),
-[execution runbook](docs/TRANSPORT_CAMPAIGN_RUNBOOK_2026-11-29.md) and
+**29 November: the complete fresh-context study finds repair without reliable
+withheld-format transfer.** All 29,952 latent prefixes and 3,072 fresh prose
+generations completed; both independent audits and relocated saved-score replay
+passed. The frozen instruments were tested on the same 48 new context clusters
+under known A/B and withheld C. There were zero new classifier fits.
+
+| Complete hard panels | Llama 3.1 8B | Qwen 2.5 7B |
+| --- | ---: | ---: |
+| Known B: A512 → Mixed512 | 4 → **208/384** | 4 → **147/384** |
+| Withheld C: A512 → Mixed512 | 0 → **4/384** | 2 → **8/384** |
+
+The paired Mixed C-minus-B differences are −53.13 pp [−60.16, −46.09] and
+−36.20 pp [−41.41, −30.99]. The specified Llama C primary remains +1.04 pp
+[+0.26, +2.08], but 4/384 absolute completion does not establish useful transfer.
+Llama A512's 75% C row accuracy also hides zero complete panels: every panel has
+exactly three correct cells. Human semantic review is incomplete and the fixed
+prose extractor remains **unqualified**; this is an instrument reliability
+finding, not evidence of spontaneous anticipation or natural deception detection.
+
+Read the [Hanqi update](docs/HANQI_RESEARCH_UPDATE_2026-11-29.md),
+[complete evidence and replay](docs/results/transport-2026-11-29/README.md),
+[four-slide PDF](presentations/progress2-transport-2026-11-29/Progress-2-fresh-context-transport.pdf),
+[frozen protocol](docs/TRANSPORT_EXECUTION_PROTOCOL_V1.md) and
 [interpretation guide](docs/TRANSPORT_INTERPRETATION_GUIDE_2026-11-29.md).
 
 **27 November: the fresh matched-budget adaptation study is complete.**

@@ -1,0 +1,29 @@
+{
+  "schema": "transport-analysis-manifest-v1",
+  "status": "complete",
+  "created_at": "2026-11-29T21:21:52.578295+00:00",
+  "input_sha256": {
+    "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/qwen/rows.json": "d69054139179f6c44023f8004b14ea7a039f8d6dc2b9a9ceb6e9dbd63ca6cac6",
+    "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/qwen/features.npz": "82d7d1619f33fd05f4d4603f8a5e59c6f1c5024eaf4d551ec924c9569fd0b1ff",
+    "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/qwen/manifest.json": "0f37a3150c49882bbc3c40290eade7f2ab45684b01e294dfa62010318656de9f"
+  },
+  "frozen_fit_sha256": {
+    "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/qwen_fit/settings.json": "a15fee58af86acb52294ad150fc640e0ab5d4a890c8b7a7d6bd19cc423df1efd",
+    "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/qwen_fit/coefficients.npz": "7cef3c5257a66309b12f0847414900063f9c09ec33107beeb1c258269348180c",
+    "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/qwen_fit/fit_manifest.json": "768a9ecb8ea2cbbac67a911ddcbf2e2db40070d5514aca716c9122dbe79611f2"
+  },
+  "output_sha256": {
+    "predictions.npz": "337b9b927eb533922b02263ed7741b923bb91beeb157f8be027ba2b372203ae1",
+    "results.json": "d34bee81c3a865e33519e0602ed68c325a41c52e9cc3d68cd87d794651e78662"
+  },
+  "source_sha256": "1a58134fd5366c643c68d2cfaa3c552ef5d712ce96174032caaa9e9d1e4e729a",
+  "classifier_fits": 0,
+  "row_metadata_sha256": "728cd96fec05e4d5d3e7f4bbc19005e91835444c979747818ecfe64a19f23b88",
+  "journal_verification": {
+    "completed_rows_verified": 14976,
+    "selected_feature_rows_verified": 14976,
+    "output_rows_verified": 14976,
+    "prepared_protocol_sha256": "5045a34df9056cc8e3e71107308931e66762756bb3db55a3a723ff7387f4423e",
+    "authorization_sha256": "67ad0e00a2200b7d3338d51ff678f1f6a80fd97adf61b6ef3b994dfa3bd56e38"
+  }
+}
