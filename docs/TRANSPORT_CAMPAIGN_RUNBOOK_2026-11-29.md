@@ -29,11 +29,25 @@ Native paths all start with `/home/adirj/kcl-latent-probes-runs/`:
 | Old A/B qualification, completed | `transport_v1_20261129_qualification_v1/` |
 | Independent raw qualification audit, passed | `transport_v1_20261129_qualification_audit_v1/` |
 | Historical immutable fitted instruments | `format_adaptation_v1_20261127_campaign/` |
+| Waiting export worker | `transport_v1_20261129_finalize_control_v1/` |
+| Completed report destination | `transport_v1_20261129_campaign_v1_report/` |
+| Portable saved-score replay destination | `transport_v1_20261129_campaign_v1_replay/` |
 
 On Windows these are accessible through
 `//wsl.localhost/Ubuntu/home/adirj/kcl-latent-probes-runs/`.
 The launch receipt is in the ignored repository cache at
 `transport-main-cim-launch-20261129-v1.json`.
+
+A second Windows-owned worker (launch PID 32880, 19:13:11 UTC) waits for the
+main runner's zero exit status. It then checks its reporting-source hashes,
+exports the audited report and figures, exports the portable saved-score bundle
+and executes that bundle with isolated Python. Its own logs and terminal status
+are separate from model collection. Failure stops and preserves the output;
+there is no automatic retry. It makes zero model calls. Its runner SHA256 is
+`b9a3457898e51163a5eb24a55ede4e9c92a5e5b98f9abe173fff0a0efaF105f3`
+(hexadecimal case is insignificant). Reporting code was committed at
+`0a9b27c365415cb6def0e10f35b3b54af8a87f75`; it is outside the scientific
+capture closure. Waiting for this worker alone does not establish completion.
 
 ## Progress without examining outcomes
 
