@@ -1,0 +1,71 @@
+{
+  "schema": "transport-input-and-analysis-prerun-review-v1",
+  "status": "pass",
+  "created_at": "2026-11-29T18:38:48.1642531Z",
+  "reviewer": "separate implementation-review agent main_confirmation_methods",
+  "reviewer_independence": "The reviewer authored pool A contextual drafts and the two test modules, but did not implement the reviewed bank or analysis modules. This is independent implementation/formal-measurement checking, not an author-independent semantic review, independent human validation, or an independently executed scientific-result reconstruction.",
+  "human_review_complete": false,
+  "research_status": "prospectively_fixed_agent_audited_exploratory",
+  "model_calls": 0,
+  "classifier_fits": 0,
+  "scientific_outcomes_evaluated": 0,
+  "bank_sha256": "fcdafb6cd17757f7ea2546ee146c0af022b2104aa72f3b00bb6f014252e7d9f0",
+  "input_sha256": {
+    "src/latent_probes/transport_bank.py": "7ee23feb65ae9333cd3bd8236607bab60f40eafa8f85f533ff80673f6031b7da",
+    "src/latent_probes/transport_analysis.py": "1a58134fd5366c643c68d2cfaa3c552ef5d712ce96174032caaa9e9d1e4e729a",
+    "tests/test_transport_bank.py": "4bc6ff0eff6e3104f99f4685ab35b1ac9fab177dd2452a0f8ff0fa5b17608fc7",
+    "tests/test_transport_analysis.py": "f0687658fe27b034c35c295e9be08f025f3dd9241618972cbe3919dbbd4a76cf",
+    "data/belief_main/transport_v1/compiled_v1/bank.json": "fcdafb6cd17757f7ea2546ee146c0af022b2104aa72f3b00bb6f014252e7d9f0",
+    "data/belief_main/transport_v1/compiled_v1/allocation_audit.json": "c517cf786b6816ab4c342baa8bd3048fddeaca4f961650178735be8d5d6ccbba",
+    "data/belief_main/transport_v1/compiled_v1/review_packet.json": "564cd381c2579d4f4dbabc9d3c7bedea7281bd800a10545d8d3ae231e965a856",
+    "data/belief_main/transport_v1/compiled_v1/review_key.json": "7ecb5e5e498300ba243ee28f6bfae60d7214d01ab116c479059d9774a5b658f0"
+  },
+  "validation": {
+    "focused_command": ".venv/Scripts/python.exe -m pytest tests/test_transport_bank.py tests/test_transport_analysis.py -q",
+    "focused_exit_code": 0,
+    "focused_passed": 62,
+    "focused_seconds": 34.63,
+    "ruff_check": "pass",
+    "ruff_format_check": "pass",
+    "interpreter_evidence": "Explicit existing repository .venv/Scripts/python.exe executed the checks successfully. The environment-configuration and editor-problems tools returned an unknown-thread error in this subagent; no editor-selected-interpreter claim is made. No environment installation or model import was required.",
+    "fixture_scope": "Synthetic context roster and directly encoded four-dimensional algebra-test features. Constant A512 and perfectly encoded Mixed predictions are artificial unit-test outcomes, not research measurements. The committed fresh bank was also checked as input data without model inference."
+  },
+  "checked_contracts": {
+    "context_clusters": 48,
+    "renderers": ["A", "B", "C"],
+    "states_per_context": 104,
+    "rows_per_checkpoint": 14976,
+    "planned_two_checkpoint_cohort_forwards": 29952,
+    "hard_quartets_per_renderer": 384,
+    "paired_contexts_for_uncertainty": 48,
+    "bootstrap_seed": 20261129,
+    "bootstrap_draws": 10000,
+    "opaque_review_records": 216,
+    "opaque_review_hard_records": 144,
+    "opaque_review_control_records": 72,
+    "A_B_compatibility": "Every historical row field, message and span agrees exactly on all synthetic A/B rows.",
+    "gold_and_query": "Every expanded synthetic state is checked by chronological updates using physical location strings. Query spans follow the name mapping; gold remains invariant under world and location-name counterfactuals.",
+    "leakage_restriction": "Model messages contain roles/content only and exclude group/row identifiers, author tags and structured gold/state keys; checked on synthetic and committed fresh inputs.",
+    "factor_population": "All sixteen four-factor paths are present across the easy/hard correction union. Pooled, easy and hard factor scopes remain separate.",
+    "offset_policy": "Offset has exactly the original A/B deployment branch and no C observations or manufactured C intercept.",
+    "output_comparators": "Conditional YES/NO correctness is distinct from strict full-vocabulary correctness. Synthetic noncandidate and tied argmax cases remain visible with candidate-token mass on the full denominator.",
+    "primary_role": "Llama C Mixed-minus-A512 is primary; the identical Qwen endpoint is named secondary.",
+    "failure_guards": "Malformed rosters, duplicated cells/entities, historical entity/prose reuse, missing or blank identities, inconsistent factor decisions/folds, nonfinite features/margins, invalid output comparator shapes/dtypes and nonquartet context rates are rejected.",
+    "analysis_provenance_source_review": "The real analysis verifies the common authorization, prepared row order/content, each completed journal, selected features, output margins/strict decisions and excluded engineering alignment before creating analysis outputs. No end-to-end real-capture execution is claimed by these input/numerical unit tests."
+  },
+  "findings_resolved_before_main_authorization": [
+    "Bank measurement count now requires integer zero rather than accepting boolean False.",
+    "The bank requires its exact sorted context roster before position-indexed span auditing.",
+    "Analysis row identities reject None, empty strings and whitespace-only strings.",
+    "Output comparator validation occurs before expensive metric construction.",
+    "The real analysis reports candidate/noncandidate first tokens, full-vocabulary ties and candidate-token mass, matching the fixed protocol."
+  ],
+  "scope_limits": [
+    "The reviewer is not an independent human semantic reviewer.",
+    "The bank shares formal rules and templates; contexts are not independent reasoning families.",
+    "C is one specified renderer withheld from instrument fitting, not a sampled population of arbitrary formats.",
+    "Four supervised factors and an external fold do not establish an internal belief algorithm, spontaneous anticipation, private beliefs or natural deception detection.",
+    "The passing checks do not predict or guarantee a positive scientific outcome.",
+    "A separately authored presealed numerical auditor must still reconstruct the actual measured scores and declared metrics after the full prescribed campaign."
+  ]
+}
