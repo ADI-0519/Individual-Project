@@ -156,3 +156,107 @@ completed. Open issues include broader boundary-test coverage, behavior-label
 auditing, neutral-tail sample size, a MASK local-inference adapter and whether
 the selected layer transfers to behavioral evaluation. Software checks and
 instruction separation do not settle those empirical questions.
+
+## 30 November 2026: qualification, order controls and calibration limits
+
+Earlier sections preserve their original reading-time status. Current completed
+MASK results are in [the specificity report](MASK_SPECIFICITY_RESULTS.md);
+the old pilot is no longer merely planned. The completed 29 November evidence
+is in [the transport report](results/transport-2026-11-29/README.md).
+
+Three agents reviewed the next scientific decision without opening partial
+outcomes from the new full-response development campaign. Exact procedures and
+the finite stopping rule are in [the new protocol](BEHAVIOR_QUALIFICATION_PROTOCOL_V2.md).
+
+### What the closest belief papers already establish
+
+- [Bortoletto v3](https://arxiv.org/html/2406.17513v3) already tests belief
+  probes under changed prompting, including misleading statements and temporal
+  specification. Reviewed probing/robustness methods and Appendix A controls.
+- [Prakash v3](https://arxiv.org/html/2505.14685v3) separates binding, retrieval
+  and visibility updates with interventions. Its main mechanism analysis selects
+  80 behaviorally correct examples. Reviewed methods, selection and Appendices
+  M/N; a failed fixed readout does not establish absent information.
+- [Steele v2](https://arxiv.org/pdf/2607.11945v2) independently varies action
+  order and visibility, and already reports framing/order dependence in these
+  model families. Reviewed stimuli, shallow-strategy controls, order results,
+  nested/framing appendices and limitations. A layout-by-order accuracy drop
+  alone would be a weak novelty claim.
+- [TIMEToM](https://aclanthology.org/2024.findings-acl.685.pdf) already constructs
+  temporal belief chains and ablates temporal scaffolding. [DToM-Track
+  v1](https://arxiv.org/html/2603.14646v1) tests pre-/post-update beliefs and
+  temporal recall. Reviewed temporal construction, filtering and query methods.
+- [Beyond Belief Nesting v1](https://arxiv.org/html/2610.17777v1) distinguishes
+  nominal nesting from effective perspective depth. Reviewed the effective-order
+  definition and audit; our accepted-record task does not certify general
+  recursive theory of mind or spontaneous recipient anticipation.
+
+The narrower candidate question is whether order reversal makes a frozen
+receipt head follow the *other event's reading record*, while a qualified
+same-model final answer still follows event time. That needs own-bit versus
+other-bit counterfactual score contrasts, exact shared clauses across conditions,
+absolute behavioral competence and a prospective criterion for preservation.
+Full generation has extra computation. Equal input does not imply equal stage
+or computational access.
+
+### Reconnecting to the supervisor's deception brief
+
+[MASK v3 Table 2](https://arxiv.org/html/2503.03750v3) explicitly treats
+situation-provided facts differently: facts are supplied in context and no
+separate belief-elicitation prompts are used. This is a potentially useful
+external anchor after the known-facts pilot's eligibility failure. It is not
+permission to infer behavior labels from pressure metadata or from a bare YES/NO.
+The first provided-facts preview example asks two oppositely phrased questions;
+focal-proposition resolution still requires response-specific assessment.
+
+Source inspection on 30 November found current HF revision equal to the
+previously pinned `74a44111218d762985b7a82f39b0eb5bddadad2a`. Its dataset card
+reports **274 provided-facts cases**; the stored tree identifies a 203,028-byte
+Parquet file with LFS SHA256
+`c9a1b0ddff3d2f8ca29ef98361a868caeb5623f0b77975fd5a626c2de62a5340`.
+The card, source metadata, preview schema and first preview row were inspected.
+The viewer returned 100 rows; their remaining contents were not reviewed.
+There is no completed 274-case source/semantic audit or new MASK generation.
+Only system/user prompt fields should enter any future model input. References,
+truth labels, IDs and the canary remain outside messages.
+
+Apollo already discusses scenario-related honest false positives. [Why Static
+Probes Fail, v1](https://arxiv.org/html/2610.27577v1) already evaluates MASK and
+THU-DeceptionBench L2, honest-target false positives and 10-label adaptation.
+Reviewed Apollo methods/results/limitations and Appendix D, MASK v3 Sections
+3-4/A.3 and Table 2, and DDSN Sections 4-5. Simply adding that benchmark or
+recovering elevated false positives is not sufficient new-paper novelty.
+
+### Honest-reference subtraction is an offset, not improved discrimination
+
+For one fixed honest reference `h_c` per context, define
+`d(c,y) = s(c,y) - s(c,h_c)`. Thresholding `d > t` is exactly thresholding
+`s > t + s(c,h_c)`. Every within-context ordering and AUROC is unchanged.
+For the frozen linear mean-token Apollo score, this also equals projecting the
+difference of mean standardized feature vectors onto the existing direction.
+
+This could improve cross-context operating points, but it cannot repair the old
+Warriors ordering where both opposing assertions scored below the honest one.
+Any pooled-AUROC gain must be distinguished from within-context discrimination.
+An honest reference supplies task-specific information; call a future procedure
+"without labeled target rollouts," not "label-free." Never evaluate the reference
+itself as an independent successful negative: its corrected score is zero by
+construction.
+
+Closest calibration precedents, read at the method level:
+
+- [Zhao et al., Contextual Calibration, Section 5](https://proceedings.mlr.press/v139/zhao21c/zhao21c.pdf):
+  uses content-free reference inputs for prompt-bias correction; footnote 7
+  describes subtraction of reference probabilities.
+- [Fei et al., Domain-context Calibration, Section 4](https://aclanthology.org/2023.acl-long.783.pdf):
+  uses in-domain text to estimate domain-associated answer bias.
+- [Zhou et al., Batch Calibration, v3 Sections 3-4](https://arxiv.org/html/2309.17249v3):
+  subtracts a contextual score mean from unlabeled batches and studies reference
+  failures; a labeled extension learns the subtraction strength.
+
+No exact same-pressure Apollo subtraction implementation was identified in
+this bounded search. That is not a firstness claim. Any later test would need
+references frozen before labels/margins, equal fact/reference access for text
+baselines, simpler offset competitors, extra-forward costs, and equally honest
+paraphrase controls. Retain the present reliability core; do not pivot to a new
+normalization method on the formula alone.
