@@ -1,5 +1,13 @@
 # Verified continuation state: 30 November 2026
 
+The [new scope/novelty decision assessment](RESEARCH_DIRECTION_DECISION_2026-11-30.md)
+clarifies the original-brief gaps and the limits of other-record sensitivity.
+The [new order-study proposal](PRESENTATION_ORDER_STUDY_PROPOSAL_V1.md) is a
+readout-only option, not resumed behavioral qualification or an execution seal.
+The [actual fitting-balance audit](validation/2026-11-30-receipt-training-balance-audit-v1.json)
+finds fully crossed receipt bits on supported cells, plus conditional
+world/name/format couplings. Do not claim complete source decorrelation.
+
 ## Complete: finite full-response qualification failed; retain the new score lead
 
 Both checkpoints completed 512 paired captures/responses each at 02:09 UTC.

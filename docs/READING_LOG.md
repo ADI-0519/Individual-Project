@@ -298,3 +298,42 @@ A separately authored NumPy reconstruction checked 13,728 aggregate fields,
 sign counts and ranks; the maximum arithmetic discrepancy was 1.78e-15.
 This motivates a narrower test while retaining the original primary and all
 limits on order localization, mechanism, semantics and fresh confirmation.
+
+## 30 November: scope and novelty decision review
+
+The [decision assessment](RESEARCH_DIRECTION_DECISION_2026-11-30.md) maps the
+completed evidence to the supplied deception/omission brief. Three independent
+agents reviewed scope, closest methods and next-study identification. The
+[order-study proposal](PRESENTATION_ORDER_STUDY_PROPOSAL_V1.md) is a readout-only
+option; it is not a preregistration, supervisor approval or a running study.
+
+New close prior: [Ayal Klein, v1](https://arxiv.org/html/2611.07805v1),
+*Decodability Is Not Validity*. Read target/nuisance definitions, methods,
+counterfactual/placebo controls, development selection and discussion. Generic
+nuisance sensitivity is already studied; it is not our novelty claim.
+
+The three supplied foundations were rechecked at relevant method/control
+sections. [Bürger, NeurIPS version](https://proceedings.neurips.cc/paper_files/paper/2024/file/f9f54762cbb4fe4dbffdd4f792c31221-Paper-Conference.pdf),
+Section 5 and Appendices D/F, separates direction from bias failures; F.4 already
+tests incentive-versus-behavior confusion on six honest incentivized responses.
+[Levinstein/Herrmann's accessible v1](https://arxiv.org/html/2307.00175),
+Sections 4.3–4.6/4.9, distinguishes successful prediction from model credences.
+[Orgad's final ICLR paper](https://proceedings.iclr.cc/paper_files/paper/2025/file/a712d461e57201efe35d429a6f1731c1-Paper-Conference.pdf),
+Sections 3–4, motivates token and logit controls; its absolute-AUC convention
+should not be silently imported into a frozen-orientation reliability test.
+These are targeted readings, not claims of full independent reproductions.
+
+[Sachin Kumar's v1](https://arxiv.org/html/2605.27958v1), Sections 4.5/5.3.1,
+already trains on four styles and tests the remaining four. Instruction-proxy
+labels include failed deception, so the reported robustness is not independent
+proof of behavioral specificity. This narrows the candidate repair/transport claim.
+
+An additional [actual training-allocation audit](validation/2026-11-30-receipt-training-balance-audit-v1.json)
+verifies both models' original plans, captured messages and fitted IDs. Receipt
+bits are fully crossed conditional on supported cells. World, name and renderer
+have within-context support couplings; full nuisance decorrelation is unproven.
+No model call, fitting, activation loading or completed-result alteration occurs.
+An independent agent reconstructed the counts from native captures and frozen
+training IDs, without importing the audit or producer. This balance audit does
+not erase the separately documented Apollo causal-history overlap or substitute
+for independent human semantic validation.

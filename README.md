@@ -13,6 +13,12 @@ controlled study tests a frozen readout of sender-attributed current belief;
 this target is distinct from Apollo deception detection. See the
 [current research decision](docs/CURRENT_RESEARCH_STATE.md).
 
+The [scope and novelty decision review](docs/RESEARCH_DIRECTION_DECISION_2026-11-30.md)
+maps the completed work against the supervisor's original brief and gives a
+bounded [presentation-order proposal](docs/PRESENTATION_ORDER_STUDY_PROPOSAL_V1.md).
+These are assessment/proposal documents; the original deception/omission
+deliverables are not complete and no new study is launched by them.
+
 **30 November: the saved-score follow-up identifies other-record sensitivity.**
 Across all four receipt cells, the Mixed512 C score ranks the other record more
 strongly than its intended record for both Llama heads and Qwen B1. Qwen B2 is

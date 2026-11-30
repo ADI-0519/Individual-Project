@@ -8,6 +8,12 @@ fixed full-response comparison has now finished: **neither candidate qualifies**
 We have a more specific readout hypothesis, but no qualified behavioral comparator
 or fresh evidence of spontaneous second-order belief.
 
+The subsequent [scope and novelty assessment](RESEARCH_DIRECTION_DECISION_2026-11-30.md)
+maps this evidence to the original deception/omission deliverables. Stronger
+other-record sensitivity can coexist with positive intended-record sensitivity;
+it does not establish a role swap. The [bounded order-study proposal](PRESENTATION_ORDER_STUDY_PROPOSAL_V1.md)
+is a readout-only option, not a running study or a resumed behavioral comparison.
+
 ## What the new score analysis establishes
 
 Each matched panel contains all four combinations of the first and replacement
