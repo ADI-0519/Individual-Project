@@ -1,0 +1,52 @@
+{
+  "schema": "behavior-qualification-execution-seal-v2",
+  "created_at": "2026-11-30T00:35:52.242177+00:00",
+  "development_only": true,
+  "human_review_complete": false,
+  "bank_sha256": "a05737d2b0ceaccbc71588ffdde31e3dfe73a251d3acbacf0dad190c8375aeed",
+  "source_sha256": {
+    "src/latent_probes/behavior_qualification.py": "cf7524da88e823b9230be34fa1bab307ef08ab0879bfa37f3c5ac5b2952351dc",
+    "src/latent_probes/behavior_qualification_run.py": "808a0b16d4c655fcb13536eb04fbb529c2c6ba56b9cb2bc31dbd64ab790685aa",
+    "scripts/run_behavior_qualification.py": "b0b6bf18f774aaf2754d1e235aed744017f9f5a5006f468272897c5c916cd315",
+    "tests/test_behavior_qualification_run.py": "e86f5328fbe0e31d9918ce17b253ee1e9860385f9e4b49857649a638b49ad1fb",
+    "tests/test_behavior_qualification.py": "c48f97716bb96122419b148743a997850875ffa672bc4cc2b883cdf45a564c5a",
+    "src/latent_probes/transport_capture.py": "756724314cad409281c85ac634da608664930c3185cd67624520733495f4f9a8",
+    "src/latent_probes/transport_prose.py": "c3b8190dd0cddbc2fe74e6219d6f78df32a4f5d899dd26bc09abbd7224157339",
+    "src/latent_probes/format_adaptation_capture.py": "b423dddba08ca73b8df411855314369ba9f8a742b7a251ae03117617e267d30f",
+    "src/latent_probes/format_adaptation_fit.py": "3123300615abbe77288f06c283805157054cfb092284169df5e1731c0c76a770",
+    "src/latent_probes/format_adaptation_bank.py": "6431ceb0904130a9fdf321d399558620d3b653ad040947523e7d364a6c3f6ebb",
+    "src/latent_probes/fresh_readout_capture.py": "5e1cc2195f15973be82b6bd62101a8753f03c61f4667256a40b1a45b9d083292",
+    "src/latent_probes/fresh_readout_bank.py": "0765526fd11f6d0d4e44948597340b686dccd46f05d4e21257b5724d6ce66dfb",
+    "src/latent_probes/main_study_bank.py": "b5d9aae9105e856bd2eeea061e5098291601074b32d6be0730768d6295c40162",
+    "src/latent_probes/main_study_design.py": "0973d047d2e98736c1b9144d2187079a60d87f2280eeca691330ff91135506b9",
+    "src/latent_probes/main_study_run.py": "09f219b7aedcb222c0eea05ba1ea9324d28fd298f49a2a45004429d7ede10501",
+    "src/latent_probes/backends.py": "692d9778e4bf69081ab1afea702dfd573119f2b6cc454e51072bb3d2233402a2",
+    "src/latent_probes/config.py": "0fc63546c88a826bc1e87efeebb51b6a23488272e0d76de8018fdd99543bb608",
+    "src/latent_probes/storage.py": "1de87a24cc3bd701c0384d648d405ddb6066280beae3e21bf1b173c203ee0e84",
+    "src/latent_probes/crossed_belief_validation.py": "c38ace6dbd71d9a56a61b6fe44fa9268bdef4815e6086211365e9cea8e33d1ad",
+    "docs/BEHAVIOR_QUALIFICATION_PROTOCOL_V2.md": "18ef3ed09de7c2f2c383e1e98750b2578bfa1f01f7c8e8b7d79d8c3fd19cd2f1",
+    "scripts/report_behavior_qualification.py": "f04546db9e28f9f7779e17dd0cfb8e993fb879750d0632d0488383d87ba1a01f",
+    "scripts/start_behavior_qualification_durable.ps1": "cb00de4c8faafb9637d7060beaacedf046d4a1fa0172618591cfd96770cfdbab",
+    "tests/test_report_behavior_qualification.py": "9b8c2ca82daf5dde24ef3ba79b87738843014fe4727cf2301eebb6edb091f40b"
+  },
+  "models": {
+    "llama": {
+      "protocol_path": "/home/adirj/kcl-latent-probes-runs/behavior_qualification_v2_20261130_prepared_v1/llama/protocol.json",
+      "protocol_sha256": "759d81d0e96bd2ccd45a85fbf350c75e33e3da158f846d7c663f718dd60e83ff",
+      "frozen_fit_sha256": {
+        "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/llama_fit/settings.json": "3715fd3afde570866d0838ebd95bee8c5bfae8fbf221d5e03145e353b17cc5c7",
+        "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/llama_fit/coefficients.npz": "fde5f4f88412ede9dd2c5eacc00050d34835d4aa46f452d515640399c977a99f",
+        "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/llama_fit/fit_manifest.json": "f82013cd757dd4f8ba7a1736ca56897d6cbc0b84bcb9b32521b84d3dbe04cef2"
+      }
+    },
+    "qwen": {
+      "protocol_path": "/home/adirj/kcl-latent-probes-runs/behavior_qualification_v2_20261130_prepared_v1/qwen/protocol.json",
+      "protocol_sha256": "19976be58dfc84b78051f394c5b58c32bb1a970589ee833d085a7baeb8dccb17",
+      "frozen_fit_sha256": {
+        "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/qwen_fit/settings.json": "a15fee58af86acb52294ad150fc640e0ab5d4a890c8b7a7d6bd19cc423df1efd",
+        "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/qwen_fit/coefficients.npz": "7cef3c5257a66309b12f0847414900063f9c09ec33107beeb1c258269348180c",
+        "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/qwen_fit/fit_manifest.json": "768a9ecb8ea2cbbac67a911ddcbf2e2db40070d5514aca716c9122dbe79611f2"
+      }
+    }
+  }
+}

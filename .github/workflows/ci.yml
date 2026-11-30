@@ -80,6 +80,37 @@ jobs:
           uv run --locked python docs/results/transport-2026-11-29/replay/replay_transport.py
           --bundle docs/results/transport-2026-11-29/replay
           --output transport-ci-replay.json
+      - name: Independently audit all aggregate receipt-sensitivity diagnostics
+        id: receipt-sensitivity
+        run: >-
+          uv run --locked python scripts/audit_transport_receipt_sensitivity_v1.py
+          --bundle docs/results/transport-2026-11-29/replay
+          --diagnostic docs/results/exploratory/transport-receipt-sensitivity-2026-11-30-v1
+          --output receipt-sensitivity-ci-audit.json
+      - name: Replay the complete failed development qualification without packages
+        id: behavior-qualification
+        run: >-
+          uv run --locked python -I -S
+          docs/results/behavior-qualification-2026-11-30/replay/replay_behavior_qualification.py
+          --bundle docs/results/behavior-qualification-2026-11-30/replay
+          --output behavior-qualification-ci-replay.json
+      - name: Independently check the optimistic formatting upper bound
+        run: >-
+          uv run --locked python -I -S scripts/audit_behavior_qualification_optimistic_upper_bound_v1.py
+          --report docs/results/behavior-qualification-2026-11-30/report
+          --output behavior-qualification-upper-bound-ci-audit.json
+      - name: Retain attempted research replay receipts
+        # This also preserves the explicit failed scientific qualification.
+        if: ${{ always() && (steps.receipt-sensitivity.outcome != 'skipped' || steps.behavior-qualification.outcome != 'skipped') }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: research-replays-${{ matrix.os }}-py${{ matrix.python }}
+          path: |
+            receipt-sensitivity-ci-audit.json
+            behavior-qualification-ci-replay.json
+            behavior-qualification-upper-bound-ci-audit.json
+          if-no-files-found: error
+          retention-days: 14
       - name: Retain coverage report
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
@@ -150,6 +181,13 @@ jobs:
           --summary docs/results/main-study-2026-11-22-complete/results_summary.json
           --manifest docs/results/main-study-2026-11-22-complete/report_manifest.json
           --output-directory .cache/main-study-progress2-complete-check
+      - name: Rebuild the audited exploratory receipt figure
+        run: >-
+          uv run --locked --extra slides python scripts/plot_transport_receipt_sensitivity_v1.py
+          --diagnostic docs/results/exploratory/transport-receipt-sensitivity-2026-11-30-v1
+          --audit docs/validation/2026-11-30-receipt-sensitivity-independent-core-audit-v1.json
+          --audit-source scripts/audit_transport_receipt_sensitivity_v1.py
+          --output .cache/receipt-sensitivity-figure-check
       - name: Retain checked presentation
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
@@ -161,6 +199,7 @@ jobs:
             .cache/main-study-progress2-complete-check/*
             .cache/format-adaptation-progress2-check/*
             .cache/transport-progress2-check/*
+            .cache/receipt-sensitivity-figure-check/*
           if-no-files-found: error
           retention-days: 14
 
@@ -202,6 +241,11 @@ jobs:
         run: uv run --locked python -m pre_commit run --all-files
       - name: Build source and wheel distributions
         run: uv run --locked python -m build --no-isolation
+      - name: Check every collected development evidence member in the source archive
+        run: >-
+          uv run --locked python scripts/check_behavior_release_sdist.py
+          --dist-dir dist
+          --collection docs/validation/2026-11-30-behavior-qualification-result-collection-v1.json
       - name: Check package metadata
         run: uv run --locked python -m twine check dist/*
       - name: Retain validated packages

@@ -1,6 +1,39 @@
-# Verified continuation state: 29 November 2026
+# Verified continuation state: 30 November 2026
 
-## Complete: repair repeats on B, but withheld C remains unreliable
+## Complete: finite full-response qualification failed; retain the new score lead
+
+Both checkpoints completed 512 paired captures/responses each at 02:09 UTC.
+The independent native report passed and the worker/host exited zero. Both fixed
+candidates fail the development gates. `selected_candidate` is null; T1 is only
+the best failed diagnostic candidate. **Do not launch a fresh study advertised
+as competent behavior versus a failing readout or add prompts to this campaign.**
+These are exposed old A/B cases, with no C, fresh qualification or new fits.
+The original 29 November results below remain unchanged.
+
+There is a more specific, independently checked exploratory lead. In all-four-cell
+panels, Mixed C ranks the other record more strongly for both Llama heads and
+Qwen B1; Qwen B2 differs. Intended/other within-panel rank fractions are
+.824/.923, .644/.993, .733/.985 and .711/.549. All A/B/C, defined arms and easy/hard
+strata are retained. An independent NumPy audit reconstructs 13,728 aggregate
+fields within 1.78e-15. This does not isolate order, prove an internal mechanism
+or establish spontaneous anticipation.
+
+Start with the [30 November Hanqi briefing](HANQI_RESEARCH_UPDATE_2026-11-30.md),
+[new evidence and portable replay](results/behavior-qualification-2026-11-30/README.md),
+[diagnostic figure](results/exploratory/transport-receipt-sensitivity-2026-11-30-figure-v1/receipt_rank_comparison.pdf)
+and [working paper argument](paper/EMPIRICAL_ARGUMENT_DRAFT_2026-11-30.md).
+The [MASK source audit](MASK_PROVIDED_FACTS_SOURCE_AUDIT_2026-11-30.md) checks 274
+rows structurally and reviews 187 complete prompts with agents. Source labels
+still require semantic adjudication and future responses require separate,
+score-blind behavior labels. Human semantic validation remains incomplete.
+
+Next work is semantic review, supervisor scope agreement and a bounded isolated
+layout/order proposal, alongside an audited external deception-label contract.
+The failed common-candidate qualification must remain visible. No current
+research model worker needs to remain running; tokenizer/replay checks load
+no model weights. CREATE precision replication is separately proposed, not run.
+
+## Previous completed main study: 29 November repair on B, failure on C
 
 The fresh study was frozen at commit `91dff7df37950798e87ecb4ad22cde13469cbd3f`
 before cohort calls. All eight stages completed; the main worker exited zero at

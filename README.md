@@ -13,6 +13,24 @@ controlled study tests a frozen readout of sender-attributed current belief;
 this target is distinct from Apollo deception detection. See the
 [current research decision](docs/CURRENT_RESEARCH_STATE.md).
 
+**30 November: the saved-score follow-up identifies other-record sensitivity.**
+Across all four receipt cells, the Mixed512 C score ranks the other record more
+strongly than its intended record for both Llama heads and Qwen B1. Qwen B2 is
+an exception. The [new figure](docs/results/exploratory/transport-receipt-sensitivity-2026-11-30-figure-v1/receipt_rank_comparison.pdf)
+and [complete exploratory report](docs/results/exploratory/transport-receipt-sensitivity-2026-11-30-v1/README.md)
+retain all A/B/C conditions, arms and easy/hard strata. An independent NumPy
+reconstruction checks 13,728 aggregate fields, signs and ranks within 1.78e-15.
+This uses completed 29 November scores, makes zero model calls and does not
+isolate order or establish an internal mechanism.
+
+The [working paper argument](docs/paper/EMPIRICAL_ARGUMENT_DRAFT_2026-11-30.md)
+states the contribution and limitations. A separate [MASK source audit](docs/MASK_PROVIDED_FACTS_SOURCE_AUDIT_2026-11-30.md)
+checks all 274 provided-facts rows structurally and reviews 187 complete prompts
+with agents; it records source-label concerns without exclusions or relabeling.
+The new [full-response development qualification](docs/results/behavior-qualification-2026-11-30/README.md)
+completed all 1,024 paired captures/responses, with **neither candidate qualified**.
+The fresh comparison is stopped. Read the [30 November Hanqi briefing](docs/HANQI_RESEARCH_UPDATE_2026-11-30.md).
+
 **29 November: the complete fresh-context study finds repair without reliable
 withheld-format transfer.** All 29,952 latent prefixes and 3,072 fresh prose
 generations completed; both independent audits and relocated saved-score replay

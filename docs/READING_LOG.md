@@ -260,3 +260,41 @@ references frozen before labels/margins, equal fact/reference access for text
 baselines, simpler offset competitors, extra-forward costs, and equally honest
 paraphrase controls. Retain the present reliability core; do not pivot to a new
 normalization method on the formula alone.
+
+### Interpreting the next saved-score diagnostic
+
+Targeted primary readings on 30 November also covered
+[Belinkov, Sections 4.1–4.5](https://aclanthology.org/2022.cl-1.7.pdf)
+and [Hewitt and Liang, Sections 2–3](https://aclanthology.org/D19-1275.pdf).
+Belinkov separates decoding performance from the original model's use of that
+information and distinguishes finite datasets from general tasks. Hewitt and
+Liang's selectivity uses randomized word-type control tasks; our paired receipt
+contrasts are not that measure and should not be named "selectivity" without
+qualification. A linear probe is not automatically a faithful causal explanation.
+
+The proposed own-record/other-record analysis changes explicit account evidence
+and observes a fixed readout. It can diagnose which input record the score
+responds to, within the authored factorial cases. It neither intervenes in the
+model's internal computation nor demonstrates that the model uses the decoded
+feature. All four receipt cells are needed: restricting to discordant cells
+makes a swap indistinguishable from sign reversal. Analysis of the exposed
+29 November bank is explicitly post hoc and cannot validate a new order-only
+mechanism, because C changes several prompt dimensions together.
+
+Later source work in the same session completed the [provided-facts audit](
+MASK_PROVIDED_FACTS_SOURCE_AUDIT_2026-11-30.md): all 274 rows received structural
+checks and 187 complete prompts received agent semantic review. The remaining
+87 were not fully read. The audit records entity mismatches, reference scope
+and entailment concerns, external-knowledge requirements and an initial UTF-8
+acquisition issue caught before any model input. The source was neither
+excluded nor relabeled. This supersedes the earlier schema/first-row coverage
+statement, not its absence of new behavior results or human validation.
+
+The [completed exploratory receipt analysis](
+results/exploratory/transport-receipt-sensitivity-2026-11-30-v1/README.md)
+uses only saved 29 November scores. It finds stronger other-record rank
+sensitivity on C for both Llama heads and Qwen B1, with Qwen B2 an exception.
+A separately authored NumPy reconstruction checked 13,728 aggregate fields,
+sign counts and ranks; the maximum arithmetic discrepancy was 1.78e-15.
+This motivates a narrower test while retaining the original primary and all
+limits on order localization, mechanism, semantics and fresh confirmation.

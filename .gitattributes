@@ -38,6 +38,10 @@ docs/validation/2026-11-23-fresh-readout-*.json -text whitespace=-blank-at-eol,-
 # Nested posthoc diagnostic exports and source evidence retain manifest bytes.
 docs/results/format-score-shift-2026-11-26/** -text whitespace=-blank-at-eol,-blank-at-eof
 docs/results/transport-2026-11-29/** -text whitespace=-blank-at-eol,-blank-at-eof
+docs/results/behavior-qualification-2026-11-30/** -text whitespace=-blank-at-eol,-blank-at-eof
+docs/results/exploratory/transport-receipt-sensitivity-2026-11-30-v1/** -text whitespace=-blank-at-eol,-blank-at-eof
+docs/results/exploratory/transport-receipt-sensitivity-2026-11-30-figure-v1/** -text whitespace=-blank-at-eol,-blank-at-eof
+docs/validation/2026-11-30-* -text whitespace=-blank-at-eol,-blank-at-eof
 presentations/progress2-transport-2026-11-29/* -text whitespace=-blank-at-eol,-blank-at-eof
 docs/validation/2026-11-26-format-*.json -text whitespace=-blank-at-eol,-blank-at-eof
 docs/validation/audit-source-snapshots-2026-11-26/* -text whitespace=-blank-at-eol,-blank-at-eof
