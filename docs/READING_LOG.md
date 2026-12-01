@@ -360,3 +360,27 @@ These are targeted methods/control checks, not complete code reproductions or
 an exhaustive firstness search. The sharper candidate question concerns a
 prospectively predicted transformation and stable correction of an already
 adapted measurement. Local oracle separability alone does not establish either.
+
+## 1 December: retaining the original behavioral spine
+
+The [revised core recommendation](REVISED_CORE_STUDY_SCOPE_2026-12-01.md) follows
+a new primary-method review by parallel agents, rereading the visible project
+history, original Progress 1 slides and supplied assessment/deliverables PDFs.
+The slides already make natural communication primary and forced replay a
+diagnostic. The Level 6 marking framework is on pages 24–25; the supplied
+project-specific assessment guide is dated 2020 and does not override current
+module instructions.
+
+New close sources: [Hollinsworth et al., arXiv v1](https://arxiv.org/html/2610.12445v1),
+Section 4.4.1 and Appendix L, already use same-prompt pairs and context-dependent
+fixed completions. [Wang et al., 28 November](https://arxiv.org/html/2611.38551v1),
+Sections 3–4/6 and Appendix F, already cross fixed answers with contextual
+standards and follow-up questions. Therefore matched contexts and pressure
+confounds alone are not novelty claims.
+
+The review also revisited Apollo 3–4/A.1, Bürger D/F, Kumar 4–5.1.1,
+Natarajan v2 3/5, MASK v3 3–4, Liars' Bench 3–5/O, Parrack 3/5/7–8 and
+DeceptionBench 2/C at the relevant methods/limitations. These are targeted
+checks, not full code reproductions or proof of an exhaustive literature gap.
+The recommendation concerns conditional behavioral specificity and prospective
+operating-point transfer, with pivotal and nonfocal claims annotated separately.

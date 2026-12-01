@@ -1,5 +1,10 @@
 # Research update for Hanqi — 1 December 2026
 
+The subsequent [revised core recommendation](REVISED_CORE_STUDY_SCOPE_2026-12-01.md)
+keeps the original Apollo/behavioral foundation central. The score-feasibility
+results below remain unchanged; the proposed belief follow-up is conditional on
+the main-target decision rather than the default next run.
+
 ## Main point
 
 The completed work includes a two-model, fresh-context study of measurement

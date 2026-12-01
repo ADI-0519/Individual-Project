@@ -8,6 +8,7 @@ recursive-include data/belief_main *.json
 recursive-include research/deceptionbench *.json
 recursive-include data/communication *.json
 recursive-include data/mask_specificity *.json *.md
+recursive-include data/deception_specificity *.json *.md
 recursive-include data/annotations *.csv
 include data/annotations/main_study_v1_agent_semantic_20261122.json
 include data/annotations/fresh_readout_v2_blind_agent_answers_v1.json
@@ -27,6 +28,7 @@ recursive-include docs/results/exploratory/transport-receipt-sensitivity-2026-11
 recursive-include docs/results/exploratory/receipt-recoverability-2026-12-01-v1 *.gz
 recursive-include docs/review/format_bridge_v1 *.json
 recursive-include docs/review/main_study_v1 *.csv *.json *.jsonl *.html
+recursive-include docs/review/deception_specificity_v1 *.json *.gz *.md
 recursive-include docs/figures *.png *.svg *.pdf
 recursive-include scripts *.py *.sh *.ps1
 recursive-include presentations *.pptx *.pdf *.json

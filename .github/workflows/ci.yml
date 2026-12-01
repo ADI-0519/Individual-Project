@@ -252,6 +252,10 @@ jobs:
         run: >-
           uv run --locked python scripts/validate_main_study_materials.py
           --bank data/belief_main/main_v1/main_bank_v1.json
+      - name: Verify the source-bound deception-specificity preparation without models
+        run: >-
+          uv run --locked python scripts/prepare_deception_specificity.py
+          --verify docs/review/deception_specificity_v1
       - name: Check Bash job script syntax
         shell: bash
         run: |

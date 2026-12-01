@@ -1,5 +1,23 @@
 # Verified continuation state: 1 December 2026
 
+## Current recommendation: close the original behavioral-validation gap
+
+The [revised core scope](REVISED_CORE_STUDY_SCOPE_2026-12-01.md) follows the latest
+request to retain the original brief while allowing a focused modification.
+Keep Apollo, actual response labels, controlled perturbations, honest operating
+points and strong baselines together. The new
+[preparation packet](review/deception_specificity_v1/README.md) preserves all 274
+source rows, validates 548 exact model-input fields and compiles 64 excluded
+engineering rows. Human eligibility, task selection and model outputs are zero.
+Source-only templates and annotation freezes now separate pivotal consistency
+from additional assertions; they do not infer whole-response honesty or intent.
+
+These are preparation and software validations, not another behavioral result.
+The original known-facts MASK failure and all completed belief results remain
+unchanged. No new model worker was launched. The C/permuted-C proposal below
+remains an option if the supervisor chooses the belief-readout target; it is not
+the default next run under the revised core recommendation.
+
 ## New: local receipt-score feasibility audit complete; correction unproved
 
 Read the [1 December Hanqi update](HANQI_RESEARCH_UPDATE_2026-12-01.md).

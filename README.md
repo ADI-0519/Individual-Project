@@ -13,6 +13,14 @@ controlled study tests a frozen readout of sender-attributed current belief;
 this target is distinct from Apollo deception detection. See the
 [current research decision](docs/CURRENT_RESEARCH_STATE.md).
 
+The [revised core recommendation](docs/REVISED_CORE_STUDY_SCOPE_2026-12-01.md)
+retains Apollo behavioral validation, frozen-probe perturbations, operating-point
+transfer and matched-information baselines. The
+[implemented preparation packet](docs/review/deception_specificity_v1/README.md)
+preserves the pinned source inventory and provides review/annotation contracts
+and controlled engineering examples. It contains no new model results or approved
+research cohort. The completed belief study remains supporting evidence.
+
 **1 December: a new frozen-score feasibility audit sharpens the next question.**
 On C, separate scalar cutoffs with either polarity perfectly recover both receipt
 bits in 4/768 Llama and 22/768 Qwen panels. The joint two-score vector permits
