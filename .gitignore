@@ -63,3 +63,10 @@ Thumbs.db
 !/tests/fixtures/**/*.npy
 !/tests/fixtures/**/*.npz
 !/tests/fixtures/**/*.joblib
+
+# Deliberately released frozen scores and probe instruments, without activations.
+!/docs/results/transport-2026-11-29/analysis/*/predictions.npz
+!/docs/results/transport-2026-11-29/audit/latent/*_reconstructed_predictions.npz
+!/docs/results/transport-2026-11-29/instruments/*/coefficients.npz
+!/docs/results/transport-2026-11-29/replay/data/*/predictions.npz
+!/docs/results/transport-2026-11-29/replay/data/*/output.npz

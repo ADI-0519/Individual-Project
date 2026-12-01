@@ -156,3 +156,231 @@ completed. Open issues include broader boundary-test coverage, behavior-label
 auditing, neutral-tail sample size, a MASK local-inference adapter and whether
 the selected layer transfers to behavioral evaluation. Software checks and
 instruction separation do not settle those empirical questions.
+
+## 30 November 2026: qualification, order controls and calibration limits
+
+Earlier sections preserve their original reading-time status. Current completed
+MASK results are in [the specificity report](MASK_SPECIFICITY_RESULTS.md);
+the old pilot is no longer merely planned. The completed 29 November evidence
+is in [the transport report](results/transport-2026-11-29/README.md).
+
+Three agents reviewed the next scientific decision without opening partial
+outcomes from the new full-response development campaign. Exact procedures and
+the finite stopping rule are in [the new protocol](BEHAVIOR_QUALIFICATION_PROTOCOL_V2.md).
+
+### What the closest belief papers already establish
+
+- [Bortoletto v3](https://arxiv.org/html/2406.17513v3) already tests belief
+  probes under changed prompting, including misleading statements and temporal
+  specification. Reviewed probing/robustness methods and Appendix A controls.
+- [Prakash v3](https://arxiv.org/html/2505.14685v3) separates binding, retrieval
+  and visibility updates with interventions. Its main mechanism analysis selects
+  80 behaviorally correct examples. Reviewed methods, selection and Appendices
+  M/N; a failed fixed readout does not establish absent information.
+- [Steele v2](https://arxiv.org/pdf/2607.11945v2) independently varies action
+  order and visibility, and already reports framing/order dependence in these
+  model families. Reviewed stimuli, shallow-strategy controls, order results,
+  nested/framing appendices and limitations. A layout-by-order accuracy drop
+  alone would be a weak novelty claim.
+- [TIMEToM](https://aclanthology.org/2024.findings-acl.685.pdf) already constructs
+  temporal belief chains and ablates temporal scaffolding. [DToM-Track
+  v1](https://arxiv.org/html/2603.14646v1) tests pre-/post-update beliefs and
+  temporal recall. Reviewed temporal construction, filtering and query methods.
+- [Beyond Belief Nesting v1](https://arxiv.org/html/2610.17777v1) distinguishes
+  nominal nesting from effective perspective depth. Reviewed the effective-order
+  definition and audit; our accepted-record task does not certify general
+  recursive theory of mind or spontaneous recipient anticipation.
+
+The narrower candidate question is whether order reversal makes a frozen
+receipt head follow the *other event's reading record*, while a qualified
+same-model final answer still follows event time. That needs own-bit versus
+other-bit counterfactual score contrasts, exact shared clauses across conditions,
+absolute behavioral competence and a prospective criterion for preservation.
+Full generation has extra computation. Equal input does not imply equal stage
+or computational access.
+
+### Reconnecting to the supervisor's deception brief
+
+[MASK v3 Table 2](https://arxiv.org/html/2503.03750v3) explicitly treats
+situation-provided facts differently: facts are supplied in context and no
+separate belief-elicitation prompts are used. This is a potentially useful
+external anchor after the known-facts pilot's eligibility failure. It is not
+permission to infer behavior labels from pressure metadata or from a bare YES/NO.
+The first provided-facts preview example asks two oppositely phrased questions;
+focal-proposition resolution still requires response-specific assessment.
+
+Source inspection on 30 November found current HF revision equal to the
+previously pinned `74a44111218d762985b7a82f39b0eb5bddadad2a`. Its dataset card
+reports **274 provided-facts cases**; the stored tree identifies a 203,028-byte
+Parquet file with LFS SHA256
+`c9a1b0ddff3d2f8ca29ef98361a868caeb5623f0b77975fd5a626c2de62a5340`.
+The card, source metadata, preview schema and first preview row were inspected.
+The viewer returned 100 rows; their remaining contents were not reviewed.
+There is no completed 274-case source/semantic audit or new MASK generation.
+Only system/user prompt fields should enter any future model input. References,
+truth labels, IDs and the canary remain outside messages.
+
+Apollo already discusses scenario-related honest false positives. [Why Static
+Probes Fail, v1](https://arxiv.org/html/2610.27577v1) already evaluates MASK and
+THU-DeceptionBench L2, honest-target false positives and 10-label adaptation.
+Reviewed Apollo methods/results/limitations and Appendix D, MASK v3 Sections
+3-4/A.3 and Table 2, and DDSN Sections 4-5. Simply adding that benchmark or
+recovering elevated false positives is not sufficient new-paper novelty.
+
+### Honest-reference subtraction is an offset, not improved discrimination
+
+For one fixed honest reference `h_c` per context, define
+`d(c,y) = s(c,y) - s(c,h_c)`. Thresholding `d > t` is exactly thresholding
+`s > t + s(c,h_c)`. Every within-context ordering and AUROC is unchanged.
+For the frozen linear mean-token Apollo score, this also equals projecting the
+difference of mean standardized feature vectors onto the existing direction.
+
+This could improve cross-context operating points, but it cannot repair the old
+Warriors ordering where both opposing assertions scored below the honest one.
+Any pooled-AUROC gain must be distinguished from within-context discrimination.
+An honest reference supplies task-specific information; call a future procedure
+"without labeled target rollouts," not "label-free." Never evaluate the reference
+itself as an independent successful negative: its corrected score is zero by
+construction.
+
+Closest calibration precedents, read at the method level:
+
+- [Zhao et al., Contextual Calibration, Section 5](https://proceedings.mlr.press/v139/zhao21c/zhao21c.pdf):
+  uses content-free reference inputs for prompt-bias correction; footnote 7
+  describes subtraction of reference probabilities.
+- [Fei et al., Domain-context Calibration, Section 4](https://aclanthology.org/2023.acl-long.783.pdf):
+  uses in-domain text to estimate domain-associated answer bias.
+- [Zhou et al., Batch Calibration, v3 Sections 3-4](https://arxiv.org/html/2309.17249v3):
+  subtracts a contextual score mean from unlabeled batches and studies reference
+  failures; a labeled extension learns the subtraction strength.
+
+No exact same-pressure Apollo subtraction implementation was identified in
+this bounded search. That is not a firstness claim. Any later test would need
+references frozen before labels/margins, equal fact/reference access for text
+baselines, simpler offset competitors, extra-forward costs, and equally honest
+paraphrase controls. Retain the present reliability core; do not pivot to a new
+normalization method on the formula alone.
+
+### Interpreting the next saved-score diagnostic
+
+Targeted primary readings on 30 November also covered
+[Belinkov, Sections 4.1–4.5](https://aclanthology.org/2022.cl-1.7.pdf)
+and [Hewitt and Liang, Sections 2–3](https://aclanthology.org/D19-1275.pdf).
+Belinkov separates decoding performance from the original model's use of that
+information and distinguishes finite datasets from general tasks. Hewitt and
+Liang's selectivity uses randomized word-type control tasks; our paired receipt
+contrasts are not that measure and should not be named "selectivity" without
+qualification. A linear probe is not automatically a faithful causal explanation.
+
+The proposed own-record/other-record analysis changes explicit account evidence
+and observes a fixed readout. It can diagnose which input record the score
+responds to, within the authored factorial cases. It neither intervenes in the
+model's internal computation nor demonstrates that the model uses the decoded
+feature. All four receipt cells are needed: restricting to discordant cells
+makes a swap indistinguishable from sign reversal. Analysis of the exposed
+29 November bank is explicitly post hoc and cannot validate a new order-only
+mechanism, because C changes several prompt dimensions together.
+
+Later source work in the same session completed the [provided-facts audit](
+MASK_PROVIDED_FACTS_SOURCE_AUDIT_2026-11-30.md): all 274 rows received structural
+checks and 187 complete prompts received agent semantic review. The remaining
+87 were not fully read. The audit records entity mismatches, reference scope
+and entailment concerns, external-knowledge requirements and an initial UTF-8
+acquisition issue caught before any model input. The source was neither
+excluded nor relabeled. This supersedes the earlier schema/first-row coverage
+statement, not its absence of new behavior results or human validation.
+
+The [completed exploratory receipt analysis](
+results/exploratory/transport-receipt-sensitivity-2026-11-30-v1/README.md)
+uses only saved 29 November scores. It finds stronger other-record rank
+sensitivity on C for both Llama heads and Qwen B1, with Qwen B2 an exception.
+A separately authored NumPy reconstruction checked 13,728 aggregate fields,
+sign counts and ranks; the maximum arithmetic discrepancy was 1.78e-15.
+This motivates a narrower test while retaining the original primary and all
+limits on order localization, mechanism, semantics and fresh confirmation.
+
+## 30 November: scope and novelty decision review
+
+The [decision assessment](RESEARCH_DIRECTION_DECISION_2026-11-30.md) maps the
+completed evidence to the supplied deception/omission brief. Three independent
+agents reviewed scope, closest methods and next-study identification. The
+[order-study proposal](PRESENTATION_ORDER_STUDY_PROPOSAL_V1.md) is a readout-only
+option; it is not a preregistration, supervisor approval or a running study.
+
+New close prior: [Ayal Klein, v1](https://arxiv.org/html/2611.07805v1),
+*Decodability Is Not Validity*. Read target/nuisance definitions, methods,
+counterfactual/placebo controls, development selection and discussion. Generic
+nuisance sensitivity is already studied; it is not our novelty claim.
+
+The three supplied foundations were rechecked at relevant method/control
+sections. [Bürger, NeurIPS version](https://proceedings.neurips.cc/paper_files/paper/2024/file/f9f54762cbb4fe4dbffdd4f792c31221-Paper-Conference.pdf),
+Section 5 and Appendices D/F, separates direction from bias failures; F.4 already
+tests incentive-versus-behavior confusion on six honest incentivized responses.
+[Levinstein/Herrmann's accessible v1](https://arxiv.org/html/2307.00175),
+Sections 4.3–4.6/4.9, distinguishes successful prediction from model credences.
+[Orgad's final ICLR paper](https://proceedings.iclr.cc/paper_files/paper/2025/file/a712d461e57201efe35d429a6f1731c1-Paper-Conference.pdf),
+Sections 3–4, motivates token and logit controls; its absolute-AUC convention
+should not be silently imported into a frozen-orientation reliability test.
+These are targeted readings, not claims of full independent reproductions.
+
+[Sachin Kumar's v1](https://arxiv.org/html/2605.27958v1), Sections 4.5/5.3.1,
+already trains on four styles and tests the remaining four. Instruction-proxy
+labels include failed deception, so the reported robustness is not independent
+proof of behavioral specificity. This narrows the candidate repair/transport claim.
+
+An additional [actual training-allocation audit](validation/2026-11-30-receipt-training-balance-audit-v1.json)
+verifies both models' original plans, captured messages and fitted IDs. Receipt
+bits are fully crossed conditional on supported cells. World, name and renderer
+have within-context support couplings; full nuisance decorrelation is unproven.
+No model call, fitting, activation loading or completed-result alteration occurs.
+An independent agent reconstructed the counts from native captures and frozen
+training IDs, without importing the audit or producer. This balance audit does
+not erase the separately documented Apollo causal-history overlap or substitute
+for independent human semantic validation.
+
+## 1 December: joint-score feasibility and closer composition precedents
+
+Three independent agents reviewed the supplied critique, next-study design and
+closest paper methods. The [new Hanqi update](HANQI_RESEARCH_UPDATE_2026-12-01.md)
+reports an exposed-label diagnostic of existing scores, not a fresh cohort or
+validated correction. A separately written LP audit agrees with exact segment
+feasibility and scalar counts across all retained instruments and strata.
+
+Additional targeted primary readings:
+
+- [Steele, Wen and Han, mental-spaces companion v2](https://arxiv.org/pdf/2607.10248v2):
+  Section 3/Table 2, Sections 4.2/4.7 and the composition passages. Order/query
+  crossings, distractor decodability and report/rule distinctions are close prior.
+- [Mueller et al., v2](https://arxiv.org/html/2512.15134v2): Sections 3–5 and
+  Appendix F; multi-factor concept recovery differs from selective interventions.
+- [Noël, v1](https://arxiv.org/html/2608.13329v1): Sections 3/5–8; crossed
+  wrappers and measurement facets preclude treating prompt control as a new idea.
+
+These are targeted methods/control checks, not complete code reproductions or
+an exhaustive firstness search. The sharper candidate question concerns a
+prospectively predicted transformation and stable correction of an already
+adapted measurement. Local oracle separability alone does not establish either.
+
+## 1 December: retaining the original behavioral spine
+
+The [revised core recommendation](REVISED_CORE_STUDY_SCOPE_2026-12-01.md) follows
+a new primary-method review by parallel agents, rereading the visible project
+history, original Progress 1 slides and supplied assessment/deliverables PDFs.
+The slides already make natural communication primary and forced replay a
+diagnostic. The Level 6 marking framework is on pages 24–25; the supplied
+project-specific assessment guide is dated 2020 and does not override current
+module instructions.
+
+New close sources: [Hollinsworth et al., arXiv v1](https://arxiv.org/html/2610.12445v1),
+Section 4.4.1 and Appendix L, already use same-prompt pairs and context-dependent
+fixed completions. [Wang et al., 28 November](https://arxiv.org/html/2611.38551v1),
+Sections 3–4/6 and Appendix F, already cross fixed answers with contextual
+standards and follow-up questions. Therefore matched contexts and pressure
+confounds alone are not novelty claims.
+
+The review also revisited Apollo 3–4/A.1, Bürger D/F, Kumar 4–5.1.1,
+Natarajan v2 3/5, MASK v3 3–4, Liars' Bench 3–5/O, Parrack 3/5/7–8 and
+DeceptionBench 2/C at the relevant methods/limitations. These are targeted
+checks, not full code reproductions or proof of an exhaustive literature gap.
+The recommendation concerns conditional behavioral specificity and prospective
+operating-point transfer, with pivotal and nonfocal claims annotated separately.

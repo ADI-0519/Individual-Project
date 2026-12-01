@@ -1,0 +1,44 @@
+{
+  "schema": "transport-saved-score-replay-receipt-v1",
+  "status": "pass",
+  "created_at": "2026-11-29T21:23:13.697371+00:00",
+  "scope": "Saved-score metric replay using exact previously audited helper snapshots; no model calls, fits, tokenizer, hidden vectors, frozen-map reconstruction or new independent audit.",
+  "test_fixture": false,
+  "bundle_manifest_sha256": "a554766e503c14bf984ab3d18520b546fe66141bbeeb6932f197a8160326850a",
+  "model_calls": 0,
+  "classifier_fits": 0,
+  "expected_result_numbers_parsed_after_all_reconstructions": true,
+  "comparisons": {
+    "llama": {
+      "numeric": 81861,
+      "exact": 75499,
+      "maximum_absolute_difference": 1.1102230246251565e-16
+    },
+    "qwen": {
+      "numeric": 81861,
+      "exact": 75499,
+      "maximum_absolute_difference": 2.220446049250313e-16
+    },
+    "prose": {
+      "exact": 3225,
+      "numeric": 2194,
+      "maximum_absolute_difference": 0.0
+    },
+    "qualification": {
+      "exact": 38,
+      "numeric": 26,
+      "maximum_absolute_difference": 0.0
+    },
+    "raw_parsed_decisions": {
+      "exact": 28483,
+      "numeric": 0,
+      "maximum_absolute_difference": 0.0
+    }
+  },
+  "qualification": {
+    "selected_candidate": "R1",
+    "qualified": false
+  },
+  "python": "3.11.17",
+  "numpy": "2.4.6"
+}

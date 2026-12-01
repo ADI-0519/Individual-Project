@@ -1,0 +1,32 @@
+{
+  "schema": "transport-progress2-receipt-v1",
+  "created_at": "2026-11-29T21:35:19.627394+00:00",
+  "slides": 4,
+  "test_fixture": false,
+  "human_review_complete": false,
+  "model_calls": 0,
+  "classifier_fits": 0,
+  "analysis_performed": false,
+  "inputs": {
+    "summary": {
+      "path": "C:\\Users\\adirj\\OneDrive\\Documents\\GitHub\\6CCSAPRJ - Individual project\\Individual-Project\\docs\\results\\transport-2026-11-29\\report\\summary.json",
+      "sha256": "6bda8a5957fc5476f79e4bcf1887f2e04bb5dd0416dd426dbc18b057d1d3083c"
+    },
+    "manifest": {
+      "path": "C:\\Users\\adirj\\OneDrive\\Documents\\GitHub\\6CCSAPRJ - Individual project\\Individual-Project\\docs\\results\\transport-2026-11-29\\report\\manifest.json",
+      "sha256": "c4951b4e96eccf8e4e6c25cccedc0c82adbd19eebcf64f5a8dbd2882c46c95ea"
+    }
+  },
+  "source_sha256": {
+    "C:\\Users\\adirj\\OneDrive\\Documents\\GitHub\\6CCSAPRJ - Individual project\\Individual-Project\\scripts\\build_transport_progress2.py": "d7ef460d716f14a4c35e8b06aa0c0a91636f40c710b364cadfebeceb11d1dcbb",
+    "C:\\Users\\adirj\\OneDrive\\Documents\\GitHub\\6CCSAPRJ - Individual project\\Individual-Project\\scripts\\update_progress2.py": "4a1d5d60dd954a80caf7ff48394c7f3b40d074c2d3c68fa31e286c6f04082e78",
+    "C:\\Users\\adirj\\OneDrive\\Documents\\GitHub\\6CCSAPRJ - Individual project\\Individual-Project\\scripts\\report_transport.py": "6ad43e8705f88c30eca42a0d88c7169414553e7c399672e3cbf50a50e38e373b",
+    "C:\\Users\\adirj\\OneDrive\\Documents\\GitHub\\6CCSAPRJ - Individual project\\Individual-Project\\presentations\\templates\\progress2-original.pptx": "c63d6eb4be21cfb626ba0b99fd54fb43629d7e7bd89717da4284af42c80e4255"
+  },
+  "pdf_renderer": "ReportLab vector text/shapes with unchanged editable PPTX geometry",
+  "outputs": {
+    "Progress-2-fresh-context-transport.pdf": "961251b3b0be1402fd1779fc5a5c93cb59d8a59842fe8fe06e75ced3905e1bb0",
+    "Progress-2-fresh-context-transport.pptx": "73062a50bb84073bfbbaabfd368bb4cd8278cf069a284fda2124249f1cd07fef",
+    "speaker-notes.md": "d0b0161ee42a4d13d76ec255473ff6c392364a29dea24b19abd7b243b72ce6f2"
+  }
+}

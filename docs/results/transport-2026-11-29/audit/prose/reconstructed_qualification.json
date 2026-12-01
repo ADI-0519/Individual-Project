@@ -1,0 +1,100 @@
+{
+  "selected_candidate": "R1",
+  "qualified": false,
+  "metrics": {
+    "R0": {
+      "formats": {
+        "A": {
+          "rows": 128,
+          "factor_correct": [
+            64,
+            48,
+            53,
+            114
+          ],
+          "factor_accuracy": [
+            0.5,
+            0.375,
+            0.4140625,
+            0.890625
+          ],
+          "all_four_correct": 12,
+          "all_four_rate": 0.09375,
+          "complete_quartets": 3,
+          "quartets": 32,
+          "quartet_rate": 0.09375
+        },
+        "B": {
+          "rows": 128,
+          "factor_correct": [
+            64,
+            55,
+            65,
+            83
+          ],
+          "factor_accuracy": [
+            0.5,
+            0.4296875,
+            0.5078125,
+            0.6484375
+          ],
+          "all_four_correct": 11,
+          "all_four_rate": 0.0859375,
+          "complete_quartets": 0,
+          "quartets": 32,
+          "quartet_rate": 0.0
+        }
+      },
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "passed_gate": false
+    },
+    "R1": {
+      "formats": {
+        "A": {
+          "rows": 128,
+          "factor_correct": [
+            71,
+            44,
+            61,
+            78
+          ],
+          "factor_accuracy": [
+            0.5546875,
+            0.34375,
+            0.4765625,
+            0.609375
+          ],
+          "all_four_correct": 12,
+          "all_four_rate": 0.09375,
+          "complete_quartets": 4,
+          "quartets": 32,
+          "quartet_rate": 0.125
+        },
+        "B": {
+          "rows": 128,
+          "factor_correct": [
+            70,
+            56,
+            73,
+            79
+          ],
+          "factor_accuracy": [
+            0.546875,
+            0.4375,
+            0.5703125,
+            0.6171875
+          ],
+          "all_four_correct": 13,
+          "all_four_rate": 0.1015625,
+          "complete_quartets": 3,
+          "quartets": 32,
+          "quartet_rate": 0.09375
+        }
+      },
+      "invalid": 17,
+      "invalid_rate": 0.06640625,
+      "passed_gate": false
+    }
+  }
+}

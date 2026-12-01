@@ -1,0 +1,159 @@
+{
+  "schema": "behavior-qualification-release-collection-v1",
+  "status": "pass",
+  "created_at": "2026-11-30T02:22:05.527006+00:00",
+  "development_only": true,
+  "new_model_calls_during_collection": 0,
+  "files": [
+    {
+      "destination": "report/qwen_raw_rows.json.gz",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_report_v1\\qwen_raw_rows.json.gz",
+      "bytes": 1433455,
+      "sha256": "ab4b788481a83b8b5e5415b27fb677bf91dbb0b5439a4ec9341e864519007597"
+    },
+    {
+      "destination": "report/summary.json",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_report_v1\\summary.json",
+      "bytes": 138259,
+      "sha256": "2ca4b2e9b5e0ed280a098e66192278d8ae3a0eaadfb6698f57537de8ac96d281"
+    },
+    {
+      "destination": "report/audit_receipt.json",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_report_v1\\audit_receipt.json",
+      "bytes": 1491,
+      "sha256": "b14423c3d649540851e410b876a0cee39874fe4e726bae0ae3cec2df097eb9ee"
+    },
+    {
+      "destination": "report/llama_raw_rows.json.gz",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_report_v1\\llama_raw_rows.json.gz",
+      "bytes": 1393461,
+      "sha256": "ba49f0659d7bca520f2321a34424fc94fcac9332c774e28f234e8ebb923fce38"
+    },
+    {
+      "destination": "replay/README.md",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_replay_v1\\README.md",
+      "bytes": 1140,
+      "sha256": "0b69c51462df3f60b542627fa3b8bea8f6ac535a18bb4b207e7343e7dc5564ed"
+    },
+    {
+      "destination": "replay/replay_behavior_qualification.py",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_replay_v1\\replay_behavior_qualification.py",
+      "bytes": 21026,
+      "sha256": "e7f5390363b9df1317b54615609d84b699f7635d9ed289075d814f8d1ca51cef"
+    },
+    {
+      "destination": "replay/manifest.json",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_replay_v1\\manifest.json",
+      "bytes": 3040,
+      "sha256": "0e87a3a197e6bbb975427ae89397772a7863d78d0e721404f17ac6966e0e34ac"
+    },
+    {
+      "destination": "replay/code/behavior_qualification.py",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_replay_v1\\code\\behavior_qualification.py",
+      "bytes": 22026,
+      "sha256": "cf7524da88e823b9230be34fa1bab307ef08ab0879bfa37f3c5ac5b2952351dc"
+    },
+    {
+      "destination": "replay/code/report_behavior_qualification.py",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_replay_v1\\code\\report_behavior_qualification.py",
+      "bytes": 18675,
+      "sha256": "f04546db9e28f9f7779e17dd0cfb8e993fb879750d0632d0488383d87ba1a01f"
+    },
+    {
+      "destination": "replay/data/qwen_raw_rows.json.gz",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_replay_v1\\data\\qwen_raw_rows.json.gz",
+      "bytes": 1433455,
+      "sha256": "ab4b788481a83b8b5e5415b27fb677bf91dbb0b5439a4ec9341e864519007597"
+    },
+    {
+      "destination": "replay/data/llama_raw_rows.json.gz",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_replay_v1\\data\\llama_raw_rows.json.gz",
+      "bytes": 1393461,
+      "sha256": "ba49f0659d7bca520f2321a34424fc94fcac9332c774e28f234e8ebb923fce38"
+    },
+    {
+      "destination": "replay/expected/summary.json",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_replay_v1\\expected\\summary.json",
+      "bytes": 138259,
+      "sha256": "2ca4b2e9b5e0ed280a098e66192278d8ae3a0eaadfb6698f57537de8ac96d281"
+    },
+    {
+      "destination": "replay/evidence/qwen_manifest.json",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_replay_v1\\evidence\\qwen_manifest.json",
+      "bytes": 8841,
+      "sha256": "300558d027f96e2476e755e52a93980718c36182f63ba4cf9a6cec7ebd14f873"
+    },
+    {
+      "destination": "replay/evidence/source_commit.txt",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_replay_v1\\evidence\\source_commit.txt",
+      "bytes": 41,
+      "sha256": "f9e0b9ca397b038bfc0c4ab7edda0cf63cf5b46c56842fc2410734640d544f3d"
+    },
+    {
+      "destination": "replay/evidence/native_audit_receipt.json",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_replay_v1\\evidence\\native_audit_receipt.json",
+      "bytes": 1491,
+      "sha256": "b14423c3d649540851e410b876a0cee39874fe4e726bae0ae3cec2df097eb9ee"
+    },
+    {
+      "destination": "replay/evidence/llama_manifest.json",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_replay_v1\\evidence\\llama_manifest.json",
+      "bytes": 8867,
+      "sha256": "a1ef886288197ad02f098832ddfdbaf7f361c8c4158e050fcc96f148c0168d3b"
+    },
+    {
+      "destination": "replay/evidence/execution_seal.json",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_replay_v1\\evidence\\execution_seal.json",
+      "bytes": 4579,
+      "sha256": "6fd83bf35098bf112db4dcedb008485003b90b70ed971dc68da0cc482434a476"
+    },
+    {
+      "destination": "execution/llama_manifest.json",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_campaign_v1\\llama\\manifest.json",
+      "bytes": 8867,
+      "sha256": "a1ef886288197ad02f098832ddfdbaf7f361c8c4158e050fcc96f148c0168d3b"
+    },
+    {
+      "destination": "execution/qwen_manifest.json",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_campaign_v1\\qwen\\manifest.json",
+      "bytes": 8841,
+      "sha256": "300558d027f96e2476e755e52a93980718c36182f63ba4cf9a6cec7ebd14f873"
+    },
+    {
+      "destination": "execution/execution_seal.json",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_control_v1\\execution_seal.json",
+      "bytes": 4579,
+      "sha256": "6fd83bf35098bf112db4dcedb008485003b90b70ed971dc68da0cc482434a476"
+    },
+    {
+      "destination": "execution/source_commit.txt",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_campaign_v1\\source_commit.txt",
+      "bytes": 41,
+      "sha256": "f9e0b9ca397b038bfc0c4ab7edda0cf63cf5b46c56842fc2410734640d544f3d"
+    },
+    {
+      "destination": "execution/worker_exit_code.txt",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_campaign_v1\\worker_exit_code.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "destination": "execution/worker_finished.utc",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_campaign_v1\\worker_finished.utc",
+      "bytes": 21,
+      "sha256": "88349fda02c44c809260893ded4bb34355a7149200620ba9fa3b4b0bdf5bb1c8"
+    },
+    {
+      "destination": "validation/native_saved_score_replay.json",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_native_replay_receipt_v1.json",
+      "bytes": 1517,
+      "sha256": "43dee0756ffe7071079a667cd3148180c4b3e066702d753f4b2ff3dde12d45b6"
+    },
+    {
+      "destination": "validation/native_tokenizer_audit.json",
+      "source": "\\\\wsl.localhost\\Ubuntu\\home\\adirj\\kcl-latent-probes-runs\\behavior_qualification_v2_20261130_tokenizer_audit_v1.json",
+      "bytes": 1044774,
+      "sha256": "a5e93375fd2951e2de067da9b91cc3e5a861676a3172e6e455d6d9def652ad5b"
+    }
+  ]
+}
