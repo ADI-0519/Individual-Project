@@ -13,6 +13,16 @@ controlled study tests a frozen readout of sender-attributed current belief;
 this target is distinct from Apollo deception detection. See the
 [current research decision](docs/CURRENT_RESEARCH_STATE.md).
 
+**1 December: a new frozen-score feasibility audit sharpens the next question.**
+On C, separate scalar cutoffs with either polarity perfectly recover both receipt
+bits in 4/768 Llama and 22/768 Qwen panels. The joint two-score vector permits
+panel-local affine separation in 751/768 and 519/768. These are exposed-label
+oracle bounds, not attained decoder accuracy or a shared correction. The
+[new Hanqi update](docs/HANQI_RESEARCH_UPDATE_2026-12-01.md) includes the
+[full diagnostic](docs/results/exploratory/receipt-recoverability-2026-12-01-v1/README.md),
+independent LP check and a narrower prospective C/permuted-C proposal.
+No new model calls or fits were made.
+
 The [scope and novelty decision review](docs/RESEARCH_DIRECTION_DECISION_2026-11-30.md)
 maps the completed work against the supervisor's original brief and gives a
 bounded [presentation-order proposal](docs/PRESENTATION_ORDER_STUDY_PROPOSAL_V1.md).

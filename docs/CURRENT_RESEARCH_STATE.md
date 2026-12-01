@@ -1,4 +1,22 @@
-# Verified continuation state: 30 November 2026
+# Verified continuation state: 1 December 2026
+
+## New: local receipt-score feasibility audit complete; correction unproved
+
+Read the [1 December Hanqi update](HANQI_RESEARCH_UPDATE_2026-12-01.md).
+The new post hoc diagnostic reads completed raw scores only: Mixed C both-bit
+perfect scalar feasibility is 4/768 Llama and 22/768 Qwen allowing either polarity;
+joint two-score affine feasibility is 751/768 and 519/768. These permit different
+label-informed maps per panel; they do not implement or validate a shared repair.
+All original arms/strata/context summaries remain in the
+[complete diagnostic](results/exploratory/receipt-recoverability-2026-12-01-v1/README.md).
+The independent numerical audit passes 33,792 LP checks and 126,126 field checks.
+There are no new model calls, classifier fits or changes to old scientific sources.
+
+The preferred next belief study is unchanged B/C plus C with its two accepted
+record paragraphs exchanged, testing a predicted score-map transformation.
+This is a proposal, not a sealed or running study. It replaces the broader
+new-layout proposal as the next recommendation. Scope alignment, human semantic
+review and prospective precision/identifiability criteria remain outstanding.
 
 The [new scope/novelty decision assessment](RESEARCH_DIRECTION_DECISION_2026-11-30.md)
 clarifies the original-brief gaps and the limits of other-record sensitivity.

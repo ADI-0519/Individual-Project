@@ -1,0 +1,34 @@
+{
+  "schema": "receipt-recoverability-feasibility-manifest-v1",
+  "status": "complete",
+  "created_at": "2026-12-01T17:59:50.359572+00:00",
+  "source_sha256": "a58c8f38335bfc51e51fa3d34eb512ea4ca5c6aa7d3909083833149c3d65ac98",
+  "reused_validation_helper": {
+    "name": "diagnose_transport_receipt_sensitivity_v1.py",
+    "sha256": "cc2a19aa2995385b9354a957311166c918859274b340d461d6dd677a561c1b8b",
+    "independent_raw_score_audit": false
+  },
+  "input_bundle_manifest_sha256": "a554766e503c14bf984ab3d18520b546fe66141bbeeb6932f197a8160326850a",
+  "inputs_sha256": {
+    "manifest.json": "a554766e503c14bf984ab3d18520b546fe66141bbeeb6932f197a8160326850a",
+    "data/llama/rows.json.gz": "f52aaa0176136366b7449f74bc8c6617cc7e5749f355e3903af6dc72bb5eec24",
+    "data/llama/predictions.npz": "c540ab00f0d0b41081be807fe7584ca5a86aba120a177b9ea9c6747d48a1df22",
+    "data/qwen/rows.json.gz": "b752b901804a6b00d7717178fef632fd9e8d1ac24990ec632d74395dbb1b7f47",
+    "data/qwen/predictions.npz": "337b9b927eb533922b02263ed7741b923bb91beeb157f8be027ba2b372203ae1",
+    "evidence/native-references.json.gz": "34990ccb4777ab2d83a705a4b1348bc067a8362a1fc4b675e5fcc0f569599896"
+  },
+  "outputs": {
+    "results.json.gz": {
+      "bytes": 143194,
+      "sha256": "caef0e821748688d0724b77d7ebaad2c8f9c8b10ef2a7dbde22eb34b1d64c715"
+    },
+    "README.md": {
+      "bytes": 4993,
+      "sha256": "5ffbfa7185441aa57b00ac1cfeba9018d9b9398cb732c88e72f8c3c6faa0394a"
+    }
+  },
+  "new_model_calls": 0,
+  "classifier_fits": 0,
+  "separators_estimated": 0,
+  "deployed_cutoffs": 0
+}

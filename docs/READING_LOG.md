@@ -337,3 +337,26 @@ An independent agent reconstructed the counts from native captures and frozen
 training IDs, without importing the audit or producer. This balance audit does
 not erase the separately documented Apollo causal-history overlap or substitute
 for independent human semantic validation.
+
+## 1 December: joint-score feasibility and closer composition precedents
+
+Three independent agents reviewed the supplied critique, next-study design and
+closest paper methods. The [new Hanqi update](HANQI_RESEARCH_UPDATE_2026-12-01.md)
+reports an exposed-label diagnostic of existing scores, not a fresh cohort or
+validated correction. A separately written LP audit agrees with exact segment
+feasibility and scalar counts across all retained instruments and strata.
+
+Additional targeted primary readings:
+
+- [Steele, Wen and Han, mental-spaces companion v2](https://arxiv.org/pdf/2607.10248v2):
+  Section 3/Table 2, Sections 4.2/4.7 and the composition passages. Order/query
+  crossings, distractor decodability and report/rule distinctions are close prior.
+- [Mueller et al., v2](https://arxiv.org/html/2512.15134v2): Sections 3–5 and
+  Appendix F; multi-factor concept recovery differs from selective interventions.
+- [Noël, v1](https://arxiv.org/html/2608.13329v1): Sections 3/5–8; crossed
+  wrappers and measurement facets preclude treating prompt control as a new idea.
+
+These are targeted methods/control checks, not complete code reproductions or
+an exhaustive firstness search. The sharper candidate question concerns a
+prospectively predicted transformation and stable correction of an already
+adapted measurement. Local oracle separability alone does not establish either.

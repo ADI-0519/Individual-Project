@@ -1,5 +1,9 @@
 # Proposal v1: presentation order and frozen receipt-head specificity
 
+**1 December follow-up:** the [new Hanqi assessment](HANQI_RESEARCH_UPDATE_2026-12-01.md)
+recommends a smaller unchanged-C/permuted-C bridge and a joint-score transformation
+test. This broader proposal is retained as history, not the preferred next run.
+
 30 November 2026. **Reviewable proposal only.** No new cohort, renderer, analysis
 seal, GPU job or research result is created by this document. It does not resume
 the failed full-response qualification or change any previous primary.
