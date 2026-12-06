@@ -65,6 +65,15 @@ jobs:
           uv run --locked python docs/results/format-adaptation-2026-11-27/replay/replay.py replay
           --bundle docs/results/format-adaptation-2026-11-27/replay
           --output format-adaptation-ci-replay.json
+      - name: Replay fixed supplied-facts response and annotation provenance
+        run: >-
+          uv run --locked python scripts/replay_behavioral_specificity_development.py
+          --bundle docs/results/development/behavioral-specificity-2026-12-06-v1
+          --output specificity-development-ci-replay.json
+      - name: Independently audit supplied-facts metrics and prefix diagnostics
+        run: >-
+          uv run --locked python scripts/audit_specificity_development.py
+          --verify docs/validation/2026-12-06-specificity-independent-audit.json
       - name: Independently replay the complete lexical-control diagnostic
         run: >-
           uv run --locked python scripts/audit_format_adaptation_text.py
@@ -136,6 +145,7 @@ jobs:
             lexical-control-ci-audit/audit_receipt.json
             lexical-control-ci-fit-replay/replay_receipt.json
             transport-ci-replay.json
+            specificity-development-ci-replay.json
           if-no-files-found: error
           retention-days: 14
 
@@ -274,6 +284,10 @@ jobs:
       - name: Check receipt-score evidence and raw dependencies in the source archive
         run: >-
           uv run --locked python scripts/check_receipt_recoverability_sdist.py
+          --dist-dir dist
+      - name: Replay the prospective behavioral plan and check source-archive dependencies
+        run: >-
+          uv run --locked python scripts/check_behavioral_specificity_sdist.py
           --dist-dir dist
       - name: Check package metadata
         run: uv run --locked python -m twine check dist/*
