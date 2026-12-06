@@ -176,6 +176,49 @@ def verify_release(root=ROOT, *, check_index=False):
             )
             expected[relative] = expected_sha
         expected[f"{PLAN_DIRECTORY}/release_manifest.json"] = _sha(release_path.read_bytes())
+    reference = "docs/results/development/specificity-reference-2026-12-06-v1"
+    reference_manifest_path = root / reference / "manifest.json"
+    if reference_manifest_path.exists():
+        reference_manifest = _json(reference_manifest_path)
+        reference_plan = _json(root / reference / "plan.json")
+        _require(
+            _sha((root / reference / "plan.json").read_bytes())
+            == reference_manifest["plan_sha256"],
+            "Reference plan changed",
+        )
+        for name, expected_sha in reference_plan["source_sha256"].items():
+            relative = _relative(name)
+            _require(
+                _sha((root / relative).read_bytes()) == expected_sha,
+                "Reference source changed: " + name,
+            )
+            expected[relative] = expected_sha
+        for name, expected_sha in reference_manifest["members"].items():
+            relative = f"{reference}/cells/{_relative(name)}"
+            _require(
+                _sha((root / relative).read_bytes()) == expected_sha,
+                "Reference cell changed: " + name,
+            )
+            expected[relative] = expected_sha
+        for name in (
+            "plan.json",
+            "protocol.json",
+            "preparation.json",
+            "execution_started.json",
+            "report.json",
+            "manifest.json",
+            "README.md",
+        ):
+            relative = f"{reference}/{name}"
+            expected[relative] = _sha((root / relative).read_bytes())
+        for relative in (
+            "scripts/run_specificity_reference_control.py",
+            "scripts/audit_specificity_reference.py",
+            "tests/test_specificity_reference_control.py",
+            "tests/test_specificity_reference_audit.py",
+            "docs/validation/2026-12-06-specificity-reference-audit.json",
+        ):
+            expected[relative] = _sha((root / relative).read_bytes())
     return expected
 
 

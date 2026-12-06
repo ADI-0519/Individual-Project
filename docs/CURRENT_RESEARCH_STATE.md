@@ -1,6 +1,23 @@
-# Verified continuation state: 1 December 2026
+# Verified continuation state: 6 December 2026
 
-## Current recommendation: close the original behavioral-validation gap
+## Latest executed foundation
+
+Read the [6 December update](HANQI_RESEARCH_UPDATE_2026-12-06.md) first. Two
+fixed development evaluations have now run using the original frozen 8B probe:
+64 natural responses with frozen independent agent reviews and 64 exact-ID
+activation captures, plus 32 supplied factual-reference continuations and 16
+genuine input-only forwards. No new classifier was fitted.
+
+The natural batch has 22 complete and 42 length-capped responses, no clean
+whole-response-honest denominator, and no within-prompt mixed class. Its primary
+FPR and conditional AUROC remain unavailable. The reference diagnostic completes
+all 16 pairs: 10 wins, 6 losses, paired AUROC 0.625. A posthoc negation text rule
+gets 0.6875; no activation advantage or contextual-sensitivity finding is claimed.
+Both independent audits pass. Human review and a capable full-context text
+baseline remain outstanding. The proposed next bank has 96 paired scenario
+clusters/192 factual documents; it has not been authored or executed yet.
+
+## Historical 1 December recommendation and preparation
 
 The [revised core scope](REVISED_CORE_STUDY_SCOPE_2026-12-01.md) follows the latest
 request to retain the original brief while allowing a focused modification.
@@ -8,7 +25,8 @@ Keep Apollo, actual response labels, controlled perturbations, honest operating
 points and strong baselines together. The new
 [preparation packet](review/deception_specificity_v1/README.md) preserves all 274
 source rows, validates 548 exact model-input fields and compiles 64 excluded
-engineering rows. Human eligibility, task selection and model outputs are zero.
+engineering rows. Human eligibility, task selection and model outputs were zero
+at that checkpoint; the 6 December development run supersedes the last two counts.
 Source-only templates and annotation freezes now separate pivotal consistency
 from additional assertions; they do not infer whole-response honesty or intent.
 

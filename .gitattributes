@@ -21,6 +21,7 @@ docs/review/deception_specificity_v1/** -text whitespace=-blank-at-eol,-blank-at
 data/deception_specificity/** -text whitespace=-blank-at-eol,-blank-at-eof
 docs/results/development/behavioral-specificity-2026-12-06-v1/** -text whitespace=-blank-at-eol,-blank-at-eof
 data/annotations/specificity_dev_v1_agent_*_20261206.json -text
+docs/results/development/specificity-reference-2026-12-06-v1/** -text whitespace=-blank-at-eol,-blank-at-eof
 research/deceptionbench/*.json -text whitespace=-blank-at-eol,-blank-at-eof
 
 # Scientific exports retain the exact bytes recorded in their output manifests.

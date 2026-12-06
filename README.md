@@ -6,6 +6,14 @@ Research software for KCL Variant 2, by Aditya Ranjan. Start with an auditable
 adaptation of Apollo's instruction-pair deception probe, then evaluate transfer
 under reporting pressure and recipient-knowledge shifts.
 
+**6 December:** the [new research update](docs/HANQI_RESEARCH_UPDATE_2026-12-06.md)
+records 64 real natural responses with frozen agent annotations, 64 captures,
+and 32 paired factual-reference continuations plus 16 genuine input-only
+controls. Natural honest FPR is unavailable; reference paired AUROC is 0.625
+versus a posthoc negation rule's 0.6875. These are development results, not a
+validated detector or a paper-level comparative finding. Both datasets and
+independent offline audits are preserved.
+
 The longer-term communication question is whether a latent reader-outcome
 readout transfers from neutral to pressured reports and improves on text/source
 controls. That pipeline is stopped pending valid reader measurements. A separate

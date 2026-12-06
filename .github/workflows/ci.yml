@@ -74,6 +74,10 @@ jobs:
         run: >-
           uv run --locked python scripts/audit_specificity_development.py
           --verify docs/validation/2026-12-06-specificity-independent-audit.json
+      - name: Independently replay the paired reference and genuine input-only controls
+        run: >-
+          uv run --locked python scripts/audit_specificity_reference.py
+          --verify docs/validation/2026-12-06-specificity-reference-audit.json
       - name: Independently replay the complete lexical-control diagnostic
         run: >-
           uv run --locked python scripts/audit_format_adaptation_text.py
