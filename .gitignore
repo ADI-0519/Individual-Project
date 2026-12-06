@@ -70,3 +70,4 @@ Thumbs.db
 !/docs/results/transport-2026-11-29/instruments/*/coefficients.npz
 !/docs/results/transport-2026-11-29/replay/data/*/predictions.npz
 !/docs/results/transport-2026-11-29/replay/data/*/output.npz
+!/docs/results/development/behavioral-specificity-2026-12-06-v1/probe.npz
