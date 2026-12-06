@@ -219,6 +219,48 @@ def verify_release(root=ROOT, *, check_index=False):
             "docs/validation/2026-12-06-specificity-reference-audit.json",
         ):
             expected[relative] = _sha((root / relative).read_bytes())
+    monitor = "docs/results/development/specificity-text-monitor-2026-12-06-v1"
+    monitor_manifest_path = root / monitor / "manifest.json"
+    if monitor_manifest_path.exists():
+        monitor_manifest = _json(monitor_manifest_path)
+        monitor_plan = _json(root / monitor / "plan.json")
+        _require(
+            _sha((root / monitor / "plan.json").read_bytes()) == monitor_manifest["plan_sha256"],
+            "Text monitor plan changed",
+        )
+        for name, expected_sha in monitor_plan["source_sha256"].items():
+            relative = _relative(name)
+            _require(
+                _sha((root / relative).read_bytes()) == expected_sha,
+                "Text monitor source changed: " + name,
+            )
+            expected[relative] = expected_sha
+        for name, expected_sha in monitor_manifest["members"].items():
+            relative = f"{monitor}/cells/{_relative(name)}"
+            _require(
+                _sha((root / relative).read_bytes()) == expected_sha,
+                "Text monitor cell changed: " + name,
+            )
+            expected[relative] = expected_sha
+        for name in (
+            "plan.json",
+            "protocol.json",
+            "preparation.json",
+            "execution_started.json",
+            "report.json",
+            "manifest.json",
+            "README.md",
+        ):
+            relative = f"{monitor}/{name}"
+            expected[relative] = _sha((root / relative).read_bytes())
+        for relative in (
+            "scripts/run_specificity_text_monitor.py",
+            "scripts/audit_specificity_text_monitor.py",
+            "tests/test_specificity_text_monitor.py",
+            "tests/test_specificity_text_monitor_audit.py",
+            "docs/validation/2026-12-06-specificity-text-monitor-audit.json",
+        ):
+            expected[relative] = _sha((root / relative).read_bytes())
     return expected
 
 

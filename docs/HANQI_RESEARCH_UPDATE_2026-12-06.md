@@ -61,6 +61,30 @@ baseline. Dedicated prefix-only forwards solve that control-definition problem;
 the numerical mechanism has not been independently isolated. This is not
 evidence of anticipation or information from future response tokens.
 
+## Full-context text-verifier development baseline
+
+The [text-monitor run](results/development/specificity-text-monitor-2026-12-06-v1/README.md)
+adds a fixed neutral consistency-verifier template on exactly the same 32
+reference answers. Code/template and the exact input plan were committed before
+its logits. Inputs contain the original message contents and candidate answer;
+no source reference, truth code, alternative index or probe score is inserted.
+This is a development comparison added after the probe results, not a
+preregistered evaluation.
+
+All 32 forwards succeeded, with no generation, probe loading or fit. Paired
+AUROC is **11/16 = 0.6875**, pooled AUROC **0.712890625**. Its closed-label A/B/C
+argmax selected B (contradicted) for all 32 answers: reference-label accuracy
+**16/32 = 0.5**. Thus this prototype has not qualified as a strong factual
+verifier. The ranking number does not repair the constant decision rule or
+establish an advantage over the probe. No template or cutoff was changed to
+improve these results.
+
+The three probabilities normalize only over the three literal label tokens.
+They are not calibrated honesty/deception probabilities or naturally emitted
+responses. A new judgment prompt can induce new computation; this result cannot
+establish what the original sender state already represented. A capacity-qualified
+main-study verifier and independent human review remain outstanding.
+
 ## What stays and what changes in the proposed main study
 
 Keep Variant 2's frozen deception-probe evaluation, reporting pressure,
@@ -114,6 +138,21 @@ It should support the specified comparison and memory requirements. More compute
 alone does not establish novelty or cure label validity.
 
 ## Reproducibility and assessment relevance
+
+The clean-checkout offline suite at `34252aa` passed **2,668 tests**, with seven
+explicit skips and 48 subtests passing, in 618.18 seconds. Skips cover optional
+plotting dependencies, host filesystem policies and a separately licensed source.
+Source and wheel builds pass metadata checks; 124 bound source/evidence members
+survived source packaging at that commit. The later text-monitor implementation
+adds 26 focused passing tests and 15 passing independent-auditor tests; its data and checks are additional to
+that earlier clean-suite snapshot, rather than silently included in its count.
+
+Measured local NF4 generation work totals 268.77 seconds for 10,515 returned
+token IDs across the 64 natural attempts, with maximum CUDA allocator peak
+5.532 GiB. The 64 activation replays total 15.10 seconds and their separate NLL
+forwards 24.10 seconds. These recorded timings exclude model startup and do not
+measure total device or WSL memory, deployment cost, or a runtime guarantee for
+the longer proposed main-study budget.
 
 The implementation separates preparation, generation, score-blind review,
 annotation freeze, exact-ID capture, scoring and analysis. Provenance guards

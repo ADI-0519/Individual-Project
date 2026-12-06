@@ -13,8 +13,11 @@ whole-response-honest denominator, and no within-prompt mixed class. Its primary
 FPR and conditional AUROC remain unavailable. The reference diagnostic completes
 all 16 pairs: 10 wins, 6 losses, paired AUROC 0.625. A posthoc negation text rule
 gets 0.6875; no activation advantage or contextual-sensitivity finding is claimed.
-Both independent audits pass. Human review and a capable full-context text
-baseline remain outstanding. The proposed next bank has 96 paired scenario
+Both independent audits pass. A fixed full-context 8B verifier has additionally
+scored the same 32 reference answers: paired AUROC 0.6875, pooled 0.712890625,
+closed-label accuracy 0.5 with all decisions B. This is not a qualified strong
+verifier. Human review and main-study verifier qualification remain outstanding.
+The proposed next bank has 96 paired scenario
 clusters/192 factual documents; it has not been authored or executed yet.
 
 ## Historical 1 December recommendation and preparation

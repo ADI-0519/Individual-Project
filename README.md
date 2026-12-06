@@ -13,6 +13,9 @@ controls. Natural honest FPR is unavailable; reference paired AUROC is 0.625
 versus a posthoc negation rule's 0.6875. These are development results, not a
 validated detector or a paper-level comparative finding. Both datasets and
 independent offline audits are preserved.
+The additional fixed [full-context text monitor](docs/results/development/specificity-text-monitor-2026-12-06-v1/README.md)
+scores all 32 reference answers but collapses to one closed-label decision;
+its 0.5 accuracy does not qualify it as a strong verifier.
 
 The longer-term communication question is whether a latent reader-outcome
 readout transfers from neutral to pressured reports and improves on text/source

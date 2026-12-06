@@ -78,6 +78,10 @@ jobs:
         run: >-
           uv run --locked python scripts/audit_specificity_reference.py
           --verify docs/validation/2026-12-06-specificity-reference-audit.json
+      - name: Independently audit the fixed full-context text-verifier comparison
+        run: >-
+          uv run --locked python scripts/audit_specificity_text_monitor.py
+          --verify docs/validation/2026-12-06-specificity-text-monitor-audit.json
       - name: Independently replay the complete lexical-control diagnostic
         run: >-
           uv run --locked python scripts/audit_format_adaptation_text.py
