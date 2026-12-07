@@ -122,8 +122,13 @@ All **289 focused qualification tests** pass: analysis 85, execution/verifier 99
 release 31, independent auditor 58 and native-token audit 16. These use explicitly
 synthetic model/tokenizer fixtures for software tests; the real-run and cached
 tokenizer checks above are separate. Repository-wide Ruff lint/format pass.
-Full clean-checkout regression and package checks are recorded separately; do
-not count an unfinished run as passing. CI now replays the full release and
+The [software-check record](../../../validation/2026-12-07-contextual-qualification-software-checks.json)
+records **3,217 passing tests, 7 explicit skips and 48 passing subtests** in a
+clean execution checkout at `406b3f8` (822.46 seconds), plus the 289-test final
+qualification run. These overlap; do not add the totals. The later release/audit
+wrappers are covered by the focused run. Clean source/wheel builds at `a954d37`
+pass metadata checks; 47 qualification dependencies and the prior evidence
+closures survive source packaging byte-for-byte. CI now replays the full release and
 independent audit without model access and checks source-archive dependencies.
 
 From the repository root, replay without model packages or downloads:
