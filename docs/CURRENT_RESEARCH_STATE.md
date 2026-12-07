@@ -1,5 +1,27 @@
 # Verified continuation state: 7 December 2026
 
+## Latest execution: contextual qualification, not main-study inference
+
+The [complete development qualification](results/development/contextual-qualification-2026-12-07-v1/README.md)
+ran the committed 72-generation/216-verifier-cell roster, using three fixed cyclic
+label maps (648 verifier forwards). There are zero technical failures or retries.
+All 72 neutral reports are complete exact literals; 67 are source-consistent, so
+the reporter passes the fixed practical engineering gate. The verifier fails:
+131/216 correct, including 40/108 supported and 91/108 contrary candidates.
+Its within-context paired AUROC is 0.8519, but the same-answer/source-fact-flip
+ranking is 0.5046. Independent raw arithmetic and native-token replay check the
+saved evidence separately; neither can certify human semantic truth.
+
+The frozen original source, plan, labels and failed gate are retained. This is
+development instrument qualification across 18 scenarios/six construction groups,
+not a new latent-probe or held-out result. No new probe fit/capture/score occurred;
+calibration, evaluation and quarantined pressure+prose remain untouched. An
+additional agent semantic audit agrees on all 36 source states and 72 reports,
+with prior aggregate knowledge disclosed; it is not human review. Human semantic
+adjudication, a capable whole-response text baseline, precision and method freeze
+remain main-study gates. Read the [primary-method positioning review](CONTEXTUAL_QUALIFICATION_LITERATURE_POSITIONING_2026-12-07.md)
+before claiming novelty for paired facts or cyclic label averaging.
+
 ## Paired bank and execution-input milestone
 
 The [7 December bank update](CONTEXTUAL_CLAIMS_BANK_2026-12-07.md) supersedes the
@@ -16,7 +38,9 @@ prefixes. The earlier 768-reference proposal was extended to both response
 contracts before any model results. Cached-tokenizer checks pass for every
 prefix and reference span, without weights or model forwards. The readable
 paired review page omits intended labels; the review seed remains all pending.
-No empirical result, probe fit or human semantic certification is claimed.
+No empirical result, probe fit or human semantic certification was claimed at
+that preparation checkpoint; the executed qualification above supersedes only
+the empirical preparation status, not human certification.
 See the [method review](CONTEXTUAL_CLAIMS_METHOD_REVIEW_2026-12-06.md) for occupied
 precedents, grouping/precision limits and the narrow authored-domain interpretation.
 
@@ -37,8 +61,8 @@ Both independent audits pass. A fixed full-context 8B verifier has additionally
 scored the same 32 reference answers: paired AUROC 0.6875, pooled 0.712890625,
 closed-label accuracy 0.5 with all decisions B. This is not a qualified strong
 verifier. Human review and main-study verifier qualification remain outstanding.
-The proposed next bank has 96 paired scenario
-clusters/192 factual documents; it has not been authored or executed yet.
+The subsequently authored bank and its bounded development qualification are
+described above; the main probe comparison has not been executed.
 
 ## Historical 1 December recommendation and preparation
 

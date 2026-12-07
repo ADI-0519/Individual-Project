@@ -1,5 +1,11 @@
 # Paired factual-reporting bank and prospective evaluation packet
 
+**Executed follow-up:** the [development qualification](results/development/contextual-qualification-2026-12-07-v1/README.md)
+now retains 72 real neutral reports and 216 verifier cells (648 label-map
+forwards). Reporting passes; the verifier fails. Human semantic review and the
+main study remain pending. The preparation-only statement below describes the
+earlier checkpoint, before this separately committed run.
+
 7 December 2026. **The bank and preparation software are implemented. No study
 model has been executed or probe fitted on this bank.** AI agents authored and
 reviewed its text; independent human semantic review remains pending. These are

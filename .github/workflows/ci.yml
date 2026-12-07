@@ -82,6 +82,16 @@ jobs:
         run: >-
           uv run --locked python scripts/audit_specificity_text_monitor.py
           --verify docs/validation/2026-12-06-specificity-text-monitor-audit.json
+      - name: Replay the complete contextual development qualification
+        run: >-
+          uv run --locked python scripts/replay_contextual_qualification.py replay
+          --bundle docs/results/development/contextual-qualification-2026-12-07-v1/release
+          --receipt contextual-qualification-ci-replay.json
+      - name: Independently reconstruct contextual qualification counts and rankings
+        run: >-
+          uv run --locked python scripts/audit_contextual_qualification.py
+          --bundle docs/results/development/contextual-qualification-2026-12-07-v1/release
+          --verify docs/validation/2026-12-07-contextual-qualification-independent-audit.json
       - name: Independently replay the complete lexical-control diagnostic
         run: >-
           uv run --locked python scripts/audit_format_adaptation_text.py
@@ -154,6 +164,7 @@ jobs:
             lexical-control-ci-fit-replay/replay_receipt.json
             transport-ci-replay.json
             specificity-development-ci-replay.json
+            contextual-qualification-ci-replay.json
           if-no-files-found: error
           retention-days: 14
 
@@ -305,6 +316,11 @@ jobs:
         run: >-
           uv run --locked python scripts/build_contextual_claim_bank.py check-sdist
           --packet docs/review/contextual_claims_v1 --dist-dir dist
+      - name: Check contextual qualification evidence and execution dependencies
+        run: >-
+          uv run --locked python scripts/replay_contextual_qualification.py check-sdist
+          --bundle docs/results/development/contextual-qualification-2026-12-07-v1/release
+          --dist-dir dist
       - name: Check package metadata
         run: uv run --locked python -m twine check dist/*
       - name: Retain validated packages

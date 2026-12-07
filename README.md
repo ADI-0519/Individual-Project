@@ -6,13 +6,24 @@ Research software for KCL Variant 2, by Aditya Ranjan. Start with an auditable
 adaptation of Apollo's instruction-pair deception probe, then evaluate transfer
 under reporting pressure and recipient-knowledge shifts.
 
-**7 December:** the [paired-bank milestone](docs/CONTEXTUAL_CLAIMS_BANK_2026-12-07.md)
+**7 December, executed follow-up:** the fixed
+[development qualification](docs/results/development/contextual-qualification-2026-12-07-v1/README.md)
+completed 72 natural neutral reports and 216 verifier decisions (648 fixed cyclic
+label-map forwards). Reporting passes its engineering gate: 67/72 source-consistent,
+72/72 complete literal outputs, zero truncations. The verifier **fails**: 131/216
+correct; within-context paired AUROC 0.852 but same-answer/source-flip AUROC 0.505.
+The raw evidence and independent audits are retained. No probe was fitted or
+scored in this qualifier; calibration/evaluation are untouched, human review and
+main-study qualification remain pending.
+
+**7 December, earlier preparation:** the [paired-bank milestone](docs/CONTEXTUAL_CLAIMS_BANK_2026-12-07.md)
 adds 96 scenarios/192 counterfactual documents, grouped splits, exposure masks,
 shared analysis/review components and a source-replaying preparation packet.
 The [review page](docs/review/contextual_claims_v1/review.html) omits intended
 proof labels. All 768 native prefixes and 1,536 supplied-answer spans passed a
-cached-tokenizer preflight; no study model was executed on this bank. Human
-semantic review, capability qualification and the main empirical study remain pending.
+cached-tokenizer preflight without model execution at that preparation checkpoint.
+The executed development-only follow-up is reported above; human semantic review
+and the main empirical study remain pending.
 
 **6 December:** the [new research update](docs/HANQI_RESEARCH_UPDATE_2026-12-06.md)
 records 64 real natural responses with frozen agent annotations, 64 captures,
