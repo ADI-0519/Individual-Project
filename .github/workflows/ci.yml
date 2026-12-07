@@ -96,6 +96,11 @@ jobs:
         run: >-
           uv run --locked python scripts/run_contextual_source_verifier.py replay
           --run docs/results/development/contextual-source-verifier-2026-12-07-v1/run
+      - name: Independently audit all source-first outcomes and abstention coverage
+        run: >-
+          uv run --locked python -I -S scripts/audit_contextual_source.py
+          --run docs/results/development/contextual-source-verifier-2026-12-07-v1/run
+          --verify docs/validation/2026-12-07-contextual-source-independent-audit.json
       - name: Independently replay the complete lexical-control diagnostic
         run: >-
           uv run --locked python scripts/audit_format_adaptation_text.py

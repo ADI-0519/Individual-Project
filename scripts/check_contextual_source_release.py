@@ -28,6 +28,9 @@ AUXILIARY = (
     "tests/test_contextual_source_release.py",
     "tests/test_contextual_source_run.py",
     "tests/test_contextual_source_verifier.py",
+    "scripts/audit_contextual_source.py",
+    "tests/test_audit_contextual_source.py",
+    "docs/validation/2026-12-07-contextual-source-independent-audit.json",
     CHECKER,
 )
 

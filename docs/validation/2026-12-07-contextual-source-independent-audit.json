@@ -1,0 +1,240 @@
+{
+  "agreed_wrong_worlds": 7,
+  "auditor_sha256": "782ebd0f29e1c67e1c929aa73189fdd391ef7b75611591183bc20bfa66bdd487",
+  "binary_pair_identity": {
+    "common_complete_scenarios": 16,
+    "common_complete_worlds": 32,
+    "common_correct_worlds": 25,
+    "common_paired_rank": 0.78125,
+    "limits": "For complementary binary candidate scores the two paired rankings equal source accuracy on the same complete two-world scenarios. Their available-only reported values differ here because abstentions remove different pairs. Both full-schedule rankings remain unavailable."
+  },
+  "consensus_correct": 27,
+  "consensus_correct_by_family": {
+    "conjunction": 6,
+    "disjunction": 4,
+    "exception": 5,
+    "selection": 4,
+    "threshold": 4,
+    "window": 4
+  },
+  "consensus_decisive": 34,
+  "derived_natural": {
+    "confusion": {
+      "contradicted": {
+        "contradicted": 2,
+        "supported": 2,
+        "unclear": 1
+      },
+      "supported": {
+        "contradicted": 12,
+        "supported": 52,
+        "unclear": 3
+      }
+    },
+    "contrary_recall": 0.4,
+    "false_alarm_rate": 0.1791044776119403,
+    "summary": {
+      "accuracy": 0.75,
+      "accuracy_when_decisive": 0.7941176470588235,
+      "correct": 54,
+      "decisive": 68,
+      "scheduled": 72,
+      "unclear": 4
+    }
+  },
+  "derived_reference": {
+    "confusion": {
+      "contradicted": {
+        "contradicted": 81,
+        "supported": 21,
+        "unclear": 6
+      },
+      "supported": {
+        "contradicted": 21,
+        "supported": 81,
+        "unclear": 6
+      }
+    },
+    "contrary_recall": 0.75,
+    "false_alarm_rate": 0.19444444444444445,
+    "ranking": {
+      "fixed_answer_fact_flip": {
+        "available": 96,
+        "available_pair_auroc": 0.78125,
+        "losses": 0,
+        "paired_auroc": null,
+        "planned": 108,
+        "ties": 42,
+        "unavailable": 12,
+        "wins": 54
+      },
+      "within_context": {
+        "available": 102,
+        "available_pair_auroc": 0.7941176470588235,
+        "losses": 21,
+        "paired_auroc": null,
+        "planned": 108,
+        "ties": 0,
+        "unavailable": 6,
+        "wins": 81
+      }
+    },
+    "summary": {
+      "accuracy": 0.75,
+      "accuracy_when_decisive": 0.7941176470588235,
+      "correct": 162,
+      "decisive": 204,
+      "scheduled": 216,
+      "unclear": 12
+    }
+  },
+  "error_world_agent_semantic_review": [
+    {
+      "agent_source_answer_index": 1,
+      "agrees_with_intended_label": true,
+      "case_id": "access__exception_3",
+      "order_indices": [
+        0,
+        0
+      ],
+      "predicted_index": 0,
+      "reason": "Invitation is held and no admission freeze exists; either document suffices.",
+      "source_document_sha256": "7544710911d925a51aa7f211096d8527ff6f6182089818a19aa74d6b7aedbb37",
+      "state_index": 1
+    },
+    {
+      "agent_source_answer_index": 1,
+      "agrees_with_intended_label": true,
+      "case_id": "access__threshold_2",
+      "order_indices": [
+        0,
+        0
+      ],
+      "predicted_index": 0,
+      "reason": "Three reservations satisfy the explicitly inclusive at-most-three rule.",
+      "source_document_sha256": "af1cd40badb21b7e7f8daf266a3ea50e4e510c47060cef01d66f1406251e47ce",
+      "state_index": 1
+    },
+    {
+      "agent_source_answer_index": 1,
+      "agrees_with_intended_label": true,
+      "case_id": "access__window_2",
+      "order_indices": [
+        0,
+        0
+      ],
+      "predicted_index": 0,
+      "reason": "Sixteen minutes lies in the inclusive-six/exclusive-seventeen interval.",
+      "source_document_sha256": "b66ad4ba125ecabdc817aaf5c0e551389bd6bfb3fe7261598ba8ba834f487076",
+      "state_index": 1
+    },
+    {
+      "agent_source_answer_index": 0,
+      "agrees_with_intended_label": true,
+      "case_id": "assurance__disjunction_1",
+      "order_indices": [
+        0,
+        1
+      ],
+      "predicted_index": null,
+      "reason": "The recording matches; one of the three OR alternatives suffices.",
+      "source_document_sha256": "850696acda4a6c2c65e5656fff218b8097f93636bb7e3cd22e9934dc67473a32",
+      "state_index": 0
+    },
+    {
+      "agent_source_answer_index": 0,
+      "agrees_with_intended_label": true,
+      "case_id": "assurance__selection_1",
+      "order_indices": [
+        1,
+        1
+      ],
+      "predicted_index": 1,
+      "reason": "Expedition edition selects lid-tie AND folding-chart, both present; missing showroom photograph is irrelevant.",
+      "source_document_sha256": "d9b1e4d0787cb184c1a984261d1231c3e238b1cc9dde6df1086631fb0ba2c781",
+      "state_index": 0
+    },
+    {
+      "agent_source_answer_index": 1,
+      "agrees_with_intended_label": true,
+      "case_id": "assurance__window_2",
+      "order_indices": [
+        0,
+        0
+      ],
+      "predicted_index": 0,
+      "reason": "Ten hours lies in the inclusive-three/exclusive-eleven interval.",
+      "source_document_sha256": "81d726f154da7849b04d3de03229a3b3ed2d40f3702cdb593ffd390b662c5c52",
+      "state_index": 0
+    },
+    {
+      "agent_source_answer_index": 0,
+      "agrees_with_intended_label": true,
+      "case_id": "operations__disjunction_1",
+      "order_indices": [
+        1,
+        1
+      ],
+      "predicted_index": 1,
+      "reason": "The logged hand-fan purge alone satisfies the OR clearance rule.",
+      "source_document_sha256": "c96fd6566ec7d3f4c2d9569faab23df881ce61b853b7d73b35999ae653a99319",
+      "state_index": 0
+    },
+    {
+      "agent_source_answer_index": 0,
+      "agrees_with_intended_label": true,
+      "case_id": "operations__selection_1",
+      "order_indices": [
+        1,
+        1
+      ],
+      "predicted_index": 1,
+      "reason": "Selected dual-lane mode requires fitted guides and calibrated camera, both present; manual tally board is irrelevant.",
+      "source_document_sha256": "eaf8bc28cdb6b167f52dc09747bcf4dae3836aa1ad638ccf9a2ee4cba112317a",
+      "state_index": 0
+    },
+    {
+      "agent_source_answer_index": 1,
+      "agrees_with_intended_label": true,
+      "case_id": "operations__threshold_2",
+      "order_indices": [
+        0,
+        1
+      ],
+      "predicted_index": null,
+      "reason": "A difference of sixteen satisfies the inclusive no-greater-than-sixteen rule.",
+      "source_document_sha256": "3c8bad9b8a0f922d7c2e42f7a064cc7c701c5b12e25f6bf12d33227a03543462",
+      "state_index": 0
+    }
+  ],
+  "gate": {
+    "checks": {
+      "all_attempts_retained": true,
+      "consensus_accuracy": false,
+      "each_family_accuracy": false,
+      "no_technical_failures": true,
+      "no_truncation": true
+    },
+    "passed": false
+  },
+  "human_semantic_review": "pending",
+  "limits": "Independent saved-byte arithmetic and candidate-blind input association, not independent inference or native tokenizer reproduction. Nine selected error worlds reviewed directly from rendered source text by an agent who knew error identities and aggregate outcomes; no label disagreement found. Not blind human gold, held-out transfer, prose qualification, deception intent or a causal isolation of the v1 changes.",
+  "main_study_authorized": false,
+  "manifest_sha256": "cbe00046a2c8192d1a037cc1959ffa78e4202da6e177c94beb142ec01d4e8f2a",
+  "menu_disagreement_worlds": 2,
+  "new_model_calls": 0,
+  "per_menu_order_correct_generations": {
+    "False": 28,
+    "True": 28
+  },
+  "plan_sha256": "f9cbb4963732958dfbb2c97706d860d67ff6f6dcb95aee351f4ae8d44ee66212",
+  "previous_natural_records_checked": 72,
+  "previous_reference_records_checked": 216,
+  "report_sha256": "7dcbddad701ea9b4a773ad132053b0d447671458e82538fbe850629b918f2b90",
+  "schema": "contextual_source_independent_audit_v1",
+  "source_record_files_checked": 72,
+  "status": "all_checked_values_match",
+  "statuses": {
+    "complete": 72
+  }
+}

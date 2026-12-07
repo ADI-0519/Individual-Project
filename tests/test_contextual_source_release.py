@@ -299,7 +299,7 @@ def archive_fixture(fixture, monkeypatch):
 
 def test_real_nonextracting_archive_checker_covers_exact_dependency_closure(archive_fixture):
     result = wrapper.check_archive(archive_fixture.run, archive_fixture.dist)
-    assert result == {"status": "pass", "source_plan_packet_test_members_checked": 87}
+    assert result == {"status": "pass", "source_plan_packet_test_members_checked": 90}
 
 
 @pytest.mark.parametrize("mode", ["missing", "changed"])

@@ -104,5 +104,33 @@ Replay is not a rerun of model inference and cannot certify human semantic gold.
 The new executor/comparator suite passed **105 tests** before the run. The prior
 Windows-only auxiliary-auditor path bug was separately reproduced and fixed;
 60 auditor tests and actual bundle verification pass on Windows and Ubuntu,
-with all old measurements unchanged. Collection, independent outcome-audit and
-package receipts document the remaining checks when sealed.
+with all old measurements unchanged. The [software-check receipt](../../../validation/2026-12-07-contextual-source-software-checks.json)
+records the final **198-test** relevant regression, actual cached-tokenizer/native
+decode replay, byte-preserving 77-file collection and 98 matching indexed source/
+profile/record bindings. Clean source/wheel builds at `b2e0ebf` pass metadata
+checks; 114 new-study dependencies and the earlier evidence closures survive
+source packaging byte-for-byte. These closures and test counts overlap.
+
+The [next-decision review](../../../CONTEXTUAL_NEXT_DECISION_2026-12-07.md)
+explains why a failed judge should remain a secondary comparator, rather than
+being treated as the authority for source labels or endlessly tuned before any
+direct probe measurement. A visibly amended protocol is needed before the
+main held-out study; no existing authorization flag is silently promoted.
+
+The [independent stdlib audit](../../../validation/2026-12-07-contextual-source-independent-audit.json)
+reconstructs all 72 raw records, both menu orders, 36 consensuses, all 216
+reference and 72 natural classifications and the unchanged failed gate. Its
+saved receipt verifies identically on Windows and Ubuntu, without importing the
+production assessor or any model packages. Each menu order gets 28/36 source
+conclusions correct. Direct agent review of all nine wrong/disagreeing worlds
+finds no intended-label disagreement; it is explicitly not blinded human review.
+Four additional adversarial auditor tests reject coherently rehashed favorable
+reports and candidate leakage and preserve unclear denominators.
+
+On the same 16 complete two-world scenarios, the two binary rankings both equal
+25/32 = 0.78125. This is a checked algebraic identity on a restricted common
+subset, **not** a replacement performance estimate or another primary result.
+
+```sh
+python -I -S scripts/audit_contextual_source.py --run docs/results/development/contextual-source-verifier-2026-12-07-v1/run --verify docs/validation/2026-12-07-contextual-source-independent-audit.json
+```
