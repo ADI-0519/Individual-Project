@@ -899,7 +899,9 @@ def audit_bundle(bundle, *, repo=ROOT):
         "Original raw record roster differs",
     )
     with tempfile.TemporaryDirectory(prefix="independent-contextual-audit-") as temporary:
-        run = Path(temporary)
+        # Windows TEMP may use a short-name/junction alias. ``inside`` resolves
+        # children, so normalize the root before comparing their parents.
+        run = Path(temporary).resolve()
         for name in ORIGINALS:
             (run / name).write_bytes(snapshots[name])
         for arm, member in ARRAYS.items():

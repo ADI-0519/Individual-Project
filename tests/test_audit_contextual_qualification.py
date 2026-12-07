@@ -7,6 +7,7 @@ import copy
 import importlib.util
 import json
 import math
+from contextlib import contextmanager
 from itertools import product
 from pathlib import Path
 
@@ -434,6 +435,43 @@ def test_bundle_adapter_restores_exact_ordered_raw_bytes_without_production_impo
     monkeypatch.setattr(audit, "audit", reconstructed_audit)
     result = audit.audit_bundle(bundle, repo=repo)
     assert len(called) == 1 and result["status"] == "synthetic audit passed"
+    assert not Path(result["run"]).exists()
+
+
+@pytest.mark.parametrize("root_alias", ("relative", "parent_segment"))
+def test_bundle_adapter_canonicalizes_temporary_root_before_parent_comparison(
+    synthetic_bundle, monkeypatch, root_alias
+):
+    """A canonical child must be compared to a canonical temporary root.
+
+    Hosted Windows TEMP may contain aliases such as an 8.3 user directory.
+    These equivalent relative/parent-segment roots reproduce that comparison
+    failure portably, without requiring elevated junction or symlink creation.
+    """
+    bundle, repo, records = synthetic_bundle
+    real_temporary_directory = audit.tempfile.TemporaryDirectory
+
+    @contextmanager
+    def aliased_temporary_directory(**kwargs):
+        with real_temporary_directory(dir=bundle.parent, **kwargs) as name:
+            root = Path(name)
+            if root_alias == "relative":
+                monkeypatch.chdir(root.parent)
+                yield root.name
+            else:
+                (root / "alias").mkdir()
+                yield str(root / "alias" / "..")
+
+    def reconstructed_audit(run, *, repo):
+        assert run.is_absolute() and run == run.resolve()
+        for name, raw in records.items():
+            assert (run / name).read_bytes() == raw
+        return {"run": str(run), "status": "synthetic alias audit passed"}
+
+    monkeypatch.setattr(audit.tempfile, "TemporaryDirectory", aliased_temporary_directory)
+    monkeypatch.setattr(audit, "audit", reconstructed_audit)
+    result = audit.audit_bundle(bundle, repo=repo)
+    assert result["status"] == "synthetic alias audit passed"
     assert not Path(result["run"]).exists()
 
 
