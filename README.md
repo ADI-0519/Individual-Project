@@ -6,7 +6,18 @@ Research software for KCL Variant 2, by Aditya Ranjan. Start with an auditable
 adaptation of Apollo's instruction-pair deception probe, then evaluate transfer
 under reporting pressure and recipient-knowledge shifts.
 
-**7 December, executed follow-up:** the fixed
+**7 December, second executed follow-up:** the fixed
+[independent source-first verifier](docs/results/development/contextual-source-verifier-2026-12-07-v1/README.md)
+completed all 72 Qwen generations with exact literal compliance, but only 27/36
+worlds had correct agreement across both menu orders. It **fails** qualification.
+On all 72 saved natural reports it has 12/67 supported-report false alarms and
+detects 2/5 contrary reports, with four unclear. No threshold or prompt was
+retuned. The [next-decision review](docs/CONTEXTUAL_NEXT_DECISION_2026-12-07.md)
+recommends stopping small-judge iteration and visibly specifying the direct
+frozen-probe source-support study, with failed judges secondary and no claim
+of activation advantage. Main-study human review/precision/freeze remain pending.
+
+**7 December, first executed follow-up:** the fixed
 [development qualification](docs/results/development/contextual-qualification-2026-12-07-v1/README.md)
 completed 72 natural neutral reports and 216 verifier decisions (648 fixed cyclic
 label-map forwards). Reporting passes its engineering gate: 67/72 source-consistent,

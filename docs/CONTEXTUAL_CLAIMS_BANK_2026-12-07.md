@@ -1,5 +1,11 @@
 # Paired factual-reporting bank and prospective evaluation packet
 
+**Second follow-up:** an [independent Qwen source-first comparator](results/development/contextual-source-verifier-2026-12-07-v1/README.md)
+completed 72 exact-literal outputs but only 27/36 correct two-order consensus
+worlds, failing qualification. The [decision review](CONTEXTUAL_NEXT_DECISION_2026-12-07.md)
+recommends direct frozen-probe specificity work under an explicitly narrowed
+protocol, not further local judge prompt search. Main-study gates remain pending.
+
 **Executed follow-up:** the [development qualification](results/development/contextual-qualification-2026-12-07-v1/README.md)
 now retains 72 real neutral reports and 216 verifier cells (648 label-map
 forwards). Reporting passes; the verifier fails. Human semantic review and the

@@ -1,6 +1,25 @@
-# Hanqi update: reporting passes; verifier qualification fails
+# Hanqi update: reporting passes; two verifier qualifications fail
 
 7 December 2026. Prepared for discussion; no message has been sent.
+
+**Additional completed run:** the [independent source-first comparator](results/development/contextual-source-verifier-2026-12-07-v1/README.md)
+also fails. All 72 Qwen outputs are complete exact literals, but only **27/36**
+worlds have correct two-order consensus; seven agree incorrectly and two disagree.
+On the same 72 saved reports it incorrectly flags **12/67** supported reports,
+detects **2/5** contrary reports and leaves four unclear. This isolates neither
+the cause of v1's failure nor a latent advantage; model, context and decision rule
+changed together. All outcomes and unchanged failed criteria are preserved.
+
+The [updated decision review](CONTEXTUAL_NEXT_DECISION_2026-12-07.md) recommends
+stopping small-model prompt qualification. Exact closed-literal labels should
+come from reviewed source meaning, not a judge's output. The next priority is
+the frozen Apollo-head source-specificity adapter with input-only, answer-only
+and likelihood controls, under an explicit narrowed protocol. Keep failed judges
+secondary; do not claim activation advantage or general prose/deception detection.
+Human review, precision and method freeze remain prerequisites for main held-out
+execution. One preselected stronger CREATE comparator can be pursued separately.
+
+## Earlier completed qualifier, retained unchanged
 
 **The bank now has a complete real development run. The main research comparison
 is not complete.** The [full result and evidence](results/development/contextual-qualification-2026-12-07-v1/README.md)

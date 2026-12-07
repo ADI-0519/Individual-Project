@@ -92,6 +92,10 @@ jobs:
           uv run --locked python scripts/audit_contextual_qualification.py
           --bundle docs/results/development/contextual-qualification-2026-12-07-v1/release
           --verify docs/validation/2026-12-07-contextual-qualification-independent-audit.json
+      - name: Replay the fixed source-first comparator without model access
+        run: >-
+          uv run --locked python scripts/run_contextual_source_verifier.py replay
+          --run docs/results/development/contextual-source-verifier-2026-12-07-v1/run
       - name: Independently replay the complete lexical-control diagnostic
         run: >-
           uv run --locked python scripts/audit_format_adaptation_text.py
@@ -320,6 +324,11 @@ jobs:
         run: >-
           uv run --locked python scripts/replay_contextual_qualification.py check-sdist
           --bundle docs/results/development/contextual-qualification-2026-12-07-v1/release
+          --dist-dir dist
+      - name: Check source-first comparator evidence and dependencies
+        run: >-
+          uv run --locked python scripts/check_contextual_source_release.py check-sdist
+          --run docs/results/development/contextual-source-verifier-2026-12-07-v1/run
           --dist-dir dist
       - name: Check package metadata
         run: uv run --locked python -m twine check dist/*

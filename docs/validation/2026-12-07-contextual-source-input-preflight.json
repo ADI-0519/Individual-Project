@@ -1,0 +1,19 @@
+{
+  "schema": "contextual_source_input_preflight_receipt_v1",
+  "status": "verified",
+  "plan_sha256": "f9cbb4963732958dfbb2c97706d860d67ff6f6dcb95aee351f4ae8d44ee66212",
+  "execution_code_commit": "d1cc339",
+  "prospective_roster_commit": "7cc4362",
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "chat_template_sha256": "2e2d2512cfe46af53dc1eed45368ecaab26ac4461c480e6b69fe571cf0ceaa75",
+  "native_inputs_checked": 72,
+  "maximum_prefix_tokens": 261,
+  "maximum_new_tokens": 64,
+  "model_calls": 0,
+  "weights_loaded": false,
+  "command": "scripts/run_contextual_source_verifier.py verify --native-tokenizer --run /home/adirj/kcl-runs/contextual-source-verifier-20261207-v1",
+  "limits": "Recorded from the completed real cached-tokenizer CLI check before launching the worker. This checks template identity and context length, not model inference, factual understanding or human semantic validity.",
+  "human_semantic_review": "pending",
+  "main_study_authorized": false
+}

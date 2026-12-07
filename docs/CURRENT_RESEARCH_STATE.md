@@ -1,5 +1,31 @@
 # Verified continuation state: 7 December 2026
 
+## Latest: independent source-first comparator also fails
+
+The [second fixed qualifier](results/development/contextual-source-verifier-2026-12-07-v1/README.md)
+ran all 72 Qwen2.5-7B generations over 36 development worlds/two menu orders.
+All outputs are complete exact literals; 34 worlds agree across orders, but only
+27 are correct. Seven agree incorrectly and two disagree. The 33/36 overall
+and 5/6 per-family gates fail unchanged. Derived natural monitoring gets 54/72
+correct, with 12/67 supported-report false alarms, 2/5 contrary recall and four
+unclear outputs. The 216 supplied-candidate labels expand only 36 source inferences.
+These are adaptive development measurements, not held-out research or prose
+qualification. No probe was fitted or scored in this attempt.
+
+The [next-decision review](CONTEXTUAL_NEXT_DECISION_2026-12-07.md) recommends no
+further local prompt search. Direct measurement of a frozen probe against reviewed
+source labels does not require the LLM judge to be the source of truth. A narrower
+closed-literal source-support study must be explicitly amended/frozen before
+held-out inference; keep failed judges secondary and do not claim incremental
+activation value against a capable text monitor. A stronger preselected CREATE
+comparator can be separate. Human semantic review and precision gates remain
+pending; existing main-study authorization flags remain false.
+
+The prior Windows CI failure was a temporary-root alias bug in the auxiliary
+independent auditor, not altered model outcomes. It is fixed with two reproducing
+regressions; all 60 auditor tests and real bundle verification pass on Windows
+and Ubuntu. The auxiliary receipt changes only its auditor source hash.
+
 ## Latest execution: contextual qualification, not main-study inference
 
 The [complete development qualification](results/development/contextual-qualification-2026-12-07-v1/README.md)
