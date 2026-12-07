@@ -107,8 +107,8 @@ Windows-only auxiliary-auditor path bug was separately reproduced and fixed;
 with all old measurements unchanged. The [software-check receipt](../../../validation/2026-12-07-contextual-source-software-checks.json)
 records the final **198-test** relevant regression, actual cached-tokenizer/native
 decode replay, byte-preserving 77-file collection and 98 matching indexed source/
-profile/record bindings. Clean source/wheel builds at `b2e0ebf` pass metadata
-checks; 114 new-study dependencies and the earlier evidence closures survive
+profile/record bindings. Final clean source/wheel builds at `885cca8` pass metadata
+checks; 117 new-study dependencies and the earlier evidence closures survive
 source packaging byte-for-byte. These closures and test counts overlap.
 
 The [next-decision review](../../../CONTEXTUAL_NEXT_DECISION_2026-12-07.md)
