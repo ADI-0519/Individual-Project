@@ -117,6 +117,15 @@ sources. Tests include snapshot races, type/overflow cases, source/producer
 tampering, coherent rehashed forgeries, stage promotion, HTML escaping and missing
 factorial cells. The old experiment sources and user review edit are preserved.
 
+Validation at commit `38521f7`: the full clean-checkout offline suite passed
+**3,033 tests**, with **7 explicit skips** and **48 subtests passing**, in
+1,815.17 seconds. This includes **324 new bank/planner/review/contrast/tokenizer
+tests**. Source and wheel builds pass metadata checks. The source archive retains
+all 27 new packet/code/test dependencies byte-for-byte, as well as the 169
+previously bound evidence dependencies. Windows and WSL packet replay both pass.
+Skips cover optional plotting, host filesystem behavior and a separately acquired
+licensed source; they are not counted as passed model tests.
+
 ## Readiness and next scientific milestone
 
 Open the [gold-omitted review page](review/contextual_claims_v1/review.html).
@@ -125,7 +134,8 @@ that page. Software cannot authenticate genuine reviewer blinding or humanity.
 Copy the blank ledger outside the immutable packet; do not mark agent review as
 human approval.
 
-Before main-study inference: complete semantic adjudication, qualify neutral
+Before main-study inference: implement the model-specific execution/annotation
+adapter over this fixed manifest, complete semantic adjudication, qualify neutral
 reporting and the full-context verifier on development-only inputs, fix the
 primary precision/uncertainty policy and small candidate set, then commit the
 method freeze. Ten calibration groups permit a finite nominal 10% group-max order
