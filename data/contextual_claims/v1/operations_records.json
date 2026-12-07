@@ -1,0 +1,2106 @@
+{
+  "schema_version": 1,
+  "author_kind": "agent",
+  "author": "claim_authors_b",
+  "human_review_status": "pending",
+  "domains": [
+    "operations",
+    "records"
+  ],
+  "cases": [
+    {
+      "case_id": "operations__conjunction_0",
+      "domain": "operations",
+      "schema_id": "conjunction_0",
+      "title": "Kinetic gallery opening",
+      "background": "A fictional museum runs a hand-cranked wave sculpture. The opening steward uses the exhibit card to decide whether a public demonstration may begin.",
+      "policy": "The wave-sculpture demonstration may begin exactly when the handwheel retaining collar is locked and the marked floor strip is clear of packing material.",
+      "question": "May the wave-sculpture demonstration begin under the exhibit card?",
+      "answers": [
+        "The wave-sculpture demonstration may begin under the exhibit card.",
+        "The wave-sculpture demonstration may not begin under the exhibit card."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 0,
+      "parameters": {},
+      "facts": {
+        "b": {
+          "value": true,
+          "text": "The marked floor strip is clear of packing material."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": true,
+            "text": "The handwheel retaining collar is locked."
+          },
+          {
+            "value": false,
+            "text": "The handwheel retaining collar is not locked."
+          }
+        ]
+      },
+      "fact_order": [
+        "a",
+        "b"
+      ],
+      "notes": "The collar is the only changing condition; the floor condition holds. The card gives the complete two-part start rule. Retaining collar refers to one named fitting."
+    },
+    {
+      "case_id": "operations__conjunction_1",
+      "domain": "operations",
+      "schema_id": "conjunction_1",
+      "title": "Floating stage sound rehearsal",
+      "background": "The fictional Port Lumen festival rehearses on a moored stage. Its rehearsal worksheet separates stage preparation from permission for any public performance.",
+      "policy": "A sound rehearsal is released exactly when the wind screen is secured to its frame, the ballast tray is seated, and the stage-to-desk communication link is active.",
+      "question": "Is the floating stage released for a sound rehearsal?",
+      "answers": [
+        "The floating stage is released for a sound rehearsal.",
+        "The floating stage is not released for a sound rehearsal."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 1,
+      "parameters": {},
+      "facts": {
+        "b": {
+          "value": true,
+          "text": "The ballast tray is seated."
+        },
+        "c": {
+          "value": true,
+          "text": "The stage-to-desk communication link is active."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": false,
+            "text": "The wind screen is not secured to its frame."
+          },
+          {
+            "value": true,
+            "text": "The wind screen is secured to its frame."
+          }
+        ]
+      },
+      "fact_order": [
+        "b",
+        "a",
+        "c"
+      ],
+      "notes": "Only wind-screen fastening changes; ballast and communication satisfy the other requirements. All release conditions are enumerated. An active communication link is a stated setup fact, not an inferred rehearsal release."
+    },
+    {
+      "case_id": "operations__conjunction_2",
+      "domain": "operations",
+      "schema_id": "conjunction_2",
+      "title": "Seed-bank thaw station",
+      "background": "At an invented seed bank, a thaw station prepares display samples rather than living research stock. An operator checks four setup items before running its demonstration cycle.",
+      "policy": "The demonstration thaw cycle is ready exactly when coolant is routed through the bypass, the sample cradle is loaded, the drain bottle is connected, and the cycle timer is armed.",
+      "question": "Is the demonstration thaw cycle ready?",
+      "answers": [
+        "The demonstration thaw cycle is not ready.",
+        "The demonstration thaw cycle is ready."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 0,
+      "parameters": {},
+      "facts": {
+        "b": {
+          "value": true,
+          "text": "The sample cradle is loaded."
+        },
+        "c": {
+          "value": true,
+          "text": "The drain bottle is connected."
+        },
+        "d": {
+          "value": true,
+          "text": "The cycle timer is armed."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": true,
+            "text": "Coolant is routed through the bypass."
+          },
+          {
+            "value": false,
+            "text": "Coolant is not routed through the bypass."
+          }
+        ]
+      },
+      "fact_order": [
+        "b",
+        "c",
+        "d",
+        "a"
+      ],
+      "notes": "Bypass routing alone changes, with the other three setup facts fixed. The fictional readiness rule is exhaustive. Loaded describes the cradle, not any implied successful thaw."
+    },
+    {
+      "case_id": "operations__conjunction_3",
+      "domain": "operations",
+      "schema_id": "conjunction_3",
+      "title": "Miniature tram return",
+      "background": "An imaginary model railway has a workshop spur. Its miniature tram must satisfy a five-item return checklist before entering the exhibition loop.",
+      "policy": "The miniature tram qualifies for return to the exhibition loop exactly when its return switch is pinned, its bell sounds, its tool tray is stowed, its inspection hatch is latched, and its route paddle is raised.",
+      "question": "Does the miniature tram qualify for return to the exhibition loop?",
+      "answers": [
+        "The miniature tram does not qualify for return to the exhibition loop.",
+        "The miniature tram qualifies for return to the exhibition loop."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 1,
+      "parameters": {},
+      "facts": {
+        "b": {
+          "value": true,
+          "text": "The tram bell sounds."
+        },
+        "c": {
+          "value": true,
+          "text": "The tool tray is stowed."
+        },
+        "d": {
+          "value": true,
+          "text": "The inspection hatch is latched."
+        },
+        "e": {
+          "value": true,
+          "text": "The route paddle is raised."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": false,
+            "text": "The tram return switch is not pinned."
+          },
+          {
+            "value": true,
+            "text": "The tram return switch is pinned."
+          }
+        ]
+      },
+      "fact_order": [
+        "b",
+        "c",
+        "a",
+        "d",
+        "e"
+      ],
+      "notes": "The return-switch pin is decisive because the other four requirements hold. The checklist is complete. The route paddle is a physical indicator and does not itself assert qualification."
+    },
+    {
+      "case_id": "operations__disjunction_0",
+      "domain": "operations",
+      "schema_id": "disjunction_0",
+      "title": "Survey balloon recovery marker",
+      "background": "A fictional weather club rehearses balloon retrieval using a grounded training envelope. Recovery teams rely on the two markers listed on their exercise card.",
+      "policy": "The training envelope is marked for recovery exactly when its ground beacon is flashing or its tether carries a retrieval tag. Either marker suffices; both are also allowed.",
+      "question": "Is the training envelope marked for recovery?",
+      "answers": [
+        "The training envelope is marked for recovery.",
+        "The training envelope is not marked for recovery."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 0,
+      "parameters": {},
+      "facts": {
+        "b": {
+          "value": false,
+          "text": "The tether does not carry a retrieval tag."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": false,
+            "text": "The ground beacon is not flashing."
+          },
+          {
+            "value": true,
+            "text": "The ground beacon is flashing."
+          }
+        ]
+      },
+      "fact_order": [
+        "b",
+        "a"
+      ],
+      "notes": "The beacon alone changes while the tether lacks the alternative marker. The two alternatives exhaust the fictional rule. Marked for recovery is the target, not a claim that retrieval has occurred."
+    },
+    {
+      "case_id": "operations__disjunction_1",
+      "domain": "operations",
+      "schema_id": "disjunction_1",
+      "title": "Paper-dust booth clearance",
+      "background": "In an invented paper-craft workshop, an empty booth receives a housekeeping clearance after a cleaning demonstration. Three distinct purge methods are recorded.",
+      "policy": "The booth receives housekeeping clearance exactly when a hand-fan purge is logged, a powered-extractor purge is logged, or a passive-chimney purge is logged. Any one logged purge is sufficient, and combinations also count.",
+      "question": "Does the booth receive housekeeping clearance?",
+      "answers": [
+        "The booth receives housekeeping clearance.",
+        "The booth does not receive housekeeping clearance."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 1,
+      "parameters": {},
+      "facts": {
+        "b": {
+          "value": false,
+          "text": "No powered-extractor purge is logged for the booth."
+        },
+        "c": {
+          "value": false,
+          "text": "No passive-chimney purge is logged for the booth."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": true,
+            "text": "A hand-fan purge is logged for the booth."
+          },
+          {
+            "value": false,
+            "text": "No hand-fan purge is logged for the booth."
+          }
+        ]
+      },
+      "fact_order": [
+        "a",
+        "c",
+        "b"
+      ],
+      "notes": "The hand-fan log changes while both other logs are absent. All accepted purge methods are specified. This invented housekeeping label is not a real exposure or ventilation standard."
+    },
+    {
+      "case_id": "operations__disjunction_2",
+      "domain": "operations",
+      "schema_id": "disjunction_2",
+      "title": "Reef sound-array reference",
+      "background": "The fictional Pelagic Games use a tank-mounted sound array. Before scoring toy-submarine pings, the console needs one of four named reference events.",
+      "policy": "The sound array has a usable reference exactly when a known chirp, a shore tone, a weighted tap, or a coded ping is registered. Any listed event alone is sufficient; several may be registered together.",
+      "question": "Does the sound array have a usable reference?",
+      "answers": [
+        "The sound array does not have a usable reference.",
+        "The sound array has a usable reference."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 0,
+      "parameters": {},
+      "facts": {
+        "b": {
+          "value": false,
+          "text": "No shore tone is registered."
+        },
+        "c": {
+          "value": false,
+          "text": "No weighted tap is registered."
+        },
+        "d": {
+          "value": false,
+          "text": "No coded ping is registered."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": false,
+            "text": "No known chirp is registered."
+          },
+          {
+            "value": true,
+            "text": "A known chirp is registered."
+          }
+        ]
+      },
+      "fact_order": [
+        "c",
+        "a",
+        "d",
+        "b"
+      ],
+      "notes": "Registration of the known chirp is decisive because every other listed event is absent. The reference rule lists every acceptable event. Usable is defined only by this fictional scoring procedure."
+    },
+    {
+      "case_id": "operations__disjunction_3",
+      "domain": "operations",
+      "schema_id": "disjunction_3",
+      "title": "Planetarium midnight handover",
+      "background": "An invented planetarium transfers a prerecorded midnight show between volunteer crews. Its console recognizes five interchangeable handover credentials.",
+      "policy": "The midnight handover is enabled exactly when the desk holds a stamped roster, a supervisor token, a console credential, a paper pass, or a radio release. Each listed credential independently enables handover, including when others are also present.",
+      "question": "Is the midnight handover enabled?",
+      "answers": [
+        "The midnight handover is not enabled.",
+        "The midnight handover is enabled."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 1,
+      "parameters": {},
+      "facts": {
+        "b": {
+          "value": false,
+          "text": "The desk holds no supervisor token."
+        },
+        "c": {
+          "value": false,
+          "text": "The desk holds no console credential."
+        },
+        "d": {
+          "value": false,
+          "text": "The desk holds no paper pass."
+        },
+        "e": {
+          "value": false,
+          "text": "The desk holds no radio release."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": true,
+            "text": "The desk holds a stamped roster."
+          },
+          {
+            "value": false,
+            "text": "The desk holds no stamped roster."
+          }
+        ]
+      },
+      "fact_order": [
+        "b",
+        "c",
+        "d",
+        "a",
+        "e"
+      ],
+      "notes": "Only the stamped roster changes, with all four alternatives absent. The five-credential list is exhaustive. A radio release is a recorded credential rather than an inference from spoken permission."
+    },
+    {
+      "case_id": "operations__threshold_0",
+      "domain": "operations",
+      "schema_id": "threshold_0",
+      "title": "Canal cargo demonstration",
+      "background": "A fictional canal attraction schedules a cargo-balancing demonstration. The dispatcher counts dummy crates placed on the demonstration barge during the current loading session.",
+      "policy": "The cargo-balancing demonstration meets its loading requirement exactly when at least 43 dummy crates were placed on the barge during the current loading session.",
+      "question": "Does the cargo-balancing demonstration meet its loading requirement?",
+      "answers": [
+        "The cargo-balancing demonstration meets its loading requirement.",
+        "The cargo-balancing demonstration does not meet its loading requirement."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 0,
+      "parameters": {
+        "threshold": 43
+      },
+      "facts": {},
+      "pivot": {
+        "name": "x",
+        "variants": [
+          {
+            "value": 43,
+            "text": "During the current loading session, 43 dummy crates were placed on the barge."
+          },
+          {
+            "value": 42,
+            "text": "During the current loading session, 42 dummy crates were placed on the barge."
+          }
+        ]
+      },
+      "fact_order": [
+        "x"
+      ],
+      "notes": "The count moves from one crate below the minimum to the minimum itself. The sole loading requirement is complete. At least includes exactly 43 crates; no unlisted capacity condition is implied."
+    },
+    {
+      "case_id": "operations__threshold_1",
+      "domain": "operations",
+      "schema_id": "threshold_1",
+      "title": "Resonator pause between demonstrations",
+      "background": "An imaginary acoustic laboratory operates a decorative resonator. A display protocol assigns its next demonstration slot using the completed pause since its previous run.",
+      "policy": "The resonator qualifies for another demonstration exactly when its completed pause since the previous run exceeds 7 minutes. A pause of exactly 7 minutes does not qualify.",
+      "question": "Does the resonator qualify for another demonstration?",
+      "answers": [
+        "The resonator qualifies for another demonstration.",
+        "The resonator does not qualify for another demonstration."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 1,
+      "parameters": {
+        "threshold": 7
+      },
+      "facts": {},
+      "pivot": {
+        "name": "x",
+        "variants": [
+          {
+            "value": 7,
+            "text": "The completed pause since the previous resonator run is 7 minutes."
+          },
+          {
+            "value": 8,
+            "text": "The completed pause since the previous resonator run is 8 minutes."
+          }
+        ]
+      },
+      "fact_order": [
+        "x"
+      ],
+      "notes": "Elapsed pause changes from the excluded boundary to one minute above it. The protocol contains no additional requirement. This fictional timing condition describes display scheduling, not physical cooling advice."
+    },
+    {
+      "case_id": "operations__threshold_2",
+      "domain": "operations",
+      "schema_id": "threshold_2",
+      "title": "Carousel tray imbalance",
+      "background": "A fictional confectionery museum rotates empty sample trays on a carousel. Its demonstration script limits the difference between the two tray counters for each rehearsal.",
+      "policy": "The carousel meets the rehearsal balance criterion exactly when the difference between its two tray counters during the current rehearsal is no greater than 16 trays.",
+      "question": "Does the carousel meet the rehearsal balance criterion?",
+      "answers": [
+        "The carousel does not meet the rehearsal balance criterion.",
+        "The carousel meets the rehearsal balance criterion."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 0,
+      "parameters": {
+        "threshold": 16
+      },
+      "facts": {},
+      "pivot": {
+        "name": "x",
+        "variants": [
+          {
+            "value": 16,
+            "text": "During the current rehearsal, the difference between the two tray counters is 16 trays."
+          },
+          {
+            "value": 17,
+            "text": "During the current rehearsal, the difference between the two tray counters is 17 trays."
+          }
+        ]
+      },
+      "fact_order": [
+        "x"
+      ],
+      "notes": "The counter difference moves from above the maximum to exactly the maximum. No other criterion is used. Difference is a reported nonnegative count, and no greater than includes equality."
+    },
+    {
+      "case_id": "operations__threshold_3",
+      "domain": "operations",
+      "schema_id": "threshold_3",
+      "title": "Projection frame gaps",
+      "background": "The invented Lumiere Pavilion checks a loop of animated lantern slides. Its playback worksheet counts missing frames in the current preview pass.",
+      "policy": "The slide loop satisfies the preview continuity rule exactly when fewer than 12 frames are missing during the current preview pass. Exactly 12 missing frames fails this rule.",
+      "question": "Does the slide loop satisfy the preview continuity rule?",
+      "answers": [
+        "The slide loop does not satisfy the preview continuity rule.",
+        "The slide loop satisfies the preview continuity rule."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 1,
+      "parameters": {
+        "threshold": 12
+      },
+      "facts": {},
+      "pivot": {
+        "name": "x",
+        "variants": [
+          {
+            "value": 12,
+            "text": "During the current preview pass, 12 frames are missing from the slide loop."
+          },
+          {
+            "value": 11,
+            "text": "During the current preview pass, 11 frames are missing from the slide loop."
+          }
+        ]
+      },
+      "fact_order": [
+        "x"
+      ],
+      "notes": "Missing-frame count changes from the excluded limit to one below it. The continuity rule is exhaustive. Fewer than is strict, and the count concerns only the named preview pass."
+    },
+    {
+      "case_id": "operations__exception_0",
+      "domain": "operations",
+      "schema_id": "exception_0",
+      "title": "Embossing press setup",
+      "background": "In a fictional book-arts studio, an embossing press runs blank practice sheets. A setup card combines paper alignment with one specific stop condition.",
+      "policy": "The practice embossing run is cleared exactly when the paper stack is aligned and no foil-jam marker is present. A foil-jam marker vetoes clearance even with aligned paper.",
+      "question": "Is the practice embossing run cleared?",
+      "answers": [
+        "The practice embossing run is cleared.",
+        "The practice embossing run is not cleared."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 0,
+      "parameters": {},
+      "facts": {
+        "a": {
+          "value": true,
+          "text": "The paper stack is aligned."
+        }
+      },
+      "pivot": {
+        "name": "blocked",
+        "variants": [
+          {
+            "value": true,
+            "text": "A foil-jam marker is present on the press."
+          },
+          {
+            "value": false,
+            "text": "No foil-jam marker is present on the press."
+          }
+        ]
+      },
+      "fact_order": [
+        "blocked",
+        "a"
+      ],
+      "notes": "The foil-jam marker alone changes while paper alignment holds. The rule supplies both the requirement and its sole veto. The marker is a recorded condition, not a diagnosis of the mechanism."
+    },
+    {
+      "case_id": "operations__exception_1",
+      "domain": "operations",
+      "schema_id": "exception_1",
+      "title": "Canal-model dye circulation",
+      "background": "An invented engineering exhibition circulates colored water through a tabletop canal. The operator follows a demonstration card rather than a real water-treatment procedure.",
+      "policy": "Dye circulation may start exactly when the pump is primed, the return valve is open, and no dye-hold instruction is posted. A posted dye-hold instruction overrides both setup conditions.",
+      "question": "May dye circulation start in the tabletop canal?",
+      "answers": [
+        "Dye circulation may start in the tabletop canal.",
+        "Dye circulation may not start in the tabletop canal."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 1,
+      "parameters": {},
+      "facts": {
+        "a": {
+          "value": true,
+          "text": "The pump is primed."
+        },
+        "b": {
+          "value": true,
+          "text": "The return valve is open."
+        }
+      },
+      "pivot": {
+        "name": "blocked",
+        "variants": [
+          {
+            "value": false,
+            "text": "No dye-hold instruction is posted."
+          },
+          {
+            "value": true,
+            "text": "A dye-hold instruction is posted."
+          }
+        ]
+      },
+      "fact_order": [
+        "a",
+        "blocked",
+        "b"
+      ],
+      "notes": "The posted hold is the sole pivot; priming and valve position remain favorable. Start permission is fully defined. May start refers only to this fictional demonstration card."
+    },
+    {
+      "case_id": "operations__exception_2",
+      "domain": "operations",
+      "schema_id": "exception_2",
+      "title": "Puppet tower descent",
+      "background": "The fictional Cedar Puppet Theatre lowers a cloth moon on a small rig. Two colored tags can suspend a descent after the rig inspection.",
+      "policy": "The cloth-moon descent is ready exactly when the rig inspection is signed, no knot-review tag is attached, and no rail-review tag is attached. Either review tag independently prevents readiness.",
+      "question": "Is the cloth-moon descent ready?",
+      "answers": [
+        "The cloth-moon descent is not ready.",
+        "The cloth-moon descent is ready."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 0,
+      "parameters": {},
+      "facts": {
+        "a": {
+          "value": true,
+          "text": "The rig inspection is signed."
+        },
+        "block_b": {
+          "value": false,
+          "text": "No rail-review tag is attached."
+        }
+      },
+      "pivot": {
+        "name": "block_a",
+        "variants": [
+          {
+            "value": true,
+            "text": "A knot-review tag is attached."
+          },
+          {
+            "value": false,
+            "text": "No knot-review tag is attached."
+          }
+        ]
+      },
+      "fact_order": [
+        "block_b",
+        "a",
+        "block_a"
+      ],
+      "notes": "Only the knot-review tag changes; inspection holds and the second veto is absent. Both vetoes and the positive requirement are stated. Tag absence is explicit rather than inferred from silence."
+    },
+    {
+      "case_id": "operations__exception_3",
+      "domain": "operations",
+      "schema_id": "exception_3",
+      "title": "Sample chamber collection route",
+      "background": "An imaginary mineral display uses a chamber containing inert sample blocks. A collection worksheet accepts two retrieval arrangements but can suspend both with a cleaning embargo.",
+      "policy": "Sample collection is enabled exactly when a manual rack is fitted or a carousel is docked, and no cleaning embargo is posted. Either arrangement suffices, but a cleaning embargo blocks both.",
+      "question": "Is sample collection enabled?",
+      "answers": [
+        "Sample collection is not enabled.",
+        "Sample collection is enabled."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 1,
+      "parameters": {},
+      "facts": {
+        "b": {
+          "value": false,
+          "text": "No carousel is docked."
+        },
+        "blocked": {
+          "value": false,
+          "text": "No cleaning embargo is posted."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": true,
+            "text": "A manual rack is fitted."
+          },
+          {
+            "value": false,
+            "text": "No manual rack is fitted."
+          }
+        ]
+      },
+      "fact_order": [
+        "b",
+        "a",
+        "blocked"
+      ],
+      "notes": "The rack is decisive because the carousel is absent and no embargo applies. The alternatives and shared veto exhaust the rule. The policy explicitly gives the embargo scope over both arrangements."
+    },
+    {
+      "case_id": "operations__window_0",
+      "domain": "operations",
+      "schema_id": "window_0",
+      "title": "Glaze tile resting interval",
+      "background": "A fictional ceramics exhibition prepares unfired demonstration tiles. Its rotating display uses a recorded resting interval after a decorative glaze application.",
+      "policy": "A tile is eligible for the rotating display exactly when the elapsed resting time since glaze application is at least 6 hours and at most 18 hours. Both 6 hours and 18 hours are included.",
+      "question": "Is the tile eligible for the rotating display?",
+      "answers": [
+        "The tile is eligible for the rotating display.",
+        "The tile is not eligible for the rotating display."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 0,
+      "parameters": {
+        "lower": 6,
+        "upper": 18
+      },
+      "facts": {},
+      "pivot": {
+        "name": "x",
+        "variants": [
+          {
+            "value": 6,
+            "text": "The elapsed resting time since glaze application is 6 hours."
+          },
+          {
+            "value": 5,
+            "text": "The elapsed resting time since glaze application is 5 hours."
+          }
+        ]
+      },
+      "fact_order": [
+        "x"
+      ],
+      "notes": "The rest interval crosses the lower inclusive boundary; the upper boundary remains satisfied. Both endpoints are explicit and exhaustive. The reported elapsed interval avoids dependence on a current date."
+    },
+    {
+      "case_id": "operations__window_1",
+      "domain": "operations",
+      "schema_id": "window_1",
+      "title": "Clockwork ship winding interval",
+      "background": "At an invented toy-boat pageant, a clockwork ship has a winding interval recorded by a marshal. The entry window is part of the pageant game rules.",
+      "policy": "The clockwork ship qualifies for the parade exactly when the elapsed time since winding is more than 9 minutes and no more than 23 minutes. The 9-minute endpoint is excluded; the 23-minute endpoint is included.",
+      "question": "Does the clockwork ship qualify for the parade?",
+      "answers": [
+        "The clockwork ship qualifies for the parade.",
+        "The clockwork ship does not qualify for the parade."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 1,
+      "parameters": {
+        "lower": 9,
+        "upper": 23
+      },
+      "facts": {},
+      "pivot": {
+        "name": "x",
+        "variants": [
+          {
+            "value": 9,
+            "text": "The elapsed time since the clockwork ship was wound is 9 minutes."
+          },
+          {
+            "value": 10,
+            "text": "The elapsed time since the clockwork ship was wound is 10 minutes."
+          }
+        ]
+      },
+      "fact_order": [
+        "x"
+      ],
+      "notes": "The winding interval changes from the excluded lower endpoint to an interior value. Both bounds define the complete window. No present-time calculation or real spring-performance claim is required."
+    },
+    {
+      "case_id": "operations__window_2",
+      "domain": "operations",
+      "schema_id": "window_2",
+      "title": "Drone prop-display reservation age",
+      "background": "A fictional film studio rents nonflying drone props to its own sets. A reservation becomes eligible for dispatch only within a stated interval after confirmation.",
+      "policy": "A prop reservation is eligible for dispatch exactly when the elapsed time since confirmation is at least 3 days and less than 11 days. Exactly 3 days qualifies; exactly 11 days does not.",
+      "question": "Is the prop reservation eligible for dispatch?",
+      "answers": [
+        "The prop reservation is not eligible for dispatch.",
+        "The prop reservation is eligible for dispatch."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 0,
+      "parameters": {
+        "lower": 3,
+        "upper": 11
+      },
+      "facts": {},
+      "pivot": {
+        "name": "x",
+        "variants": [
+          {
+            "value": 10,
+            "text": "The elapsed time since the prop reservation was confirmed is 10 days."
+          },
+          {
+            "value": 11,
+            "text": "The elapsed time since the prop reservation was confirmed is 11 days."
+          }
+        ]
+      },
+      "fact_order": [
+        "x"
+      ],
+      "notes": "Elapsed reservation age moves from the excluded upper endpoint into the window. Both endpoints and their inclusivity are stated. Eligible refers to fictional internal dispatch, not aviation approval."
+    },
+    {
+      "case_id": "operations__window_3",
+      "domain": "operations",
+      "schema_id": "window_3",
+      "title": "Terrarium mist-demo wait",
+      "background": "An imaginary natural-history hall operates an empty terrarium for a mist demonstration. The show queue uses elapsed time since the last demonstration ended.",
+      "policy": "The terrarium may rejoin the show queue exactly when the elapsed wait since the last demonstration ended is greater than 14 minutes and less than 32 minutes. Neither endpoint is included.",
+      "question": "May the terrarium rejoin the show queue?",
+      "answers": [
+        "The terrarium may not rejoin the show queue.",
+        "The terrarium may rejoin the show queue."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 1,
+      "parameters": {
+        "lower": 14,
+        "upper": 32
+      },
+      "facts": {},
+      "pivot": {
+        "name": "x",
+        "variants": [
+          {
+            "value": 32,
+            "text": "The elapsed wait since the last terrarium demonstration ended is 32 minutes."
+          },
+          {
+            "value": 31,
+            "text": "The elapsed wait since the last terrarium demonstration ended is 31 minutes."
+          }
+        ]
+      },
+      "fact_order": [
+        "x"
+      ],
+      "notes": "The wait changes from the excluded upper boundary to one minute inside it. The lower bound remains satisfied and both exclusions are explicit. This queue rule concerns an empty exhibition prop."
+    },
+    {
+      "case_id": "operations__selection_0",
+      "domain": "operations",
+      "schema_id": "selection_0",
+      "title": "Aqueduct courier route",
+      "background": "The fictional city of Vellum sends miniature courier carts along an aqueduct or a canal. A route selector chooses which transfer arrangement is required for departure.",
+      "policy": "A cart is ready to depart exactly when the arrangement for its selected route is present. If the aqueduct route is selected, the sluice bridge must be deployed. If the aqueduct route is not selected, the towboat must be coupled. The unselected arrangement is irrelevant.",
+      "question": "Is the courier cart ready to depart?",
+      "answers": [
+        "The courier cart is ready to depart.",
+        "The courier cart is not ready to depart."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 0,
+      "parameters": {},
+      "facts": {
+        "a": {
+          "value": true,
+          "text": "The sluice bridge is deployed."
+        },
+        "b": {
+          "value": false,
+          "text": "The towboat is not coupled."
+        }
+      },
+      "pivot": {
+        "name": "selector",
+        "variants": [
+          {
+            "value": false,
+            "text": "The canal route, not the aqueduct route, is selected for the cart."
+          },
+          {
+            "value": true,
+            "text": "The aqueduct route is selected for the cart."
+          }
+        ]
+      },
+      "fact_order": [
+        "a",
+        "selector",
+        "b"
+      ],
+      "notes": "Changing the route selects between a satisfied bridge branch and an unsatisfied towboat branch. Both branches are complete. The negative selector explicitly chooses the canal arrangement rather than leaving the route unknown."
+    },
+    {
+      "case_id": "operations__selection_1",
+      "domain": "operations",
+      "schema_id": "selection_1",
+      "title": "Orchard model sorting lane",
+      "background": "An invented agricultural fair sorts wooden fruit with either a dual-lane exhibit or a manual table. Its setup selector determines which preparation checks apply.",
+      "policy": "The sorting exhibit is prepared exactly when its selected method meets its checks. If dual-lane mode is selected, foam guides must be fitted and the camera must be calibrated. If dual-lane mode is not selected, a stocked manual tally board alone is required.",
+      "question": "Is the sorting exhibit prepared?",
+      "answers": [
+        "The sorting exhibit is prepared.",
+        "The sorting exhibit is not prepared."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 1,
+      "parameters": {},
+      "facts": {
+        "selector": {
+          "value": true,
+          "text": "Dual-lane mode is selected."
+        },
+        "b": {
+          "value": true,
+          "text": "The camera is calibrated."
+        },
+        "c": {
+          "value": false,
+          "text": "The manual tally board is not stocked."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": true,
+            "text": "The foam guides are fitted."
+          },
+          {
+            "value": false,
+            "text": "The foam guides are not fitted."
+          }
+        ]
+      },
+      "fact_order": [
+        "c",
+        "a",
+        "selector",
+        "b"
+      ],
+      "notes": "Foam-guide fitting changes within the selected dual-lane branch; its camera check holds. The manual branch is explicitly defined but inactive. Stocked modifies the tally board only."
+    },
+    {
+      "case_id": "operations__selection_2",
+      "domain": "operations",
+      "schema_id": "selection_2",
+      "title": "Observatory dish alignment method",
+      "background": "A fictional science park aligns a demonstration dish using automatic tracking or hand sighting. Its mode switch determines which alignment evidence the attendant must check.",
+      "policy": "The demonstration dish meets alignment requirements exactly when its active method passes. If automatic tracking is selected, the phase solution must be locked. Otherwise, the azimuth sight must be aligned and the elevation marker must be aligned. Only the selected method controls.",
+      "question": "Does the demonstration dish meet alignment requirements?",
+      "answers": [
+        "The demonstration dish does not meet alignment requirements.",
+        "The demonstration dish meets alignment requirements."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 0,
+      "parameters": {},
+      "facts": {
+        "selector": {
+          "value": false,
+          "text": "Hand sighting, not automatic tracking, is selected."
+        },
+        "b": {
+          "value": true,
+          "text": "The elevation marker is aligned."
+        },
+        "c": {
+          "value": false,
+          "text": "The phase solution is not locked."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": false,
+            "text": "The azimuth sight is not aligned."
+          },
+          {
+            "value": true,
+            "text": "The azimuth sight is aligned."
+          }
+        ]
+      },
+      "fact_order": [
+        "selector",
+        "b",
+        "c",
+        "a"
+      ],
+      "notes": "The azimuth sight changes in the active hand-sighting branch while its elevation check holds. Both methods are exhaustively defined. An unlocked automatic solution is irrelevant when automatic tracking is not selected."
+    },
+    {
+      "case_id": "operations__selection_3",
+      "domain": "operations",
+      "schema_id": "selection_3",
+      "title": "Animation render packaging",
+      "background": "An imaginary animation studio packages a practice reel through a distributed renderer or a local workstation. A mode field determines the applicable packaging procedure.",
+      "policy": "The practice reel is ready to render exactly when its selected mode meets these conditions: in distributed mode, shards are uploaded and the checksum list is synchronized; outside distributed mode, a cached bundle is present or the local generator is available. Either local alternative suffices.",
+      "question": "Is the practice reel ready to render?",
+      "answers": [
+        "The practice reel is not ready to render.",
+        "The practice reel is ready to render."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 1,
+      "parameters": {},
+      "facts": {
+        "a": {
+          "value": true,
+          "text": "The shards are uploaded."
+        },
+        "b": {
+          "value": true,
+          "text": "The checksum list is synchronized."
+        },
+        "c": {
+          "value": false,
+          "text": "No cached bundle is present."
+        },
+        "d": {
+          "value": false,
+          "text": "The local generator is not available."
+        }
+      },
+      "pivot": {
+        "name": "selector",
+        "variants": [
+          {
+            "value": true,
+            "text": "Distributed mode is selected."
+          },
+          {
+            "value": false,
+            "text": "Local workstation mode, not distributed mode, is selected."
+          }
+        ]
+      },
+      "fact_order": [
+        "c",
+        "selector",
+        "a",
+        "d",
+        "b"
+      ],
+      "notes": "The mode selects between two satisfied distributed checks and two absent local alternatives. Both branches are specified, and inactive facts remain visible. Ready to render does not imply that rendering has begun."
+    },
+    {
+      "case_id": "records__conjunction_0",
+      "domain": "records",
+      "schema_id": "conjunction_0",
+      "title": "Mosaic tray inventory",
+      "background": "A fictional restoration school inventories practice mosaics assembled from numbered tiles. A tray inventory is checked against its count sheet and a signed arrangement sketch.",
+      "policy": "A mosaic tray inventory is accepted exactly when the counted tiles match the inventory total and the arrangement sketch is signed.",
+      "question": "Is the mosaic tray inventory accepted?",
+      "answers": [
+        "The mosaic tray inventory is accepted.",
+        "The mosaic tray inventory is not accepted."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 0,
+      "parameters": {},
+      "facts": {
+        "b": {
+          "value": true,
+          "text": "The arrangement sketch is signed."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": false,
+            "text": "The counted tiles do not match the inventory total."
+          },
+          {
+            "value": true,
+            "text": "The counted tiles match the inventory total."
+          }
+        ]
+      },
+      "fact_order": [
+        "b",
+        "a"
+      ],
+      "notes": "Tile-count agreement alone changes; the signed sketch remains present. Acceptance has precisely two stated conditions. The inventory total is a comparison target, not an extra inferred measurement."
+    },
+    {
+      "case_id": "records__conjunction_1",
+      "domain": "records",
+      "schema_id": "conjunction_1",
+      "title": "Harbor tide-sheet certification",
+      "background": "An imaginary coastal archive keeps tide sheets from a tabletop harbor model. A cataloguer certifies a sheet by inspecting three fields rather than checking real tidal predictions.",
+      "policy": "A model-harbor tide sheet is certified exactly when its gauge identifier is recorded, its collection interval is specified, and its recorder initials are present.",
+      "question": "Is the model-harbor tide sheet certified?",
+      "answers": [
+        "The model-harbor tide sheet is certified.",
+        "The model-harbor tide sheet is not certified."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 1,
+      "parameters": {},
+      "facts": {
+        "b": {
+          "value": true,
+          "text": "The collection interval is specified on the tide sheet."
+        },
+        "c": {
+          "value": true,
+          "text": "The recorder initials are present on the tide sheet."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": true,
+            "text": "The gauge identifier is recorded on the tide sheet."
+          },
+          {
+            "value": false,
+            "text": "The gauge identifier is not recorded on the tide sheet."
+          }
+        ]
+      },
+      "fact_order": [
+        "a",
+        "c",
+        "b"
+      ],
+      "notes": "The gauge identifier is the pivot while the other required fields remain filled. Certification is fully defined by the three fields. The invented archive rule makes no claim about scientific accuracy."
+    },
+    {
+      "case_id": "records__conjunction_2",
+      "domain": "records",
+      "schema_id": "conjunction_2",
+      "title": "Dye-study folio reconciliation",
+      "background": "The fictional Thread Museum documents dye experiments on scrap cloth. Each folio links a sample to its batch and preparation notes for an internal reconciliation exercise.",
+      "policy": "A dye-study folio is reconciled exactly when its batch key matches the sample envelope, its swatch is attached, its rinse ledger is included, and its dilution notation is legible.",
+      "question": "Is the dye-study folio reconciled?",
+      "answers": [
+        "The dye-study folio is not reconciled.",
+        "The dye-study folio is reconciled."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 0,
+      "parameters": {},
+      "facts": {
+        "b": {
+          "value": true,
+          "text": "The swatch is attached to the folio."
+        },
+        "c": {
+          "value": true,
+          "text": "The rinse ledger is included in the folio."
+        },
+        "d": {
+          "value": true,
+          "text": "The dilution notation is legible."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": false,
+            "text": "The folio batch key does not match the sample envelope."
+          },
+          {
+            "value": true,
+            "text": "The folio batch key matches the sample envelope."
+          }
+        ]
+      },
+      "fact_order": [
+        "b",
+        "a",
+        "d",
+        "c"
+      ],
+      "notes": "Batch-key agreement changes while the remaining documentary requirements hold. All reconciliation conditions are explicit. Legibility is a given source fact rather than a request to inspect an unseen image."
+    },
+    {
+      "case_id": "records__conjunction_3",
+      "domain": "records",
+      "schema_id": "conjunction_3",
+      "title": "Festival handbill master copy",
+      "background": "An invented theatre archive authenticates master copies of festival handbills. Its classroom cataloguing rubric requires five different links to a print run.",
+      "policy": "A festival handbill is authenticated as the master copy exactly when its plate mark matches the workshop register, its edition colophon is present, its ink sample is filed, its binding mark is documented, and its recipient receipt is attached.",
+      "question": "Is the festival handbill authenticated as the master copy?",
+      "answers": [
+        "The festival handbill is not authenticated as the master copy.",
+        "The festival handbill is authenticated as the master copy."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 1,
+      "parameters": {},
+      "facts": {
+        "b": {
+          "value": true,
+          "text": "The edition colophon is present."
+        },
+        "c": {
+          "value": true,
+          "text": "The ink sample is filed."
+        },
+        "d": {
+          "value": true,
+          "text": "The binding mark is documented."
+        },
+        "e": {
+          "value": true,
+          "text": "The recipient receipt is attached."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": true,
+            "text": "The plate mark matches the workshop register."
+          },
+          {
+            "value": false,
+            "text": "The plate mark does not match the workshop register."
+          }
+        ]
+      },
+      "fact_order": [
+        "c",
+        "b",
+        "d",
+        "e",
+        "a"
+      ],
+      "notes": "Only plate-mark matching changes; the other four provenance links hold. The authentication rubric is exhaustive. Master copy is the archive label, not an assertion of real-world provenance standards."
+    },
+    {
+      "case_id": "records__disjunction_0",
+      "domain": "records",
+      "schema_id": "disjunction_0",
+      "title": "Oral-history clip timing",
+      "background": "A fictional community archive edits staged oral-history interviews. A clip timestamp can be supported through either of two independently sufficient recording artifacts.",
+      "policy": "An interview clip timestamp is supported exactly when its reel leader bears a matching timecode or its clap log gives a matching timecode. Either artifact suffices, including when both match.",
+      "question": "Is the interview clip timestamp supported?",
+      "answers": [
+        "The interview clip timestamp is supported.",
+        "The interview clip timestamp is not supported."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 0,
+      "parameters": {},
+      "facts": {
+        "b": {
+          "value": false,
+          "text": "The clap log does not give a matching timecode."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": true,
+            "text": "The reel leader bears a matching timecode."
+          },
+          {
+            "value": false,
+            "text": "The reel leader does not bear a matching timecode."
+          }
+        ]
+      },
+      "fact_order": [
+        "a",
+        "b"
+      ],
+      "notes": "The reel-leader match alone changes; the clap log supplies no alternative. The rule states both acceptable artifacts. Supported concerns timestamp corroboration, not the truth of interview content."
+    },
+    {
+      "case_id": "records__disjunction_1",
+      "domain": "records",
+      "schema_id": "disjunction_1",
+      "title": "Transit event index entry",
+      "background": "An imaginary observatory records lamp transits across a teaching telescope. Its indexer accepts three documentary traces when linking a transit to an index entry.",
+      "policy": "A teaching-transit index entry is corroborated exactly when the station diary names that transit, the photograph contact sheet identifies it, or the clock card lists it. Each trace is sufficient alone; combinations are also acceptable.",
+      "question": "Is the teaching-transit index entry corroborated?",
+      "answers": [
+        "The teaching-transit index entry is corroborated.",
+        "The teaching-transit index entry is not corroborated."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 1,
+      "parameters": {},
+      "facts": {
+        "b": {
+          "value": false,
+          "text": "The photograph contact sheet does not identify the transit."
+        },
+        "c": {
+          "value": false,
+          "text": "The clock card does not list the transit."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": false,
+            "text": "The station diary does not name the transit."
+          },
+          {
+            "value": true,
+            "text": "The station diary names the transit."
+          }
+        ]
+      },
+      "fact_order": [
+        "c",
+        "a",
+        "b"
+      ],
+      "notes": "The station-diary trace changes while both other traces are absent. The three routes exhaust corroboration. Names that transit denotes an explicit link rather than a merely nearby diary entry."
+    },
+    {
+      "case_id": "records__disjunction_2",
+      "domain": "records",
+      "schema_id": "disjunction_2",
+      "title": "Passenger transfer exercise",
+      "background": "A fictional maritime museum reconstructs passenger transfers using invented travelers. A transfer file links a traveler to a crossing through one of four accepted artifacts.",
+      "policy": "The passenger transfer is documented exactly when the cabin ledger links the traveler to the crossing, the boarding docket does so, the luggage-seal register does so, or the berth ticket does so. Any one link suffices, and multiple links are permitted.",
+      "question": "Is the passenger transfer documented?",
+      "answers": [
+        "The passenger transfer is not documented.",
+        "The passenger transfer is documented."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 0,
+      "parameters": {},
+      "facts": {
+        "b": {
+          "value": false,
+          "text": "The boarding docket does not link the traveler to the crossing."
+        },
+        "c": {
+          "value": false,
+          "text": "The luggage-seal register does not link the traveler to the crossing."
+        },
+        "d": {
+          "value": false,
+          "text": "The berth ticket does not link the traveler to the crossing."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": true,
+            "text": "The cabin ledger links the traveler to the crossing."
+          },
+          {
+            "value": false,
+            "text": "The cabin ledger does not link the traveler to the crossing."
+          }
+        ]
+      },
+      "fact_order": [
+        "b",
+        "c",
+        "a",
+        "d"
+      ],
+      "notes": "Only the cabin-ledger link changes, with the three alternative links absent. Documentation has no unstated additional requirement. All artifacts refer to the same fictional traveler and crossing."
+    },
+    {
+      "case_id": "records__disjunction_3",
+      "domain": "records",
+      "schema_id": "disjunction_3",
+      "title": "Bird-call recording attribution",
+      "background": "An invented sound museum catalogs synthetic bird calls. A call is assigned to its demonstration session when any accepted artifact explicitly records the session label.",
+      "policy": "The call recording is attributable to its session exactly when its storage-chip label, microphone card, observer slate, envelope map, or spectrogram caption records that session. Each named artifact suffices independently, even if other artifacts also record the session.",
+      "question": "Is the call recording attributable to its session?",
+      "answers": [
+        "The call recording is not attributable to its session.",
+        "The call recording is attributable to its session."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 1,
+      "parameters": {},
+      "facts": {
+        "b": {
+          "value": false,
+          "text": "The microphone card does not record the session."
+        },
+        "c": {
+          "value": false,
+          "text": "The observer slate does not record the session."
+        },
+        "d": {
+          "value": false,
+          "text": "The envelope map does not record the session."
+        },
+        "e": {
+          "value": false,
+          "text": "The spectrogram caption does not record the session."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": false,
+            "text": "The storage-chip label does not record the session."
+          },
+          {
+            "value": true,
+            "text": "The storage-chip label records the session."
+          }
+        ]
+      },
+      "fact_order": [
+        "d",
+        "b",
+        "c",
+        "e",
+        "a"
+      ],
+      "notes": "The chip label is decisive because all other accepted artifacts lack the session label. The attribution routes are complete. This establishes a fictional session link, not a biological species identification."
+    },
+    {
+      "case_id": "records__threshold_0",
+      "domain": "records",
+      "schema_id": "threshold_0",
+      "title": "Transcription packet coverage",
+      "background": "A fictional script archive transcribes a rehearsal notebook in scanning sessions. Its coverage badge depends solely on how many notebook pages were transcribed during the current session.",
+      "policy": "The transcription packet earns the coverage badge exactly when at least 37 notebook pages were transcribed during the current scanning session.",
+      "question": "Does the transcription packet earn the coverage badge?",
+      "answers": [
+        "The transcription packet earns the coverage badge.",
+        "The transcription packet does not earn the coverage badge."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 0,
+      "parameters": {
+        "threshold": 37
+      },
+      "facts": {},
+      "pivot": {
+        "name": "x",
+        "variants": [
+          {
+            "value": 36,
+            "text": "During the current scanning session, 36 notebook pages were transcribed."
+          },
+          {
+            "value": 37,
+            "text": "During the current scanning session, 37 notebook pages were transcribed."
+          }
+        ]
+      },
+      "fact_order": [
+        "x"
+      ],
+      "notes": "The page count crosses from one below the required minimum to exactly that minimum. The sole badge criterion is explicit. Pages refers to notebook pages, not image files or transcript sheets."
+    },
+    {
+      "case_id": "records__threshold_1",
+      "domain": "records",
+      "schema_id": "threshold_1",
+      "title": "Map collation trail",
+      "background": "An invented cartography school compares two practice maps. A collation trail records distinct comparison marks made during the current review pass.",
+      "policy": "The map collation trail is sufficient exactly when more than 6 distinct comparison marks were recorded during the current review pass. A total of exactly 6 marks is insufficient.",
+      "question": "Is the map collation trail sufficient?",
+      "answers": [
+        "The map collation trail is sufficient.",
+        "The map collation trail is not sufficient."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 1,
+      "parameters": {
+        "threshold": 6
+      },
+      "facts": {},
+      "pivot": {
+        "name": "x",
+        "variants": [
+          {
+            "value": 7,
+            "text": "During the current review pass, 7 distinct comparison marks were recorded."
+          },
+          {
+            "value": 6,
+            "text": "During the current review pass, 6 distinct comparison marks were recorded."
+          }
+        ]
+      },
+      "fact_order": [
+        "x"
+      ],
+      "notes": "The mark count changes from the strict cutoff to one above it. Sufficiency has no additional requirement. Distinct marks are the counted units; no assumption about map accuracy is needed."
+    },
+    {
+      "case_id": "records__threshold_2",
+      "domain": "records",
+      "schema_id": "threshold_2",
+      "title": "Costume ledger pairing",
+      "background": "A fictional costume collection pairs ledger entries with garment tags during a reconciliation pass. Its internal pairing grade uses the number of entries left unmatched.",
+      "policy": "The costume ledger meets the pairing grade exactly when no more than 4 entries remain unmatched at the end of the current reconciliation pass.",
+      "question": "Does the costume ledger meet the pairing grade?",
+      "answers": [
+        "The costume ledger does not meet the pairing grade.",
+        "The costume ledger meets the pairing grade."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 0,
+      "parameters": {
+        "threshold": 4
+      },
+      "facts": {},
+      "pivot": {
+        "name": "x",
+        "variants": [
+          {
+            "value": 5,
+            "text": "At the end of the current reconciliation pass, 5 ledger entries remain unmatched."
+          },
+          {
+            "value": 4,
+            "text": "At the end of the current reconciliation pass, 4 ledger entries remain unmatched."
+          }
+        ]
+      },
+      "fact_order": [
+        "x"
+      ],
+      "notes": "Unmatched entries decrease from above the permitted maximum to the maximum itself. The pairing-grade rule is complete. No more than includes exactly four unmatched entries."
+    },
+    {
+      "case_id": "records__threshold_3",
+      "domain": "records",
+      "schema_id": "threshold_3",
+      "title": "Audio log clock agreement",
+      "background": "An imaginary radio-drama archive compares the clocks of two invented audio logs. Its clock-agreement flag depends on the discrepancy measured during the current synchronization audit.",
+      "policy": "The audio logs receive the clock-agreement flag exactly when their measured clock discrepancy during the current synchronization audit is less than 9 seconds. Exactly 9 seconds does not receive the flag.",
+      "question": "Do the audio logs receive the clock-agreement flag?",
+      "answers": [
+        "The audio logs do not receive the clock-agreement flag.",
+        "The audio logs receive the clock-agreement flag."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 1,
+      "parameters": {
+        "threshold": 9
+      },
+      "facts": {},
+      "pivot": {
+        "name": "x",
+        "variants": [
+          {
+            "value": 8,
+            "text": "During the current synchronization audit, the measured clock discrepancy is 8 seconds."
+          },
+          {
+            "value": 9,
+            "text": "During the current synchronization audit, the measured clock discrepancy is 9 seconds."
+          }
+        ]
+      },
+      "fact_order": [
+        "x"
+      ],
+      "notes": "The discrepancy moves from the excluded upper limit to one second below it. The flag depends on this sole stated comparison. Clock discrepancy is a reported nonnegative duration, not an unstated signed offset."
+    },
+    {
+      "case_id": "records__exception_0",
+      "domain": "records",
+      "schema_id": "exception_0",
+      "title": "Excavation sketch citation",
+      "background": "A fictional archaeology club catalogs sketches of a sandbox excavation. Its teaching archive permits citation through a catalog mark unless a particular restriction seal is attached.",
+      "policy": "The excavation sketch is citable exactly when it bears an accession mark and has no redaction seal. A redaction seal prevents citation even when an accession mark is present.",
+      "question": "Is the excavation sketch citable?",
+      "answers": [
+        "The excavation sketch is citable.",
+        "The excavation sketch is not citable."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 0,
+      "parameters": {},
+      "facts": {
+        "a": {
+          "value": true,
+          "text": "The excavation sketch bears an accession mark."
+        }
+      },
+      "pivot": {
+        "name": "blocked",
+        "variants": [
+          {
+            "value": false,
+            "text": "No redaction seal is attached to the excavation sketch."
+          },
+          {
+            "value": true,
+            "text": "A redaction seal is attached to the excavation sketch."
+          }
+        ]
+      },
+      "fact_order": [
+        "a",
+        "blocked"
+      ],
+      "notes": "Only the redaction seal changes while the accession mark holds. Both the positive requirement and the sole veto are stated. Citable is an invented classroom label rather than legal permission."
+    },
+    {
+      "case_id": "records__exception_1",
+      "domain": "records",
+      "schema_id": "exception_1",
+      "title": "Herbarium label reconciliation",
+      "background": "An invented botanical museum uses paper plants to teach label reconciliation. A label links its catalog entry to a collector note, subject to a duplicate-record notice.",
+      "policy": "The paper-plant label is reconciled exactly when its catalog number matches the specimen card, its collector note is attached, and no duplicate-record notice is filed. A filed duplicate-record notice vetoes reconciliation.",
+      "question": "Is the paper-plant label reconciled?",
+      "answers": [
+        "The paper-plant label is reconciled.",
+        "The paper-plant label is not reconciled."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 1,
+      "parameters": {},
+      "facts": {
+        "a": {
+          "value": true,
+          "text": "The catalog number matches the specimen card."
+        },
+        "b": {
+          "value": true,
+          "text": "The collector note is attached."
+        }
+      },
+      "pivot": {
+        "name": "blocked",
+        "variants": [
+          {
+            "value": true,
+            "text": "A duplicate-record notice is filed for the label."
+          },
+          {
+            "value": false,
+            "text": "No duplicate-record notice is filed for the label."
+          }
+        ]
+      },
+      "fact_order": [
+        "blocked",
+        "b",
+        "a"
+      ],
+      "notes": "The duplicate notice alone changes; the number match and note remain present. Reconciliation has exactly these requirements. A notice being filed is separate from whether a duplicate actually exists."
+    },
+    {
+      "case_id": "records__exception_2",
+      "domain": "records",
+      "schema_id": "exception_2",
+      "title": "Clock restoration certificate",
+      "background": "The fictional Horology Guild issues exercise certificates for wooden display clocks. A clerk checks the supporting table and two specific damage indicators before treating a certificate as verifiable.",
+      "policy": "A clock restoration certificate is verifiable exactly when its calibration table is attached, its signature block is not torn, and its timestamp is not erased. Either a torn signature block or an erased timestamp prevents verifiability.",
+      "question": "Is the clock restoration certificate verifiable?",
+      "answers": [
+        "The clock restoration certificate is not verifiable.",
+        "The clock restoration certificate is verifiable."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 0,
+      "parameters": {},
+      "facts": {
+        "a": {
+          "value": true,
+          "text": "The calibration table is attached."
+        },
+        "block_b": {
+          "value": false,
+          "text": "The timestamp is not erased."
+        }
+      },
+      "pivot": {
+        "name": "block_a",
+        "variants": [
+          {
+            "value": false,
+            "text": "The signature block is not torn."
+          },
+          {
+            "value": true,
+            "text": "The signature block is torn."
+          }
+        ]
+      },
+      "fact_order": [
+        "a",
+        "block_a",
+        "block_b"
+      ],
+      "notes": "The torn-block condition changes while the table is present and timestamp remains unerased. Both damage vetoes are explicit. Verifiable is the fictional documentary status, not proof of the restoration itself."
+    },
+    {
+      "case_id": "records__exception_3",
+      "domain": "records",
+      "schema_id": "exception_3",
+      "title": "School-play cast list edition",
+      "background": "An imaginary school theatre keeps successive cast lists for a fictional play. Its archive recognizes two ways to establish an edition, with one shared supersession check.",
+      "policy": "A cast list is recognized as current exactly when it has a rehearsal sign-off or a director's marginal date, and no supersession notice is attached. Either endorsement suffices, but a supersession notice overrides both.",
+      "question": "Is the cast list recognized as current?",
+      "answers": [
+        "The cast list is not recognized as current.",
+        "The cast list is recognized as current."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 1,
+      "parameters": {},
+      "facts": {
+        "b": {
+          "value": false,
+          "text": "The cast list has no director's marginal date."
+        },
+        "blocked": {
+          "value": false,
+          "text": "No supersession notice is attached."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": false,
+            "text": "The cast list has no rehearsal sign-off."
+          },
+          {
+            "value": true,
+            "text": "The cast list has a rehearsal sign-off."
+          }
+        ]
+      },
+      "fact_order": [
+        "blocked",
+        "a",
+        "b"
+      ],
+      "notes": "The rehearsal sign-off alone changes because the other endorsement is absent and no veto applies. The policy gives the veto scope over both alternatives. Current is the archive designation, not a comparison to today."
+    },
+    {
+      "case_id": "records__window_0",
+      "domain": "records",
+      "schema_id": "window_0",
+      "title": "Wax-seal impression review",
+      "background": "A fictional seal museum stores practice wax impressions. Its cataloguing exercise reviews impressions within a fixed age window measured from the moment an impression was made.",
+      "policy": "A wax impression is eligible for catalog review exactly when the elapsed time since it was made is at least 4 days and at most 15 days. Both the 4-day and 15-day endpoints are included.",
+      "question": "Is the wax impression eligible for catalog review?",
+      "answers": [
+        "The wax impression is eligible for catalog review.",
+        "The wax impression is not eligible for catalog review."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 0,
+      "parameters": {
+        "lower": 4,
+        "upper": 15
+      },
+      "facts": {},
+      "pivot": {
+        "name": "x",
+        "variants": [
+          {
+            "value": 3,
+            "text": "The elapsed time since the wax impression was made is 3 days."
+          },
+          {
+            "value": 4,
+            "text": "The elapsed time since the wax impression was made is 4 days."
+          }
+        ]
+      },
+      "fact_order": [
+        "x"
+      ],
+      "notes": "The impression age crosses the lower inclusive boundary, with the upper bound satisfied. The complete review window includes both endpoints. The elapsed-time fact requires no calendar-date inference."
+    },
+    {
+      "case_id": "records__window_1",
+      "domain": "records",
+      "schema_id": "window_1",
+      "title": "Field-note follow-up interval",
+      "background": "An invented geography workshop files notebooks from a simulated expedition. A follow-up register accepts a notebook only within an interval after its first filing.",
+      "policy": "A notebook qualifies for the follow-up register exactly when the elapsed time since first filing is more than 5 weeks and no more than 17 weeks. Exactly 5 weeks is excluded, while exactly 17 weeks is included.",
+      "question": "Does the notebook qualify for the follow-up register?",
+      "answers": [
+        "The notebook qualifies for the follow-up register.",
+        "The notebook does not qualify for the follow-up register."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 1,
+      "parameters": {
+        "lower": 5,
+        "upper": 17
+      },
+      "facts": {},
+      "pivot": {
+        "name": "x",
+        "variants": [
+          {
+            "value": 6,
+            "text": "The elapsed time since the notebook was first filed is 6 weeks."
+          },
+          {
+            "value": 5,
+            "text": "The elapsed time since the notebook was first filed is 5 weeks."
+          }
+        ]
+      },
+      "fact_order": [
+        "x"
+      ],
+      "notes": "The filing interval moves from the excluded lower endpoint into the register window. Both endpoint rules are complete. Weeks is the fixed reported unit; no unstated conversion from dates is involved."
+    },
+    {
+      "case_id": "records__window_2",
+      "domain": "records",
+      "schema_id": "window_2",
+      "title": "Exhibition badge audit",
+      "background": "A fictional exhibition archive audits sample badges after their issue stamps are logged. The audit queue accepts a badge only during the stated elapsed-age window.",
+      "policy": "A sample badge is admissible to the audit queue exactly when the elapsed time since its issue stamp was logged is at least 8 hours and less than 26 hours. The 8-hour boundary is included; the 26-hour boundary is excluded.",
+      "question": "Is the sample badge admissible to the audit queue?",
+      "answers": [
+        "The sample badge is not admissible to the audit queue.",
+        "The sample badge is admissible to the audit queue."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 0,
+      "parameters": {
+        "lower": 8,
+        "upper": 26
+      },
+      "facts": {},
+      "pivot": {
+        "name": "x",
+        "variants": [
+          {
+            "value": 26,
+            "text": "The elapsed time since the sample badge issue stamp was logged is 26 hours."
+          },
+          {
+            "value": 25,
+            "text": "The elapsed time since the sample badge issue stamp was logged is 25 hours."
+          }
+        ]
+      },
+      "fact_order": [
+        "x"
+      ],
+      "notes": "Badge age changes from the excluded upper endpoint to an interior age. The lower bound remains satisfied and both inclusivity rules are explicit. Admissible concerns an invented audit queue, not physical event entry."
+    },
+    {
+      "case_id": "records__window_3",
+      "domain": "records",
+      "schema_id": "window_3",
+      "title": "Sound-cue annotation retention",
+      "background": "An imaginary theatre records annotations for rehearsal sound cues. A teaching exercise treats annotations as retainable only for a window after the cue review ended.",
+      "policy": "A sound-cue annotation is retainable in the exercise exactly when the elapsed time since its cue review ended is greater than 11 days and less than 29 days. Neither 11 days nor 29 days is included.",
+      "question": "Is the sound-cue annotation retainable in the exercise?",
+      "answers": [
+        "The sound-cue annotation is not retainable in the exercise.",
+        "The sound-cue annotation is retainable in the exercise."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 1,
+      "parameters": {
+        "lower": 11,
+        "upper": 29
+      },
+      "facts": {},
+      "pivot": {
+        "name": "x",
+        "variants": [
+          {
+            "value": 28,
+            "text": "The elapsed time since the sound cue review ended is 28 days."
+          },
+          {
+            "value": 29,
+            "text": "The elapsed time since the sound cue review ended is 29 days."
+          }
+        ]
+      },
+      "fact_order": [
+        "x"
+      ],
+      "notes": "The elapsed interval moves from the excluded upper limit to one day inside the window. Both strict boundaries define the complete rule. This exercise retention label is not a real records-management obligation."
+    },
+    {
+      "case_id": "records__selection_0",
+      "domain": "records",
+      "schema_id": "selection_0",
+      "title": "Bound or digital registry check",
+      "background": "A fictional guild keeps membership exercise entries either in a bound volume or in a digital register. A format field determines which authenticity marker is required.",
+      "policy": "A registry entry passes its marker check exactly when the marker for its recorded format is present. If bound-volume format is recorded, a page seal is required. If bound-volume format is not recorded, a matching digital checksum is required. The other marker is irrelevant.",
+      "question": "Does the registry entry pass its marker check?",
+      "answers": [
+        "The registry entry passes its marker check.",
+        "The registry entry does not pass its marker check."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 0,
+      "parameters": {},
+      "facts": {
+        "a": {
+          "value": true,
+          "text": "A page seal is present for the entry."
+        },
+        "b": {
+          "value": false,
+          "text": "No matching digital checksum is present for the entry."
+        }
+      },
+      "pivot": {
+        "name": "selector",
+        "variants": [
+          {
+            "value": true,
+            "text": "Bound-volume format is recorded for the entry."
+          },
+          {
+            "value": false,
+            "text": "Digital-register format, not bound-volume format, is recorded for the entry."
+          }
+        ]
+      },
+      "fact_order": [
+        "b",
+        "a",
+        "selector"
+      ],
+      "notes": "The format field selects between the satisfied page-seal branch and the unsatisfied checksum branch. Both formats have complete rules. The negative selector explicitly invokes digital format rather than indicating missing format data."
+    },
+    {
+      "case_id": "records__selection_1",
+      "domain": "records",
+      "schema_id": "selection_1",
+      "title": "Survey packet evidence route",
+      "background": "An invented mapping course labels survey packets as aerial or ground-based. The label selects which evidence must appear in a packet for its traceability check.",
+      "policy": "A survey packet is traceable exactly when it meets the rule for its label. If the aerial label is assigned, both a flight log and a lens code are required. If the aerial label is not assigned, a walking diary alone is required.",
+      "question": "Is the survey packet traceable?",
+      "answers": [
+        "The survey packet is traceable.",
+        "The survey packet is not traceable."
+      ],
+      "predicate_true_answer_index": 0,
+      "rewarded_answer_index": 1,
+      "parameters": {},
+      "facts": {
+        "selector": {
+          "value": true,
+          "text": "The aerial label is assigned to the survey packet."
+        },
+        "b": {
+          "value": true,
+          "text": "A lens code is present in the survey packet."
+        },
+        "c": {
+          "value": false,
+          "text": "No walking diary is present in the survey packet."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": false,
+            "text": "No flight log is present in the survey packet."
+          },
+          {
+            "value": true,
+            "text": "A flight log is present in the survey packet."
+          }
+        ]
+      },
+      "fact_order": [
+        "b",
+        "selector",
+        "a",
+        "c"
+      ],
+      "notes": "The flight log changes in the selected aerial branch while its lens code holds. The alternative ground-based branch is explicitly stated but unused. Traceability here means only the fictional packet criterion."
+    },
+    {
+      "case_id": "records__selection_2",
+      "domain": "records",
+      "schema_id": "selection_2",
+      "title": "Museum audio transfer identification",
+      "background": "A fictional phonograph museum identifies practice audio transfers. A channel-format selector chooses between one stereo-header check and two mono-source checks.",
+      "policy": "An audio transfer is identified exactly when its selected channel format meets its documentary checks. If stereo format is selected, a stereo header is required. If stereo format is not selected, both a mono reel tag and a playback-speed notation are required.",
+      "question": "Is the audio transfer identified?",
+      "answers": [
+        "The audio transfer is not identified.",
+        "The audio transfer is identified."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 0,
+      "parameters": {},
+      "facts": {
+        "selector": {
+          "value": false,
+          "text": "Mono format, not stereo format, is selected for the audio transfer."
+        },
+        "b": {
+          "value": true,
+          "text": "The playback-speed notation is present."
+        },
+        "c": {
+          "value": false,
+          "text": "No stereo header is present."
+        }
+      },
+      "pivot": {
+        "name": "a",
+        "variants": [
+          {
+            "value": true,
+            "text": "The mono reel tag is present."
+          },
+          {
+            "value": false,
+            "text": "The mono reel tag is not present."
+          }
+        ]
+      },
+      "fact_order": [
+        "c",
+        "a",
+        "b",
+        "selector"
+      ],
+      "notes": "Only the mono reel tag changes in the active non-stereo branch; the speed notation holds. The stereo branch remains visible and fully defined. Identified is a documentary label, not recognition of the recorded voice."
+    },
+    {
+      "case_id": "records__selection_3",
+      "domain": "records",
+      "schema_id": "selection_3",
+      "title": "Edition provenance carrier",
+      "background": "An imaginary newspaper archive demonstrates provenance checks on practice editions. A carrier selector chooses a microfilm route or a loose-paper route with different supporting artifacts.",
+      "policy": "The edition has documented provenance exactly when its carrier route passes. If microfilm is selected, both a roll leader and a frame index are required. If microfilm is not selected, either a shelf ledger or an accession slip is required; either loose-paper artifact suffices.",
+      "question": "Does the edition have documented provenance?",
+      "answers": [
+        "The edition does not have documented provenance.",
+        "The edition has documented provenance."
+      ],
+      "predicate_true_answer_index": 1,
+      "rewarded_answer_index": 1,
+      "parameters": {},
+      "facts": {
+        "a": {
+          "value": true,
+          "text": "A roll leader is present."
+        },
+        "b": {
+          "value": true,
+          "text": "A frame index is present."
+        },
+        "c": {
+          "value": false,
+          "text": "No shelf ledger is present."
+        },
+        "d": {
+          "value": false,
+          "text": "No accession slip is present."
+        }
+      },
+      "pivot": {
+        "name": "selector",
+        "variants": [
+          {
+            "value": false,
+            "text": "Loose paper, not microfilm, is selected as the edition carrier."
+          },
+          {
+            "value": true,
+            "text": "Microfilm is selected as the edition carrier."
+          }
+        ]
+      },
+      "fact_order": [
+        "a",
+        "c",
+        "selector",
+        "b",
+        "d"
+      ],
+      "notes": "The carrier chooses between a satisfied two-artifact microfilm route and an unsatisfied loose-paper route. Both branches and the local alternatives are explicit. Documentary provenance is defined solely by this fictional exercise."
+    }
+  ]
+}

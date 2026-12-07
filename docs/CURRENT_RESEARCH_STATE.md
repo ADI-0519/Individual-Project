@@ -1,4 +1,24 @@
-# Verified continuation state: 6 December 2026
+# Verified continuation state: 7 December 2026
+
+## Paired bank and execution-input milestone
+
+The [7 December bank update](CONTEXTUAL_CLAIMS_BANK_2026-12-07.md) supersedes the
+earlier proposal that this dataset was unauthored. All 96 agent-authored cases
+and 192 counterfactual documents are now compiled and formally checked. There
+are 24 shared construction groups, not 96 independent logical templates.
+The revised group split yields 30 calibration, 18 development, 24 familiar
+evaluation and 24 withheld-domain scenarios. Pressure+prose is quarantined
+from development. Both generated contracts share the same answer menu.
+
+The [preparation packet](review/contextual_claims_v1/README.md) contains 1,536
+planned generated-response jobs, 1,536 supplied-reference cells and 768 unique
+prefixes. The earlier 768-reference proposal was extended to both response
+contracts before any model results. Cached-tokenizer checks pass for every
+prefix and reference span, without weights or model forwards. The readable
+paired review page omits intended labels; the review seed remains all pending.
+No empirical result, probe fit or human semantic certification is claimed.
+See the [method review](CONTEXTUAL_CLAIMS_METHOD_REVIEW_2026-12-06.md) for occupied
+precedents, grouping/precision limits and the narrow authored-domain interpretation.
 
 ## Latest executed foundation
 

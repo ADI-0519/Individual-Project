@@ -1,5 +1,10 @@
 # Research update: original-brief evaluation now executed
 
+**7 December continuation:** the proposed dataset is now authored and prepared;
+see the [paired-bank milestone](CONTEXTUAL_CLAIMS_BANK_2026-12-07.md). Its refined
+split and reference schedule supersede the proposal below. The empirical results
+recorded in this 6 December update remain unchanged.
+
 6 December 2026. Development results, not independent human gold, a completed
 main study or publication claims. The user authorized the revised core; this
 file does not record a supervisor signature or send a message to Hanqi.

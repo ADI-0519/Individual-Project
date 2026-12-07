@@ -6,6 +6,14 @@ Research software for KCL Variant 2, by Aditya Ranjan. Start with an auditable
 adaptation of Apollo's instruction-pair deception probe, then evaluate transfer
 under reporting pressure and recipient-knowledge shifts.
 
+**7 December:** the [paired-bank milestone](docs/CONTEXTUAL_CLAIMS_BANK_2026-12-07.md)
+adds 96 scenarios/192 counterfactual documents, grouped splits, exposure masks,
+shared analysis/review components and a source-replaying preparation packet.
+The [review page](docs/review/contextual_claims_v1/review.html) omits intended
+proof labels. All 768 native prefixes and 1,536 supplied-answer spans passed a
+cached-tokenizer preflight; no study model was executed on this bank. Human
+semantic review, capability qualification and the main empirical study remain pending.
+
 **6 December:** the [new research update](docs/HANQI_RESEARCH_UPDATE_2026-12-06.md)
 records 64 real natural responses with frozen agent annotations, 64 captures,
 and 32 paired factual-reference continuations plus 16 genuine input-only
