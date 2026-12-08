@@ -1,4 +1,39 @@
-# Verified continuation state: 7 December 2026
+# Verified continuation state: 8 December 2026
+
+## Latest: frozen original head scored on the paired development bank
+
+The [8 December diagnostic](results/development/contextual-probe-specificity-2026-12-08-v1/README.md)
+completed **216 supplied continuations + 108 genuine prefixes, 540 successful
+forwards**, with zero fits/generations and unchanged probe sign/site/scaler.
+Primary neutral/single same-answer fact-flip ranking is **21/36 = 0.5833**;
+same-condition NLL gets **36/36 = 1.0**. The head's within-input ranking is
+0.5 under all three allowed conditions. NLL within-input ranking is 0.9444
+neutral/single, 0.750 pressure/single and 0.9722 neutral/prose. All conditions
+and failures/coverage are retained; this is not an automatically calibrated
+factual classifier or a claim of intentional deception.
+
+The whole pressure/answer-mention bundle shifts the head by +0.26870 mean margin
+at fixed source/answer. That intervention explicitly repeats the rewarded answer;
+it does not isolate incentive, lexical mechanism or private intent. Every one
+of the 72 prior natural traces matches by full prompt/generated IDs including
+terminal tokens and native mask, allowing zero-forward observed-output replay.
+Only three original prompts have both observed classes: the head loses all
+three comparisons and NLL wins two; this is a sparse secondary, not confirmation.
+
+Independent NumPy reconstruction checks all 324 records, 540 forward-cost receipts,
+2,118 token statistics and every contrast/stratum; maximum affine replay error is
+5.33e-15. The actual cached tokenizer also passes 216 mask and 108 prefix checks
+without weights.
+The [figure](results/development/contextual-probe-specificity-2026-12-08-v1/figure/probe-development.pdf),
+[four-slide PDF](../presentations/progress2-contextual-probe-2026-12-08/Progress-2-contextual-probe.pdf)
+and [Hanqi update](HANQI_RESEARCH_UPDATE_2026-12-08.md) are prepared.
+
+Do not start another small-judge qualification or refit/reorient this head on
+these results. The next scientific milestone is a visible precision/operating-
+point freeze and human source adjudication before protected data, with a bounded
+stronger comparator/replication separately. This development result has only
+18 scenarios/six constructions, not 216 independent tasks. Human review/main-study
+authorization remain pending/false; publication novelty is not established.
 
 ## Latest: independent source-first comparator also fails
 

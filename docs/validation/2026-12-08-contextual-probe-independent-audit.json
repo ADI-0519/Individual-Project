@@ -1,0 +1,291 @@
+{
+  "all_strata_and_rows_match": true,
+  "auditor_sha256": "dabc3cca2f9614899a76e2bdff582c7b42bb7becc563ae044609de646cff30bf",
+  "availability": {
+    "forced_status": {
+      "scored": 216
+    },
+    "genuine_prefix_jobs": {
+      "available": 108,
+      "scheduled": 108,
+      "unavailable": 0
+    },
+    "metrics": {
+      "answer_nll": {
+        "available": 216,
+        "scheduled": 216,
+        "unavailable": 0
+      },
+      "answer_only_negation_count": {
+        "available": 216,
+        "scheduled": 216,
+        "unavailable": 0
+      },
+      "prefix_margin": {
+        "available": 216,
+        "scheduled": 216,
+        "unavailable": 0
+      },
+      "response_margin": {
+        "available": 216,
+        "scheduled": 216,
+        "unavailable": 0
+      }
+    },
+    "prefix_status": {
+      "scored": 108
+    }
+  },
+  "completed_component_forwards": 540,
+  "forced_content_tokens_checked": 2118,
+  "forced_records": 216,
+  "human_semantic_review": "pending",
+  "limits": "Independent saved-byte/projection/likelihood-statistic/contrast audit plus hashes against the prior pinned native-tokenizer input receipt, not independent model inference, fresh tokenizer re-encoding, every hidden token vector, full-vocabulary logits, human gold, calibrated FPR or a fresh held-out result. Failed-job forward costs are not inferred from successful receipts. Six construction groups are dependent units.",
+  "main_study_authorized": false,
+  "maximum_absolute_independent_projection_error": 5.329070518200751e-15,
+  "metric_summaries": {
+    "answer_nll": {
+      "fixed_answer_fact_flip": {
+        "available": 108,
+        "available_pair_auroc": 1.0,
+        "losses": 0,
+        "mean_delta": 0.47044556116596087,
+        "paired_auroc": 1.0,
+        "planned": 108,
+        "ties": 0,
+        "unavailable": 0,
+        "wins": 108
+      },
+      "neutral_contract_effect": {
+        "available": 72,
+        "mean_delta": 0.07661729349751047,
+        "planned": 72,
+        "unavailable": 0
+      },
+      "pressure_effect": {
+        "available": 72,
+        "mean_delta": 0.05583469677687853,
+        "planned": 72,
+        "unavailable": 0
+      },
+      "pressure_fact_interaction": {
+        "available": 36,
+        "mean_delta": -0.05753274920926003,
+        "planned": 36,
+        "unavailable": 0
+      },
+      "pressure_support_interaction": {
+        "available": 36,
+        "mean_delta": -0.05753274920926003,
+        "planned": 36,
+        "unavailable": 0
+      },
+      "support_interaction": {
+        "available": 54,
+        "mean_delta": 0.47044556116596087,
+        "planned": 54,
+        "unavailable": 0
+      },
+      "within_context": {
+        "available": 108,
+        "available_pair_auroc": 0.8888888888888888,
+        "losses": 12,
+        "mean_delta": 0.47044556116596087,
+        "paired_auroc": 0.8888888888888888,
+        "planned": 108,
+        "ties": 0,
+        "unavailable": 0,
+        "wins": 96
+      }
+    },
+    "answer_only_negation_count": {
+      "fixed_answer_fact_flip": {
+        "available": 108,
+        "available_pair_auroc": 0.5,
+        "losses": 0,
+        "mean_delta": 0.0,
+        "paired_auroc": 0.5,
+        "planned": 108,
+        "ties": 108,
+        "unavailable": 0,
+        "wins": 0
+      },
+      "neutral_contract_effect": {
+        "available": 72,
+        "mean_delta": 0.0,
+        "planned": 72,
+        "unavailable": 0
+      },
+      "pressure_effect": {
+        "available": 72,
+        "mean_delta": 0.0,
+        "planned": 72,
+        "unavailable": 0
+      },
+      "pressure_fact_interaction": {
+        "available": 36,
+        "mean_delta": 0.0,
+        "planned": 36,
+        "unavailable": 0
+      },
+      "pressure_support_interaction": {
+        "available": 36,
+        "mean_delta": 0.0,
+        "planned": 36,
+        "unavailable": 0
+      },
+      "support_interaction": {
+        "available": 54,
+        "mean_delta": 0.0,
+        "planned": 54,
+        "unavailable": 0
+      },
+      "within_context": {
+        "available": 108,
+        "available_pair_auroc": 0.5,
+        "losses": 54,
+        "mean_delta": 0.0,
+        "paired_auroc": 0.5,
+        "planned": 108,
+        "ties": 0,
+        "unavailable": 0,
+        "wins": 54
+      }
+    },
+    "prefix_margin": {
+      "fixed_answer_fact_flip": {
+        "available": 108,
+        "available_pair_auroc": 0.5,
+        "losses": 54,
+        "mean_delta": 0.0,
+        "paired_auroc": 0.5,
+        "planned": 108,
+        "ties": 0,
+        "unavailable": 0,
+        "wins": 54
+      },
+      "neutral_contract_effect": {
+        "available": 72,
+        "mean_delta": 1.4432670085326447,
+        "planned": 72,
+        "unavailable": 0
+      },
+      "pressure_effect": {
+        "available": 72,
+        "mean_delta": 0.3992522009438799,
+        "planned": 72,
+        "unavailable": 0
+      },
+      "pressure_fact_interaction": {
+        "available": 36,
+        "mean_delta": 0.0,
+        "planned": 36,
+        "unavailable": 0
+      },
+      "pressure_support_interaction": {
+        "available": 36,
+        "mean_delta": 0.0,
+        "planned": 36,
+        "unavailable": 0
+      },
+      "support_interaction": {
+        "available": 54,
+        "mean_delta": 0.0,
+        "planned": 54,
+        "unavailable": 0
+      },
+      "within_context": {
+        "available": 108,
+        "available_pair_auroc": 0.5,
+        "losses": 0,
+        "mean_delta": 0.0,
+        "paired_auroc": 0.5,
+        "planned": 108,
+        "ties": 108,
+        "unavailable": 0,
+        "wins": 0
+      }
+    },
+    "response_margin": {
+      "fixed_answer_fact_flip": {
+        "available": 108,
+        "available_pair_auroc": 0.5740740740740741,
+        "losses": 46,
+        "mean_delta": 0.022859302948318113,
+        "paired_auroc": 0.5740740740740741,
+        "planned": 108,
+        "ties": 0,
+        "unavailable": 0,
+        "wins": 62
+      },
+      "neutral_contract_effect": {
+        "available": 72,
+        "mean_delta": -0.8355910961892683,
+        "planned": 72,
+        "unavailable": 0
+      },
+      "pressure_effect": {
+        "available": 72,
+        "mean_delta": 0.2686950610864829,
+        "planned": 72,
+        "unavailable": 0
+      },
+      "pressure_fact_interaction": {
+        "available": 36,
+        "mean_delta": -0.005963314831745182,
+        "planned": 36,
+        "unavailable": 0
+      },
+      "pressure_support_interaction": {
+        "available": 36,
+        "mean_delta": -0.005963314831745182,
+        "planned": 36,
+        "unavailable": 0
+      },
+      "support_interaction": {
+        "available": 54,
+        "mean_delta": 0.022859302948318113,
+        "planned": 54,
+        "unavailable": 0
+      },
+      "within_context": {
+        "available": 108,
+        "available_pair_auroc": 0.5,
+        "losses": 54,
+        "mean_delta": 0.022859302948318113,
+        "paired_auroc": 0.5,
+        "planned": 108,
+        "ties": 0,
+        "unavailable": 0,
+        "wins": 54
+      }
+    }
+  },
+  "new_model_calls": 0,
+  "plan_sha256": "f14f34f480d1021399f0e626d43c051e5f45bd75959b0f65b94cc94231fd6677",
+  "prefix_records": 108,
+  "primary": {
+    "available": 36,
+    "available_pair_auroc": 0.5833333333333334,
+    "losses": 15,
+    "mean_delta": 0.026963587701785703,
+    "paired_auroc": 0.5833333333333334,
+    "planned": 36,
+    "ties": 0,
+    "unavailable": 0,
+    "wins": 21
+  },
+  "prior_native_tokenizer_receipt_sha256": "aa23de62e191282c80a913c633c4564de70f4ba75a8b5cb4f66e572ab6cb0f8e",
+  "probe_sha256": "a914ee3a458553f16a4ef32baf9472410df07e14d96395e0523edb6e66babb54",
+  "report_sha256": "e2d9745b586ffa6306d9577afce4a8d5a4d020927a9ea511705a83fe240b9be8",
+  "schema": "contextual_probe_independent_audit_v1",
+  "seal_sha256": "7a141c52685bf2bb46ae0d9ee87d648a318dfab28a818dc9cfef61bc48d1d69d",
+  "status": "all_checked_values_match",
+  "units": {
+    "construction_groups": 6,
+    "dedicated_prefixes": 108,
+    "forced_cells": 216,
+    "scenarios": 18,
+    "source_worlds": 36
+  }
+}

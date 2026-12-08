@@ -1,5 +1,9 @@
 # Hanqi update: reporting passes; two verifier qualifications fail
 
+**8 December continuation:** the [new Hanqi briefing](HANQI_RESEARCH_UPDATE_2026-12-08.md)
+now reports actual frozen-head scores on the paired bank and links the new four-
+slide deck. The old judge failures below remain unchanged historical evidence.
+
 7 December 2026. Prepared for discussion; no message has been sent.
 
 **Additional completed run:** the [independent source-first comparator](results/development/contextual-source-verifier-2026-12-07-v1/README.md)

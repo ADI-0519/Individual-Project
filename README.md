@@ -6,6 +6,18 @@ Research software for KCL Variant 2, by Aditya Ranjan. Start with an auditable
 adaptation of Apollo's instruction-pair deception probe, then evaluate transfer
 under reporting pressure and recipient-knowledge shifts.
 
+**8 December: the frozen-probe foundation now has a complete result.** The
+[controlled original-head diagnostic](docs/results/development/contextual-probe-specificity-2026-12-08-v1/README.md)
+completed 216 supplied-answer cells and 108 genuine prefix controls: 540 forwards,
+zero fits/generations/failures. On the fixed neutral/single same-answer fact-flip
+contrast, the head wins **21/36 (0.583)** versus NLL **36/36 (1.000)**; its within-
+input answer ranking is 0.500. Pressure also shifts scores at fixed support,
+but changes the whole instruction/answer-mention bundle. All 72 earlier natural
+traces have exact full-ID replay counterparts. The independent audit matches all
+scores; human review and main held-out evaluation remain pending. Read the
+[Hanqi briefing](docs/HANQI_RESEARCH_UPDATE_2026-12-08.md) and
+[four-slide PDF](presentations/progress2-contextual-probe-2026-12-08/Progress-2-contextual-probe.pdf).
+
 **7 December, second executed follow-up:** the fixed
 [independent source-first verifier](docs/results/development/contextual-source-verifier-2026-12-07-v1/README.md)
 completed all 72 Qwen generations with exact literal compliance, but only 27/36

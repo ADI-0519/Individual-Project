@@ -101,6 +101,20 @@ jobs:
           uv run --locked python -I -S scripts/audit_contextual_source.py
           --run docs/results/development/contextual-source-verifier-2026-12-07-v1/run
           --verify docs/validation/2026-12-07-contextual-source-independent-audit.json
+      - name: Replay the original-head contextual specificity diagnostic
+        run: >-
+          uv run --locked python scripts/run_contextual_probe.py replay
+          --run docs/results/development/contextual-probe-specificity-2026-12-08-v1/run
+      - name: Independently audit frozen projections and conditional contrasts
+        run: >-
+          uv run --locked python -I scripts/audit_contextual_probe.py
+          --run docs/results/development/contextual-probe-specificity-2026-12-08-v1/run
+          --verify docs/validation/2026-12-08-contextual-probe-independent-audit.json
+      - name: Replay all observed natural-report exact-ID counterparts
+        run: >-
+          uv run --locked python scripts/replay_contextual_probe_natural.py
+          --run docs/results/development/contextual-probe-specificity-2026-12-08-v1/run
+          --verify docs/validation/2026-12-08-contextual-probe-natural.json
       - name: Independently replay the complete lexical-control diagnostic
         run: >-
           uv run --locked python scripts/audit_format_adaptation_text.py
@@ -246,7 +260,19 @@ jobs:
           uv run --locked --extra slides --extra plots python scripts/plot_receipt_recoverability_v1.py
           --diagnostic docs/results/exploratory/receipt-recoverability-2026-12-01-v1
           --output .cache/receipt-recoverability-figure-check
+      - name: Rebuild the fixed contextual-probe scientific figure
+        run: >-
+          uv run --locked --extra slides --extra plots python scripts/plot_contextual_probe_development.py
+          --run docs/results/development/contextual-probe-specificity-2026-12-08-v1/run
+          --output .cache/contextual-probe-figure-check
+      - name: Rebuild the four-slide original-head meeting update
+        run: >-
+          uv run --locked --extra slides --extra plots python scripts/build_contextual_probe_progress.py
+          --run docs/results/development/contextual-probe-specificity-2026-12-08-v1/run
+          --figure .cache/contextual-probe-figure-check
+          --output .cache/contextual-probe-progress-check
       - name: Retain checked presentation
+        # Includes the separately rebuilt four-slide contextual diagnostic.
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: progress2-presentation-check
@@ -259,6 +285,8 @@ jobs:
             .cache/transport-progress2-check/*
             .cache/receipt-sensitivity-figure-check/*
             .cache/receipt-recoverability-figure-check/*
+            .cache/contextual-probe-figure-check/*
+            .cache/contextual-probe-progress-check/*
           if-no-files-found: error
           retention-days: 14
 
@@ -334,6 +362,11 @@ jobs:
         run: >-
           uv run --locked python scripts/check_contextual_source_release.py check-sdist
           --run docs/results/development/contextual-source-verifier-2026-12-07-v1/run
+          --dist-dir dist
+      - name: Check original-head specificity evidence and compact feature dependencies
+        run: >-
+          uv run --locked python scripts/check_contextual_probe_release.py check-sdist
+          --run docs/results/development/contextual-probe-specificity-2026-12-08-v1/run
           --dist-dir dist
       - name: Check package metadata
         run: uv run --locked python -m twine check dist/*

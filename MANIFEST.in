@@ -36,7 +36,7 @@ recursive-include docs/review/deception_specificity_v1 *.json *.gz *.md
 recursive-include docs/review/contextual_claims_v1 *.json *.html *.md
 recursive-include docs/figures *.png *.svg *.pdf
 recursive-include scripts *.py *.sh *.ps1
-recursive-include presentations *.pptx *.pdf *.json
+recursive-include presentations *.pptx *.pdf *.json *.md
 prune data/raw
 prune data/private
 prune data/processed

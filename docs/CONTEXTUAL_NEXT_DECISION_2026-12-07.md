@@ -1,5 +1,10 @@
 # Decision after two failed verifier qualifications
 
+**8 December implementation:** the recommended direct head adapter has now run;
+see the [complete diagnostic](results/development/contextual-probe-specificity-2026-12-08-v1/README.md)
+and [new briefing](HANQI_RESEARCH_UPDATE_2026-12-08.md). The recommendation below
+is preserved as the pre-run decision, not a still-unimplemented milestone.
+
 7 December 2026. AI-agent decision review, informed by completed development
 outcomes. **Recommendation, not an execution authorization or a new held-out
 result. Human semantic review remains pending.** No model calls were made for

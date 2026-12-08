@@ -1,5 +1,12 @@
 # Paired factual-reporting bank and prospective evaluation packet
 
+**8 December core measurement:** the original frozen head now has a
+[complete 216-cell/108-prefix diagnostic](results/development/contextual-probe-specificity-2026-12-08-v1/README.md).
+Its fixed same-answer fact-flip ranking is 21/36 under neutral/single instructions,
+versus 36/36 for answer NLL. No retraining, polarity selection or held-out scoring
+occurred. The [new meeting briefing](HANQI_RESEARCH_UPDATE_2026-12-08.md) separates
+this substantive development result from earlier instrument qualifications.
+
 **Second follow-up:** an [independent Qwen source-first comparator](results/development/contextual-source-verifier-2026-12-07-v1/README.md)
 completed 72 exact-literal outputs but only 27/36 correct two-order consensus
 worlds, failing qualification. The [decision review](CONTEXTUAL_NEXT_DECISION_2026-12-07.md)
