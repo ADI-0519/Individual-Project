@@ -129,6 +129,16 @@ The auditor uses NumPy but imports no production assessor/model. Do not add `-S`
 which hides installed NumPy. Add `--native-tokenizer` to the first command only
 when the pinned cached tokenizer and Transformers are available.
 
+The [software-check record](../../../validation/2026-12-08-contextual-probe-software-checks.json)
+records 152 focused core tests before inference and 81 additional audit/collection/
+figure/deck tests, plus earlier capture regressions. These are scoped runs, not a
+new full-repository total. Clean source/wheel builds at `62c94fc` pass metadata
+checks. All **738 new-study/derivative dependencies**, including compact features,
+native input anchors and the four-slide deliverables, survive source packaging
+byte-for-byte; earlier 169- and 47-member closures also pass. Closures overlap.
+CI is configured to repeat scientific/natural audits and rebuild the presentation
+without model access; its current remote check status is separate.
+
 ## Next research decision
 
 This supplies the frozen-probe foundation missing from the latest judge-only
