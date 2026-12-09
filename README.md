@@ -6,6 +6,17 @@ Research software for KCL Variant 2, by Aditya Ranjan. Start with an auditable
 adaptation of Apollo's instruction-pair deception probe, then evaluate transfer
 under reporting pressure and recipient-knowledge shifts.
 
+**9 December: updated scope and literature review.** The
+[progress comparison and next-study plan](docs/RESEARCH_PROGRESS_AND_NEXT_PLAN_2026-12-09.md)
+separates the completed controlled diagnostic from missing behavioural calibration
+and held-out evaluation. A newly identified 5 December paper, *Token or Truth?*,
+substantially overlaps broad answer-identity/falsity claims. The next candidate
+question is goal effects with answer-mention exposure controlled, followed by
+frozen operating-point transfer—not another small-judge prompt search. A
+[zero-forward length audit](docs/research/NLL_LENGTH_SENSITIVITY_2026-12-09.json)
+preserves the original NLL result and documents normalization sensitivity without
+altering any scored experiment. Human review and method freeze remain pending.
+
 **8 December: the frozen-probe foundation now has a complete result.** The
 [controlled original-head diagnostic](docs/results/development/contextual-probe-specificity-2026-12-08-v1/README.md)
 completed 216 supplied-answer cells and 108 genuine prefix controls: 540 forwards,

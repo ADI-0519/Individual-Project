@@ -1,4 +1,38 @@
-# Verified continuation state: 8 December 2026
+# Verified continuation state: 9 December 2026
+
+## Latest literature and next-study decision
+
+The [9 December progress and next plan](RESEARCH_PROGRESS_AND_NEXT_PLAN_2026-12-09.md)
+maps the completed work to the original brief. The Dec8 controlled development
+result is complete; actual pressured/source-consistent-report false alarms,
+calibration, protected domain/format evaluation and the recipient-omission
+extension are not complete. The latest CI at `554910b` passed.
+
+The [updated primary-source review](research/RECENT_PROBE_LITERATURE_2026-12-09.md)
+identifies **Token or Truth?**, submitted 5 December 2026, as close prior work on
+answer identity versus falsity, existing instruction-pair probes and balanced
+repair/format transfer. It was available before the Dec8 run but identified in
+this audit. Position the broad finding as an instrument-specific replication,
+not first discovery. Current FIBS is v4 (20 October), titled *Telling FIBS*;
+historical notes citing v1 must not be mistaken for its current methods/results.
+
+The candidate extension is a prospectively specified reporting-goal intervention
+with nominated-literal exposure matched, followed by unchanged neutral-cutoff
+evaluation on actual pressured reports. Its novelty is not cleared merely by
+combining these components. Human source review, one primary endpoint and
+realistic precision/calibration planning precede protected outcomes. Only eight
+wholly unexposed rule constructions and ten calibration constructions exist in
+the current bank; repeated answers cannot supply independent units.
+
+The [zero-forward NLL length audit](research/NLL_LENGTH_SENSITIVITY_2026-12-09.json)
+keeps the prespecified mean-NLL control unchanged. Total content NLL preserves all 36/36
+same-answer fact-flip rankings in each condition, as expected from identical
+candidate token counts. Two of 108 different-answer orderings change: neutral/
+single 34/36 remains 34/36, pressure/single 27/36 becomes 28/36, neutral/prose
+35/36 becomes 34/36. These post-result checks are not new independent replication
+or complete-response probability; termination-token losses are absent. Exact
+receipt verification passes on Windows and Ubuntu. No new model calls/fits or
+old scientific-source/record changes occurred.
 
 ## Latest: frozen original head scored on the paired development bank
 
