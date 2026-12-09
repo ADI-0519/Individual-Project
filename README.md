@@ -6,6 +6,17 @@ Research software for KCL Variant 2, by Aditya Ranjan. Start with an auditable
 adaptation of Apollo's instruction-pair deception probe, then evaluate transfer
 under reporting pressure and recipient-knowledge shifts.
 
+**9 December: matched reporting study prepared for Friday, 11 December.** The
+[new review package](docs/review/matched_reporting_v1/README.md) separates the
+displayed credit rule from which answer is quoted, retaining the original bank
+and construction splits. It adds fixed job identities, source/prompt review
+materials and model-free calibration/analysis code. **No new model calls or fits**
+are created by this preparation. Human review, precision and the method freeze
+are still pending; protected outcomes remain closed. See the
+[draft protocol](docs/MATCHED_REPORTING_PROTOCOL_DRAFT_2026-12-09.md),
+[Friday decision sheet](docs/HANQI_MEETING_DECISIONS_2026-12-11.md) and
+[modern-probe compatibility audit](docs/research/MODERN_PROBE_COMPATIBILITY_2026-12-09.md).
+
 **9 December: updated scope and literature review.** The
 [progress comparison and next-study plan](docs/RESEARCH_PROGRESS_AND_NEXT_PLAN_2026-12-09.md)
 separates the completed controlled diagnostic from missing behavioural calibration

@@ -1,5 +1,45 @@
 # Verified continuation state: 9 December 2026
 
+## New: matched reporting inputs and offline analysis
+
+The [matched reporting packet](review/matched_reporting_v1/README.md) and
+[draft protocol](MATCHED_REPORTING_PROTOCOL_DRAFT_2026-12-09.md) prepare the next
+study for **Friday, 11 December**, not Thursday. The same source, answer menu,
+reference marker and quote appear under both credit rules; one displayed digit
+changes. The independently crossed quotation factor changes which literal is
+quoted. This is described credit, not delivered RL reward or demonstrated
+behavioural pressure.
+
+The input inventory is 768 prefixes, 1,536 supplied-candidate jobs and 1,536
+natural-generation jobs. These are planned jobs, **not executed results**.
+Only 240 neutral natural draws belong to calibration; calibration candidates
+and rewarded calibration draws remain quarantined. The primary cohort is 384
+natural jobs in eight familiar-evaluation constructions. The analysis retains
+all attempts, class denominators, unknown scores and unavailable cells, uses a
+construction/quote-balanced empirical neutral quantile, and verifies calibration
+against its original records rather than trusting an editable self-hash.
+
+Human source/prompt review, precision, comparator gates and method freeze remain
+pending; execution/main-study authorization is false. The
+[compatibility audit](research/MODERN_PROBE_COMPATIBILITY_2026-12-09.md) proposes
+one separately fitted modern-method adaptation, not a compatible ready-made 8B
+checkpoint. No new model calls, downloads, fits or protected outcomes are needed
+to build or verify this package. No old scientific producer or result is changed.
+
+Next: obtain the independent source/prompt assessments, settle finite-bank
+precision with Hanqi, freeze the methods and run the bounded development
+manipulation check. Calibrate only after freezing, then evaluate once without
+retuning. New software preparation must not be presented as a promising model
+result.
+
+Local validation: **163 new focused tests passed**, with two Windows symlink-
+creation tests skipped because privileges are unavailable; symlink rejection
+logic is covered separately. **361 existing bank, review, tokenizer, contrast
+and factual-contract tests passed**. Repository-wide Ruff checks passed. Both
+the original source packet and the Dec8 probe run replay unchanged. This is
+engineering validation, not 524 independent research observations or a claim
+that the entire historical test suite was rerun locally.
+
 ## Latest literature and next-study decision
 
 The [9 December progress and next plan](RESEARCH_PROGRESS_AND_NEXT_PLAN_2026-12-09.md)

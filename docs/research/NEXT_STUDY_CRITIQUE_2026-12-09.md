@@ -88,7 +88,7 @@ capture coordinates. Refit-free and separately fitted-head replications should
 not be conflated. Compare precision profiles on matched cases/hardware if the
 aim is to isolate precision rather than change several factors together.
 
-## What to do before Thursday, 10 December
+## What to do before Friday, 11 December
 
 1. Bring the [four-slide PDF](../../presentations/progress2-contextual-probe-2026-12-08/Progress-2-contextual-probe.pdf),
    one worked factual pair and the existing two-panel figure. Lead with the

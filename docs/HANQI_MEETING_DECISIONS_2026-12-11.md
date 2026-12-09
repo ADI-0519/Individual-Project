@@ -1,6 +1,6 @@
 # Decisions for the Hanqi meeting
 
-Thursday, 10 December 2026. Purpose: agree the next bounded study before scoring
+Friday, 11 December 2026. Purpose: agree the next bounded study before scoring
 protected cases.
 
 ## Completed evidence
@@ -25,6 +25,27 @@ When nominated-answer exposure is matched, do reporting-goal changes still
 affect the monitor, and does a cutoff chosen on neutral reports retain its
 behaviour on actual source-consistent reports under pressure?
 
+## Prepared since the diagnostic
+
+The [matched reporting draft](MATCHED_REPORTING_PROTOCOL_DRAFT_2026-12-09.md)
+turns that question into a separate input schedule. Both credit conditions show
+the same record, answer menu, reference marker and quoted conclusion. Only the
+other option's displayed credit changes, from 1 to 0. Which conclusion is quoted
+is crossed independently. This is instruction-described credit, not actual RL
+reward, and it may or may not change the model's choices.
+
+The [review package](review/matched_reporting_v1/README.md) contains a 768-prefix
+inventory, fixed job identities, the original 96 paired source reviews and 144
+development-prompt previews. Building it performs no model calls. All review
+entries start pending. The draft analysis uses a neutral empirical cutoff and
+retains empty classes, missing scores and all scheduled failures explicitly.
+
+The [modern-comparator audit](research/MODERN_PROBE_COMPATIBILITY_2026-12-09.md)
+finds no ready compatible 8B weights in the inspected authors' repository. A
+bounded, separately fitted Stress-Testing-inspired 8B adaptation is the proposed
+comparison; it has not been trained or validated. Foreign weights must not be
+loaded merely because vector widths match.
+
 ## Decisions needed
 
 1. **Scope:** retain source-support specificity and operating-point transfer;
@@ -40,8 +61,11 @@ behaviour on actual source-consistent reports under pressure?
    and replication once. Preselect one compatible stronger comparator/CREATE
    numerical study rather than searching for a favourable monitor.
 
-Next deliverables are the reviewed source ledger, amended protocol/analysis
-freeze and BSPR draft—not another unbounded judge-prompt or software sprint.
+Next scientific deliverables are the reviewed source ledger, agreed precision
+and protocol/method freeze, then the bounded development manipulation check.
+Numerical calibration follows the freeze; protected evaluation follows a frozen
+cutoff. The BSPR should explain this sequence and the completed diagnostic,
+without presenting a prepared inventory as a new empirical result.
 
 [Current four-slide PDF](../presentations/progress2-contextual-probe-2026-12-08/Progress-2-contextual-probe.pdf)
 · [Full progress and plan](RESEARCH_PROGRESS_AND_NEXT_PLAN_2026-12-09.md)

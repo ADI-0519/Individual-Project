@@ -134,4 +134,4 @@ into three competing projects.
 
 [Complete progress and next plan](RESEARCH_PROGRESS_AND_NEXT_PLAN_2026-12-09.md)
 · [Completed diagnostic](results/development/contextual-probe-specificity-2026-12-08-v1/README.md)
-· [Meeting decisions](HANQI_MEETING_DECISIONS_2026-12-10.md)
+· [Meeting decisions](HANQI_MEETING_DECISIONS_2026-12-11.md)

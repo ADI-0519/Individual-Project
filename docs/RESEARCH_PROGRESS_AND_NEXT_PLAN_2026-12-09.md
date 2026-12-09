@@ -1,7 +1,7 @@
 # Research progress and next study plan
 
 9 December 2026. For the individual project and the meeting with Hanqi on
-Thursday, 10 December.
+Friday, 11 December.
 
 **The controlled development experiment is complete; the full original brief
 is not.** Keep the result as a reproducible instrument audit, stop small-judge
@@ -208,7 +208,7 @@ coordinates; declare that comparison rather than bypassing the profile guard.
 Profile one job before requesting a realistic allocation. Compute volume is not
 the contribution.
 
-## What to take to Hanqi tomorrow
+## What to take to Hanqi on Friday
 
 Bring the [four-slide PDF](../presentations/progress2-contextual-probe-2026-12-08/Progress-2-contextual-probe.pdf),
 the existing scientific figure and one factual pair. Add these decisions:

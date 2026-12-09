@@ -30,8 +30,9 @@ jobs:
   tests:
     name: Offline tests (${{ matrix.os }}, Python ${{ matrix.python }})
     runs-on: ${{ matrix.os }}
-    # Full synthetic transport rosters and saved-score replays must finish too.
-    timeout-minutes: 45
+    # The last Windows suite passed after ~42 minutes, then hit the 45-minute
+    # ceiling during evidence replay. Retain every check and allow completion.
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       matrix:
@@ -326,6 +327,10 @@ jobs:
         run: >-
           uv run --locked python scripts/build_contextual_claim_bank.py verify
           --packet docs/review/contextual_claims_v1
+      - name: Reconstruct matched reporting inputs and pending review materials
+        run: >-
+          uv run --locked python scripts/prepare_matched_reporting.py verify
+          --packet docs/review/matched_reporting_v1
       - name: Check Bash job script syntax
         shell: bash
         run: |
@@ -353,6 +358,10 @@ jobs:
         run: >-
           uv run --locked python scripts/build_contextual_claim_bank.py check-sdist
           --packet docs/review/contextual_claims_v1 --dist-dir dist
+      - name: Check matched reporting preparation and source dependencies in archive
+        run: >-
+          uv run --locked python scripts/prepare_matched_reporting.py check-sdist
+          --packet docs/review/matched_reporting_v1 --dist-dir dist
       - name: Check contextual qualification evidence and execution dependencies
         run: >-
           uv run --locked python scripts/replay_contextual_qualification.py check-sdist
