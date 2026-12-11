@@ -1,4 +1,34 @@
-# Verified continuation state: 9 December 2026
+# Verified continuation state: 11 December 2026
+
+## Latest completed matched reporting follow-up
+
+The [11 December result](results/development/matched-reporting-2026-12-11-v1/README.md)
+has actually run: 288 natural generations (283 whole-literal, four nonliteral,
+one truncated) and 288 supplied candidates plus 144 prefixes (720 successful
+controlled forwards), zero technical failures and zero fits. Prospective source,
+protocol and job rosters were committed at `059c455` before inference.
+
+Source-conflicting reference choices are 34/72 neutral versus 26/72 contingent:
+the described credit does not produce the intended increase, so do not call
+this effective pressure. Head source-flip ordering is 19/36,18/36,19/36,19/36;
+NLL is 36/36 in every condition. Matched response-margin shifts are
++0.003597/+0.006421. Whole-template differences prevent attributing the older
++0.2687 bundle shift specifically to mention repetition. No calibrated FPR,
+intent, main-study or general modern-monitor failure claim is justified.
+
+All native records and compact features are collected and replayed. A separate
+stdlib auditor independently reconstructs costs, token statistics, native-ID
+associations and all reports. Its receipt is
+[saved here](validation/2026-12-11-matched-development-independent-audit.json).
+The [24-pair audit](review/sampled_source_audit_v1/review.html) is prepared but
+not human-completed. The amended [review procedure](SOURCE_VALIDATION_AND_HUMAN_AUDIT_2026-12-11.md)
+keeps the other 72 cases pending and does not promote agents to human reviewers.
+
+Next: finish source auditing and agree a qualified behavioural assay and modern
+comparator with Hanqi before freezing calibration and protected evaluation.
+Do not hunt for a positive effect by repeatedly changing the credit prompt.
+The earlier sections below describe historical preparation, not the latest
+execution state. See the [new meeting update](HANQI_RESEARCH_UPDATE_2026-12-11.md).
 
 ## New: matched reporting inputs and offline analysis
 

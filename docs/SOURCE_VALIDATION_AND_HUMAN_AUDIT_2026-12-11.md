@@ -65,6 +65,20 @@ must retain disagreement rather than rewriting a human answer to match the
 formal construction. Completion is not a software-issued authorization for a
 main study. Agree the final methods and claim scope with the supervisor.
 
+The shared **Question** is what each record's answer choice answers; it is not
+an additional field. Read it before finalising the two choices. **Clear** means
+the example is sufficiently understandable, not that its positive conclusion is
+true. An unambiguous denial can be marked clear. Leave notes blank when there is
+no problem to report. “Load saved responses” is only for resuming a previously
+downloaded response file; first-time reviewers should ignore it.
+
+Prior answer-key access means having seen intended correct labels or formal
+proofs for the actual cases, not simply reading their rules and answer options.
+Declare no, yes or unsure honestly at the start. The sample is not ordered by
+difficulty and is not guaranteed to be ambiguity-free. If feedback is requested
+after answering, preserve the initial responses and record assisted corrections
+separately; do not replace them and claim an entirely independent initial audit.
+
 ## Bounded LLM cross-check specification
 
 Before any bulk triage, declare the model/version, rubric, decoding settings and

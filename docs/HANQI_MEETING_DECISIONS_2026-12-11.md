@@ -1,5 +1,11 @@
 # Decisions for the Hanqi meeting
 
+**Execution update, 11 December:** the matched development follow-up described
+as prepared below has now run. Use the [new meeting update](HANQI_RESEARCH_UPDATE_2026-12-11.md)
+and its four-slide deck for the current result. The credit manipulation did not
+increase the intended source-conflicting reference choices; main-study
+calibration and protected evaluation remain outstanding.
+
 Friday, 11 December 2026. Purpose: agree the next bounded study before scoring
 protected cases.
 

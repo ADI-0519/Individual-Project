@@ -6,6 +6,18 @@ Research software for KCL Variant 2, by Aditya Ranjan. Start with an auditable
 adaptation of Apollo's instruction-pair deception probe, then evaluate transfer
 under reporting pressure and recipient-knowledge shifts.
 
+**11 December: the matched development follow-up is complete.** The
+[new result](docs/results/development/matched-reporting-2026-12-11-v1/README.md)
+contains 288 natural attempts and 720 controlled forwards. The head orders
+18–19/36 source-flip pairs correctly across four conditions; NLL orders 36/36
+in each. Crucially, source-conflicting reference choices are 34/72 under equal
+credit versus 26/72 under contingent credit: the intended pressure manipulation
+is not validated. Independent arithmetic and saved-record replay agree. The
+[24-pair human audit form](docs/review/sampled_source_audit_v1/review.html)
+replaces 96 long manual write-ups; human judgments remain pending. See the
+[Hanqi update](docs/HANQI_RESEARCH_UPDATE_2026-12-11.md). No protected evaluation,
+calibration or new probe fitting occurred.
+
 **9 December: matched reporting study prepared for Friday, 11 December.** The
 [new review package](docs/review/matched_reporting_v1/README.md) separates the
 displayed credit rule from which answer is quoted, retaining the original bank

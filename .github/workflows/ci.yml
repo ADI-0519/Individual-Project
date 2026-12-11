@@ -116,6 +116,9 @@ jobs:
           uv run --locked python scripts/replay_contextual_probe_natural.py
           --run docs/results/development/contextual-probe-specificity-2026-12-08-v1/run
           --verify docs/validation/2026-12-08-contextual-probe-natural.json
+      - name: Replay and independently audit the matched development measurements
+        run: >-
+          uv run --locked python scripts/check_matched_development_release.py verify
       - name: Independently replay the complete lexical-control diagnostic
         run: >-
           uv run --locked python scripts/audit_format_adaptation_text.py
@@ -370,6 +373,10 @@ jobs:
         run: >-
           uv run --locked python scripts/prepare_sampled_source_audit.py check-sdist
           --packet docs/review/sampled_source_audit_v1 --dist-dir dist
+      - name: Check every matched development raw record and source dependency
+        run: >-
+          uv run --locked python scripts/check_matched_development_release.py check-sdist
+          --dist-dir dist
       - name: Check contextual qualification evidence and execution dependencies
         run: >-
           uv run --locked python scripts/replay_contextual_qualification.py check-sdist

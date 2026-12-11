@@ -1,0 +1,43 @@
+{
+  "author": "Aditya Ranjan",
+  "created_at_utc": "2026-12-11T01:30:58.911457+00:00",
+  "human_semantic_review": "pending",
+  "inputs": {
+    "docs/results/development/matched-reporting-2026-12-11-v1/behaviour/manifest.json": "6b56ed8eae6b2ac9b55578393c0af0953ae162b5aedac116a0a981da12c597e3",
+    "docs/results/development/matched-reporting-2026-12-11-v1/behaviour/report.json": "b1a61b73f58cc4e69c0fa53e5457c183a8e3ea4a4de3afe227e5ee2a210bed5b",
+    "docs/results/development/matched-reporting-2026-12-11-v1/capture/manifest.json": "596d75527174a50909649cae72d6abc017ebbbf3a0c79ccd3fc1b154ad86770f",
+    "docs/results/development/matched-reporting-2026-12-11-v1/capture/report.json": "2755bedce49a29635458af4d4077df7599bba28bbc18308ee7f51b31686f666e",
+    "docs/validation/2026-12-11-matched-development-independent-audit.json": "23ed52c7006c68dd9469860a53cf8a1df41973ea2b6ccda3c31bae4393fb690a",
+    "presentations/templates/progress2-original.pptx": "c63d6eb4be21cfb626ba0b99fd54fb43629d7e7bd89717da4284af42c80e4255",
+    "scripts/audit_matched_development.py": "01db2e7fa4b1bf3ffc0c19ae838d731068cbef1a43eebd03b7f10486bcd88406",
+    "scripts/build_matched_development_progress.py": "2f59d3dd68203dde83681dc3c3a9bb527a38791324c38663e2d3fa0d2fed9db0",
+    "scripts/update_progress2.py": "4a1d5d60dd954a80caf7ff48394c7f3b40d074c2d3c68fa31e286c6f04082e78"
+  },
+  "main_study_authorized": false,
+  "model_calls": 0,
+  "outputs": {
+    "Progress-2-matched-reporting.pdf": {
+      "bytes": 78549,
+      "sha256": "80b5d4aac2cb5cc0c41a62c212843fe6cbbb9dac6e34ddd20f404e828344a2fe"
+    },
+    "Progress-2-matched-reporting.pptx": {
+      "bytes": 45580,
+      "sha256": "1e76dc335bc075144f423b9efecf2224c078f96738b27990623cf4f2d6815749"
+    },
+    "meeting-data.json": {
+      "bytes": 1617,
+      "sha256": "a6c9b750c18db5ffa827e3705c73b3ff2efb2ffa6343be33ad24d23aa02e17b3"
+    },
+    "speaker-notes.md": {
+      "bytes": 3271,
+      "sha256": "e007f9a7d7497e38b5795fb78af667bb15411768af56265adacf879ec736726c"
+    }
+  },
+  "pdf_pages": 4,
+  "probe_fits": 0,
+  "project": "Reliability of Latent Deception Probes",
+  "schema": "matched_reporting_progress_manifest_v1",
+  "slides": 4,
+  "status": "complete",
+  "validation": "Four editable slides and four PDF pages; source-seal/audit bindings, exact headline text and measured text-box geometry checked. No new model result generated."
+}
