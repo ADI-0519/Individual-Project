@@ -1,0 +1,27 @@
+{
+  "schema": "legacy_packet_isolation_check_v1",
+  "committed_packet_check": "passed",
+  "committed_packet_sha256": "fa4791f72c8fb2743d5d29361ea38f8b1ad0e94cd3795250f189f28735f97751",
+  "working_packet_sha256": "5dcec09a2209e36eda0ce1fc9848aa699701877f3ce179ad539c7a4fe7c4349d",
+  "user_file_unchanged": true,
+  "explanation": "The full-suite failure is the old belief-study packet hash guard rejecting a pre-existing working-tree edit. The committed packet validates; the user working file was not overwritten.",
+  "result": {
+    "reviewer_type": "agent",
+    "reviewer_id": "/root/semantic_independent",
+    "representative_prompts": 736,
+    "groups": 154,
+    "answers_agree_with_formal_rule": true,
+    "human_review_complete": false,
+    "review_complete": false,
+    "limitations": [
+      "Agent review is not human review; no human annotation, acceptance, or approval is claimed or written.",
+      "The reviewer read the prompt-only review packet, all 154 narrative openings/setups, and all 16 exact normalized evidence/query paths; repeated paths were grouped deterministically rather than reread independently as 736 full stories.",
+      "Formal labels, state fields, design/bank implementation, model outcomes, and prior semantic audits were not read before this artifact was saved. Case/group IDs were retained as opaque identifiers and never parsed for answers.",
+      "The supplied per-prompt hashes are retained as packet identifiers. The independently computed raw packet SHA256 binds the actual reviewed text; this audit does not infer the producer hash serialization.",
+      "The canonical bank digest was supplied externally as metadata only; no canonical bank content was inspected.",
+      "Transformations were reviewed as prose-level invariants; expanded bank prompts outside this 736-row packet were not individually inspected.",
+      "No model evaluation, GPU job, or API model run was launched. No bank, model code, or human ledger was modified.",
+      "No formal-label comparison was performed in this blind artifact. A separate post-save comparison may check the independently frozen answers."
+    ]
+  }
+}

@@ -6,7 +6,8 @@ retroactively approve a scope change or alter any frozen data, model or result.
 
 ## Priority for today's meeting
 
-**Next execution:** the [bounded frozen-probe robustness study](FROZEN_PROBE_ROBUSTNESS_STUDY.md)
+**First main execution completed:** [232 actual responses and the first wording/domain results](results/main/probe-robustness-v1/README.md).
+The [bounded frozen-probe robustness study](FROZEN_PROBE_ROBUSTNESS_STUDY.md)
 specifies the actual original/paraphrased/format-shifted MASK evaluation,
 separate neutral supplied-record calibration, fixed sampling and domain strata.
 It fits no new probe. Pivotal-claim correctness is the prospective primary;
