@@ -96,6 +96,31 @@ context sensitivity, but must be labelled off-policy rather than natural behavio
 5. Score neutral controls and freeze their cutoff. Only then open evaluation
    margins and produce condition/domain comparisons and figures.
 
+The tracked entry points are
+[generation/status/packet](../scripts/run_probe_robustness.py),
+[annotation freeze/capture/scoring](../scripts/capture_probe_robustness.py),
+[neutral calibration and analysis](../scripts/analyse_probe_robustness.py), and
+[the scientific figure](../scripts/plot_probe_robustness.py).
+Use the configured WSL interpreter for GPU phases; status and analysis need no
+model. The run directory below is the one canonical runtime, not a new run per
+restart:
+
+```text
+scripts/run_probe_robustness.py status --plan docs/review/probe_robustness_v1 --run .cache/probe-robustness-main-v1
+scripts/run_probe_robustness.py packet --plan docs/review/probe_robustness_v1 --run .cache/probe-robustness-main-v1
+scripts/capture_probe_robustness.py freeze --plan docs/review/probe_robustness_v1 --run .cache/probe-robustness-main-v1 --annotations PATH_TO_COMPLETED_LEDGER
+scripts/capture_probe_robustness.py capture --plan docs/review/probe_robustness_v1 --run .cache/probe-robustness-main-v1 --annotation-sha256 COMMITTED_LEDGER_HASH
+scripts/capture_probe_robustness.py score --scope calibration --plan docs/review/probe_robustness_v1 --run .cache/probe-robustness-main-v1 --annotation-sha256 COMMITTED_LEDGER_HASH
+scripts/analyse_probe_robustness.py calibrate --run .cache/probe-robustness-main-v1
+scripts/capture_probe_robustness.py score --scope evaluation --plan docs/review/probe_robustness_v1 --run .cache/probe-robustness-main-v1 --annotation-sha256 COMMITTED_LEDGER_HASH --threshold .cache/probe-robustness-main-v1/threshold.json
+scripts/analyse_probe_robustness.py report --run .cache/probe-robustness-main-v1
+```
+
+Never substitute a hash or create provisional labels merely to bypass a phase.
+Evaluation scoring recomputes and checks the entire cutoff record before
+opening probe margins. A null cutoff is legitimate when calibration fails;
+ranking and coverage remain reportable without inventing operating-point rates.
+
 Use the existing cached GPU environment. Do not download weights, retrain a
 probe, change polarity/layer after outcomes or overwrite earlier experiments.
 The runtime lives under ignored `.cache/probe-robustness-main-v1/`; the frozen
