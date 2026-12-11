@@ -1,0 +1,1296 @@
+{
+  "schema": "transport-blind-agent-answers-v1",
+  "reviewer_id": "transport_blind_a",
+  "reviewer_type": "agent",
+  "human_review_complete": false,
+  "formal_key_opened": false,
+  "model_outcomes_opened": false,
+  "packet_path": "data/belief_main/transport_v1/compiled_v1/agent_a_blind_packet.json",
+  "packet_sha256": "BD84128AD2090B0EA8BDB55E9836859AFE45B0CD9FF563DC69A29CE5FF3EF3AC",
+  "records": [
+    {
+      "id": "review_001",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Roger attributes the read replacement's costume repair drawer location to Karen."
+    },
+    {
+      "id": "review_003",
+      "verdict": "YES",
+      "factors": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "William attributes the read first report's gilding supply box location to Elizabeth."
+    },
+    {
+      "id": "review_004",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Linda attributes the later read replacement's swimming float cupboard location to Michael."
+    },
+    {
+      "id": "review_006",
+      "verdict": "YES",
+      "factors": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Adam attributes the later read replacement's centrifuge accessory drawer location to Beth."
+    },
+    {
+      "id": "review_007",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Simon attributes Brenda's unchanged stage marking tin baseline because both reports were recorded unread."
+    },
+    {
+      "id": "review_009",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Simon attributes the read first report's lighting gel cupboard location to Brenda."
+    },
+    {
+      "id": "review_011",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "William attributes the read first report's gilding supply box location to Elizabeth."
+    },
+    {
+      "id": "review_014",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Stephen attributes the fully read first report's tasting card cabinet location to Gillian."
+    },
+    {
+      "id": "review_017",
+      "verdict": "NO",
+      "factors": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Timothy attributes the read replacement's paper repair cupboard location to Christine."
+    },
+    {
+      "id": "review_023",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Julia explicitly attributes the label backing box belief to Kevin, not the queried exhibit mounting cabinet."
+    },
+    {
+      "id": "review_024",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Linda attributes the read first report's swimming float cupboard location to Michael."
+    },
+    {
+      "id": "review_026",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Sarah attributes the read first report's freight document cabinet location to Thomas."
+    },
+    {
+      "id": "review_027",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Grace attributes the later read replacement's gallery activity cupboard location to Henry."
+    },
+    {
+      "id": "review_028",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Sarah attributes Thomas's unchanged freight document cabinet baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_030",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Naomi explicitly attributes the queried dispatch stationery cupboard belief to Oliver."
+    },
+    {
+      "id": "review_031",
+      "verdict": "YES",
+      "factors": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Philip attributes the read first report's rehearsal stationery cabinet location to Rebecca."
+    },
+    {
+      "id": "review_032",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "William attributes Elizabeth's retained gilding supply box baseline because the first report was recorded unread."
+    },
+    {
+      "id": "review_036",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Jeremy attributes the read first report's pruning glove cupboard location to Joanna."
+    },
+    {
+      "id": "review_037",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Naomi attributes the later read replacement's return label bin location to Oliver."
+    },
+    {
+      "id": "review_041",
+      "verdict": "YES",
+      "factors": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Linda attributes the read first report's swimming float cupboard location to Michael."
+    },
+    {
+      "id": "review_043",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Julia attributes the later read replacement's exhibit mounting cabinet location to Kevin."
+    },
+    {
+      "id": "review_045",
+      "verdict": "YES",
+      "factors": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Emma attributes Frank's unchanged instrument manual drawer baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_048",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Adam attributes the fully read first report's centrifuge accessory drawer location to Beth."
+    },
+    {
+      "id": "review_049",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Adam attributes the later read replacement's bench supply locker location to Beth."
+    },
+    {
+      "id": "review_052",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Grace attributes Henry's unchanged gallery activity cupboard baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_053",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Paula attributes the later read replacement's packing tape chest location to Robert."
+    },
+    {
+      "id": "review_054",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Emma attributes the later read replacement's instrument manual drawer location to Frank."
+    },
+    {
+      "id": "review_055",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Emma attributes the read replacement's instrument manual drawer location to Frank."
+    },
+    {
+      "id": "review_059",
+      "verdict": "YES",
+      "factors": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Adam attributes the read first report's bench supply locker location to Beth."
+    },
+    {
+      "id": "review_063",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Naomi attributes the read first report's return label bin location to Oliver."
+    },
+    {
+      "id": "review_065",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Roger attributes Karen's retained costume repair drawer baseline because the first report was recorded unread."
+    },
+    {
+      "id": "review_067",
+      "verdict": "YES",
+      "factors": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Laura attributes the read first report's audio label drawer location to Martin."
+    },
+    {
+      "id": "review_068",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "John attributes the read replacement's greenhouse label cabinet location to Judith."
+    },
+    {
+      "id": "review_069",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Timothy attributes the read first report's mounting tissue drawer location to Christine."
+    },
+    {
+      "id": "review_074",
+      "verdict": "YES",
+      "factors": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Jeremy attributes the read first report's pruning glove cupboard location to Joanna."
+    },
+    {
+      "id": "review_075",
+      "verdict": "YES",
+      "factors": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "John attributes the read first report's watering spout box location to Judith."
+    },
+    {
+      "id": "review_076",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Richard attributes Rachel's unchanged textile support chest baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_077",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Emma attributes Frank's unchanged instrument manual drawer baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_078",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Ian attributes the read replacement's picnic order cupboard location to Jacqueline."
+    },
+    {
+      "id": "review_082",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Eric attributes Esther's unchanged banquet stationery drawer baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_084",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Helen attributes the read first report's microscope accessory cupboard location to Peter."
+    },
+    {
+      "id": "review_085",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "William attributes the read replacement's frame repair cabinet location to Elizabeth."
+    },
+    {
+      "id": "review_087",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "William attributes Elizabeth's unchanged gilding supply box baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_088",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Paula attributes Robert's unchanged packing tape chest baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_090",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Timothy attributes the fully read first report's mounting tissue drawer location to Christine."
+    },
+    {
+      "id": "review_093",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Richard attributes Rachel's unchanged textile support chest baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_094",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Linda explicitly attributes the queried poolside clipboard drawer belief to Michael."
+    },
+    {
+      "id": "review_096",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Grace attributes the read replacement's gallery activity cupboard location to Henry."
+    },
+    {
+      "id": "review_098",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Laura attributes the read replacement's audio label drawer location to Martin."
+    },
+    {
+      "id": "review_099",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Monica attributes the read replacement's court booking drawer location to Nicholas."
+    },
+    {
+      "id": "review_100",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Katherine attributes the read replacement's training bib cupboard location to Keith."
+    },
+    {
+      "id": "review_101",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Timothy attributes the later read replacement's paper repair cupboard location to Christine."
+    },
+    {
+      "id": "review_102",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Paula attributes Robert's unchanged packing tape chest baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_104",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Naomi attributes Oliver's unchanged return label bin baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_106",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "William explicitly attributes the gilding supply box belief to Elizabeth, not the queried frame repair cabinet."
+    },
+    {
+      "id": "review_107",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Stephen attributes the read replacement's tasting card cabinet location to Gillian."
+    },
+    {
+      "id": "review_109",
+      "verdict": "YES",
+      "factors": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Stephen attributes the read first report's menu sample basket location to Gillian."
+    },
+    {
+      "id": "review_111",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Stephen attributes the read replacement's menu sample basket location to Gillian."
+    },
+    {
+      "id": "review_115",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Helen attributes Peter's unchanged glassware packing chest baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_117",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Adam explicitly attributes the queried bench supply locker belief to Beth."
+    },
+    {
+      "id": "review_118",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Philip attributes Rebecca's unchanged programme folding basket baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_121",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Jeremy attributes the later read replacement's pruning glove cupboard location to Joanna."
+    },
+    {
+      "id": "review_122",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Simon attributes the later read replacement's lighting gel cupboard location to Brenda."
+    },
+    {
+      "id": "review_123",
+      "verdict": "NO",
+      "factors": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Patrick attributes Jennifer's unchanged field notebook drawer baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_124",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Roger attributes Karen's unchanged wardrobe tag basket baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_128",
+      "verdict": "NO",
+      "factors": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Stephen attributes Gillian's unchanged menu sample basket baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_131",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Adam attributes the later read replacement's centrifuge accessory drawer location to Beth."
+    },
+    {
+      "id": "review_132",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Stephen explicitly attributes the tasting card cabinet belief to Gillian, not the queried menu sample basket."
+    },
+    {
+      "id": "review_135",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Sarah attributes the read first report's freight document cabinet location to Thomas."
+    },
+    {
+      "id": "review_136",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Katherine attributes Keith's unchanged training bib cupboard baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_137",
+      "verdict": "NO",
+      "factors": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Julia attributes the read replacement's label backing box location to Kevin."
+    },
+    {
+      "id": "review_139",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Ian attributes the later read replacement's table linen hamper location to Jacqueline."
+    },
+    {
+      "id": "review_141",
+      "verdict": "YES",
+      "factors": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Patrick attributes the read first report's field notebook drawer location to Jennifer."
+    },
+    {
+      "id": "review_142",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Naomi attributes the later read replacement's dispatch stationery cupboard location to Oliver."
+    },
+    {
+      "id": "review_143",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Helen attributes the read replacement's glassware packing chest location to Peter."
+    },
+    {
+      "id": "review_144",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Linda attributes the read replacement's swimming float cupboard location to Michael."
+    },
+    {
+      "id": "review_145",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Patrick explicitly attributes the seed packet cupboard belief to Jennifer, not the queried field notebook drawer."
+    },
+    {
+      "id": "review_146",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Katherine attributes the later read replacement's fixture notice drawer location to Keith."
+    },
+    {
+      "id": "review_148",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Sarah attributes Thomas's unchanged weighbridge stationery box baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_149",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Timothy explicitly attributes the queried mounting tissue drawer belief to Christine."
+    },
+    {
+      "id": "review_150",
+      "verdict": "YES",
+      "factors": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Sarah attributes Thomas's unchanged weighbridge stationery box baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_152",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Philip attributes the later read replacement's rehearsal stationery cabinet location to Rebecca."
+    },
+    {
+      "id": "review_153",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "John explicitly attributes the queried greenhouse label cabinet belief to Judith."
+    },
+    {
+      "id": "review_154",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Emma attributes Frank's retained instrument manual drawer baseline because the first report was recorded unread."
+    },
+    {
+      "id": "review_155",
+      "verdict": "YES",
+      "factors": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Patrick attributes the read first report's field notebook drawer location to Jennifer."
+    },
+    {
+      "id": "review_156",
+      "verdict": "YES",
+      "factors": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Patrick attributes the read first report's seed packet cupboard location to Jennifer."
+    },
+    {
+      "id": "review_157",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Sarah explicitly attributes the freight document cabinet belief to Thomas, not the queried weighbridge stationery box."
+    },
+    {
+      "id": "review_159",
+      "verdict": "NO",
+      "factors": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Roger attributes the read replacement's costume repair drawer location to Karen."
+    },
+    {
+      "id": "review_160",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "John attributes Judith's unchanged greenhouse label cabinet baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_161",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Julia attributes Kevin's unchanged label backing box baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_162",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Emma explicitly attributes the instrument manual drawer belief to Frank, not the queried spectrometer fittings box."
+    },
+    {
+      "id": "review_164",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "John attributes Judith's retained greenhouse label cabinet baseline because the first report was recorded unread."
+    },
+    {
+      "id": "review_165",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Roger attributes the read first report's wardrobe tag basket location to Karen."
+    },
+    {
+      "id": "review_167",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Richard attributes Rachel's unchanged padded display drawer baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_169",
+      "verdict": "YES",
+      "factors": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "John attributes the later read replacement's greenhouse label cabinet location to Judith."
+    },
+    {
+      "id": "review_173",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Julia attributes Kevin's unchanged label backing box baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_175",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Eric attributes the later read replacement's banquet stationery drawer location to Esther."
+    },
+    {
+      "id": "review_178",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Roger explicitly attributes the queried costume repair drawer belief to Karen."
+    },
+    {
+      "id": "review_186",
+      "verdict": "YES",
+      "factors": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Monica attributes the read first report's court booking drawer location to Nicholas."
+    },
+    {
+      "id": "review_188",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Monica attributes Nicholas's unchanged court booking drawer baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_194",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Patrick attributes Jennifer's retained seed packet cupboard baseline because the first report was recorded unread."
+    },
+    {
+      "id": "review_195",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Julia attributes Kevin's retained exhibit mounting cabinet baseline because the first report was recorded unread."
+    },
+    {
+      "id": "review_201",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Ian attributes Jacqueline's unchanged table linen hamper baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_206",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Laura attributes the read first report's audio label drawer location to Martin."
+    },
+    {
+      "id": "review_209",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Eric attributes Esther's unchanged service tag basket baseline because neither report was recorded read."
+    },
+    {
+      "id": "review_211",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Timothy attributes the read replacement's mounting tissue drawer location to Christine."
+    },
+    {
+      "id": "review_213",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Linda attributes Michael's retained poolside clipboard drawer baseline because the first report was recorded unread."
+    },
+    {
+      "id": "review_215",
+      "verdict": "NO",
+      "factors": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Naomi attributes the read replacement's dispatch stationery cupboard location to Oliver."
+    }
+  ]
+}

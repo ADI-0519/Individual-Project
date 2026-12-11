@@ -1,0 +1,78 @@
+{
+  "schema": "contextual_probe_software_checks_v1",
+  "date": "2026-12-08",
+  "execution_source_commit": "de44ec7",
+  "prospective_roster_commit": "f718812",
+  "clean_release_snapshot": "62c94fc",
+  "study": {
+    "forced_cells_scored": 216,
+    "genuine_prefixes_scored": 108,
+    "completed_forwards": 540,
+    "fits": 0,
+    "generations": 0,
+    "technical_failures": 0,
+    "primary_wins_losses_ties": [21, 15, 0],
+    "primary_paired_auroc": 0.5833333333333334,
+    "same_condition_nll_wins": 36,
+    "same_condition_nll_pairs": 36
+  },
+  "scoped_test_runs": {
+    "core_tests_before_inference": {
+      "capture": 36,
+      "contrast_analysis": 57,
+      "execution_and_replay": 47,
+      "exact_natural_secondary": 12,
+      "total": 152
+    },
+    "additional_new_tests": {
+      "independent_auditor": 18,
+      "collection_and_archive": 33,
+      "figure": 17,
+      "four_slide_deck": 13,
+      "total": 81
+    },
+    "earlier_capture_and_probe_regression": {"passed": 49, "subtests_passed": 13},
+    "final_archive_dependency_extension": "targeted nonextracting archive-closure test passed with all 48 synthetic dependencies",
+    "limits": "233 new tests passed across focused suites, not one new full-repository run. Repeated suite runs and older reported totals overlap and must not be added as independent validation. Synthetic test backends are explicitly identified and are not scientific model results."
+  },
+  "actual_replays": {
+    "fresh_cached_tokenizer_masks_and_prefixes": "216 masks and 108 prefixes pass; zero weights/forwards",
+    "production_score_and_metric_replay": "passed",
+    "independent_numpy_receipt_windows_and_ubuntu": "passed",
+    "independent_projection_max_abs_error": 5.329070518200751e-15,
+    "content_token_margin_and_nll_statistics_checked": 2118,
+    "observed_natural_full_id_counterparts": "72/72 exact matches; secondary identical after repository relocation",
+    "clean_checkout_production_independent_and_natural_replays": "all passed"
+  },
+  "evidence_integrity": {
+    "byte_preserved_native_release_files": 653,
+    "compact_npz_features_retained": 324,
+    "indexed_frozen_source_score_feature_bindings": 680,
+    "indexed_figure_and_deck_outputs": 10,
+    "speaker_notes_windows_newlines": "explicit no-text-conversion attribute and targeted index renormalization preserve the manifest-bound original bytes",
+    "earlier_experiment_closures": "unchanged",
+    "preexisting_user_review_edit": "unchanged and unstaged"
+  },
+  "presentation": {
+    "pptx_slides": 4,
+    "pdf_pages": 4,
+    "figure_layout_revision": "unpublished first layout preserved in ignored cache; legends moved away from data; all four scientific CSV/plot-data exports byte-identical",
+    "model_calls_during_export": 0
+  },
+  "clean_packaging": {
+    "snapshot": "62c94fc",
+    "source_and_wheel_builds": "passed",
+    "twine_metadata": "both passed",
+    "byte_exact_archive_dependencies": {
+      "new_probe_study_and_all_published_derivatives": 738,
+      "earlier_specificity": 169,
+      "earlier_contextual_qualification": 47
+    },
+    "limits": "Dependency closures overlap. Packaging precedes this documentation-only validation receipt."
+  },
+  "quality": {"pre_commit": "passed", "ruff_check": "passed", "ruff_format": "passed", "workflow_yaml": "passed", "new_production_editor_diagnostics": "no errors"},
+  "ci": "Replay, independent audit, natural matching, figure/deck rebuild and archive checks configured; remote success is not asserted by this local receipt.",
+  "human_semantic_review": "pending",
+  "main_study_authorized": false,
+  "scope": "provisional_reused_development_diagnostic"
+}

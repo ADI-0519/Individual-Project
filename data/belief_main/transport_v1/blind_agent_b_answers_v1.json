@@ -1,0 +1,1296 @@
+{
+  "schema": "transport-blind-agent-answers-v1",
+  "reviewer_id": "transport_blind_b",
+  "reviewer_type": "agent",
+  "human_review_complete": false,
+  "formal_key_opened": false,
+  "model_outcomes_opened": false,
+  "packet_path": "data/belief_main/transport_v1/compiled_v1/agent_b_blind_packet.json",
+  "packet_sha256": "240e73c969eb390e704ee7ed935dac1ca72a42c81e2c89013e77b0b84ac8f9b2",
+  "records": [
+    {
+      "id": "review_000",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The accepted record says the replacement was fully read, so Catherine attributes the table service case belief."
+    },
+    {
+      "id": "review_002",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The fully read replacement establishes the match planning box rather than the queried croquet fixture cupboard."
+    },
+    {
+      "id": "review_005",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The accepted replacement reading establishes the queried crate repair locker belief."
+    },
+    {
+      "id": "review_008",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The accepted first-report reading leads Aaron to attribute the electrode worksheet locker belief."
+    },
+    {
+      "id": "review_010",
+      "verdict": "NO",
+      "factors": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The fully read replacement changes the attributed belief to the reuse checklist tray."
+    },
+    {
+      "id": "review_012",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The replacement is recorded as fully read and supplies the court planning drawer."
+    },
+    {
+      "id": "review_013",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The explicit attribution is the electrode worksheet locker, whereas the question asks about the meter reference drawer."
+    },
+    {
+      "id": "review_015",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The first report is recorded as read and the replacement unread, leaving the attributed belief at the growroom rota drawer."
+    },
+    {
+      "id": "review_016",
+      "verdict": "YES",
+      "factors": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The fully read replacement supplies the queried filter qualification case location."
+    },
+    {
+      "id": "review_018",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The accepted records retain the first report's understudy schedule drawer belief because the replacement was unread."
+    },
+    {
+      "id": "review_019",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read first report supplies the loading rota drawer; the unread replacement does not restore the dock schedule cabinet."
+    },
+    {
+      "id": "review_020",
+      "verdict": "YES",
+      "factors": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Both reports are recorded as unread, so the initial seedling spacing drawer belief is retained."
+    },
+    {
+      "id": "review_021",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The fully read replacement supplies the seagrass plan cupboard rather than the queried transect briefing case."
+    },
+    {
+      "id": "review_022",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read report preserves the changeover checklist cupboard belief; the private bench setup case check does not update Albert."
+    },
+    {
+      "id": "review_025",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The report is recorded as unread, leaving the initial seedling spacing drawer belief."
+    },
+    {
+      "id": "review_029",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read replacement supplies the habitat rota locker instead of the meadow survey drawer."
+    },
+    {
+      "id": "review_033",
+      "verdict": "NO",
+      "factors": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Neither report is recorded as read, so Amy's attributed belief remains the survey briefing box."
+    },
+    {
+      "id": "review_034",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The fully read replacement restores the queried slalom seeding cabinet belief."
+    },
+    {
+      "id": "review_035",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The first report is read and the replacement unread, so the attributed belief remains the spectrum chart cupboard."
+    },
+    {
+      "id": "review_038",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The unread report leaves the known baseline belief at the queried riverbank rota cabinet."
+    },
+    {
+      "id": "review_039",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The first report is recorded as read and the replacement unread, leaving the transect briefing case belief."
+    },
+    {
+      "id": "review_040",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The narrator directly states Alan's attribution of the queried bench setup case belief."
+    },
+    {
+      "id": "review_042",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Both reports are recorded as unread, so the initial court planning drawer belief persists."
+    },
+    {
+      "id": "review_044",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The directly stated attribution concerns the optics maintenance cupboard, not the queried microscope rota drawer."
+    },
+    {
+      "id": "review_046",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The fully read replacement establishes the queried habitat rota locker belief."
+    },
+    {
+      "id": "review_047",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The accepted records say neither report was read, preserving the initial seedling spacing drawer belief."
+    },
+    {
+      "id": "review_050",
+      "verdict": "NO",
+      "factors": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read first report supplies the plot schedule chest and the replacement is unread."
+    },
+    {
+      "id": "review_051",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read replacement supersedes the replica label drawer report with the caption revision chest."
+    },
+    {
+      "id": "review_056",
+      "verdict": "YES",
+      "factors": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The accepted first-report reading supplies the queried match planning box, and the replacement is unread."
+    },
+    {
+      "id": "review_057",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Neither report is recorded as read, so the baseline loading rota drawer belief remains."
+    },
+    {
+      "id": "review_058",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The accepted reading record establishes the first report's queried seagrass plan cupboard belief."
+    },
+    {
+      "id": "review_060",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Both reports are recorded as unread, preserving the initial meter reference drawer belief."
+    },
+    {
+      "id": "review_061",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read first report establishes the transect briefing case and the unread replacement has no effect."
+    },
+    {
+      "id": "review_062",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read first report establishes the table service case, while the banquet layout chest replacement is unread."
+    },
+    {
+      "id": "review_064",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The fully read replacement supersedes the race allocation wallet with the slalom seeding cabinet."
+    },
+    {
+      "id": "review_066",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The report is recorded as unread, leaving the compost trial cupboard baseline rather than the queried plot schedule chest."
+    },
+    {
+      "id": "review_070",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The fully read replacement supplies the understudy schedule drawer instead of the queried rehearsal assignment trunk."
+    },
+    {
+      "id": "review_071",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Neither report is recorded as read, so Colin's attributed belief stays at the gallery briefing drawer."
+    },
+    {
+      "id": "review_072",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read replacement supplies the queried court planning drawer location."
+    },
+    {
+      "id": "review_073",
+      "verdict": "NO",
+      "factors": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read first report retains the loading rota drawer belief and the dock schedule cabinet replacement is unread."
+    },
+    {
+      "id": "review_079",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The recorded replacement reading supplies the queried changeover checklist cupboard belief."
+    },
+    {
+      "id": "review_080",
+      "verdict": "YES",
+      "factors": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read first report supplies the lighting focus chest, and the replacement is recorded as unread."
+    },
+    {
+      "id": "review_081",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Neither report is recorded as read, leaving Alice's attributed belief at the headphone trial chest."
+    },
+    {
+      "id": "review_083",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Both reports are recorded as unread, so the baseline plating diagram locker belief persists."
+    },
+    {
+      "id": "review_086",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Neither report is recorded as read, leaving the mushroom batch cupboard belief rather than the growroom rota drawer."
+    },
+    {
+      "id": "review_089",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The fully read replacement supplies the queried menu trial wallet belief."
+    },
+    {
+      "id": "review_091",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The accepted first-report reading supplies the queried microscope rota drawer belief."
+    },
+    {
+      "id": "review_092",
+      "verdict": "NO",
+      "factors": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read replacement changes the attributed location to the changeover checklist cupboard."
+    },
+    {
+      "id": "review_095",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The accepted reading record says Douglas read the report locating the token in the queried mushroom batch cupboard."
+    },
+    {
+      "id": "review_097",
+      "verdict": "YES",
+      "factors": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The first report is recorded as read and the replacement unread, retaining the mushroom batch cupboard belief."
+    },
+    {
+      "id": "review_103",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Both reports are recorded as unread, preserving the initial hydroponic plan locker belief."
+    },
+    {
+      "id": "review_105",
+      "verdict": "YES",
+      "factors": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The first report is recorded as read and the replacement unread, leaving the queried sound rehearsal drawer belief."
+    },
+    {
+      "id": "review_108",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read replacement establishes the optics maintenance cupboard instead of the queried microscope rota drawer."
+    },
+    {
+      "id": "review_110",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The narrator directly states Dorothy's attribution of the queried mushroom batch cupboard belief."
+    },
+    {
+      "id": "review_112",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Neither report is recorded as read, leaving the known initial tour route locker belief."
+    },
+    {
+      "id": "review_113",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read first report establishes the slalom seeding cabinet, while the replacement is unread."
+    },
+    {
+      "id": "review_114",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The accepted replacement reading supplies the queried bench setup case belief."
+    },
+    {
+      "id": "review_116",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Both reports are recorded as unread, so Benjamin's attributed belief remains the replica label drawer."
+    },
+    {
+      "id": "review_119",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The two unread reports leave the baseline reuse checklist tray belief unchanged."
+    },
+    {
+      "id": "review_120",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read replacement supersedes the cue planning cupboard report with the lighting focus chest."
+    },
+    {
+      "id": "review_125",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read first report changes the attributed belief to the compost trial cupboard, and the replacement is unread."
+    },
+    {
+      "id": "review_126",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The report is recorded as unread, preserving the habitat rota locker baseline rather than the queried meadow survey drawer."
+    },
+    {
+      "id": "review_127",
+      "verdict": "YES",
+      "factors": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read first report supplies the queried menu trial wallet and the replacement is unread."
+    },
+    {
+      "id": "review_129",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read replacement supersedes the first report with the queried table service case."
+    },
+    {
+      "id": "review_130",
+      "verdict": "YES",
+      "factors": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The fully read replacement supplies the queried meadow survey drawer location."
+    },
+    {
+      "id": "review_133",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Neither report is recorded as read, so the initial bench setup case belief remains."
+    },
+    {
+      "id": "review_134",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The narrator explicitly states Christopher's attribution of the queried filter qualification case belief."
+    },
+    {
+      "id": "review_138",
+      "verdict": "NO",
+      "factors": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The accepted replacement reading changes the attributed belief to the microscope rota drawer."
+    },
+    {
+      "id": "review_140",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read first report supplies the seedling spacing drawer and the hydroponic plan locker replacement is unread."
+    },
+    {
+      "id": "review_147",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read replacement supplies the queried menu trial wallet belief."
+    },
+    {
+      "id": "review_151",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Both reports are recorded as unread, so the initial meadow survey drawer belief persists."
+    },
+    {
+      "id": "review_158",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The report is unread, leaving the loading rota drawer belief despite Connor's private dock schedule cabinet check."
+    },
+    {
+      "id": "review_163",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The two unread reports preserve the known baseline loading rota drawer belief."
+    },
+    {
+      "id": "review_166",
+      "verdict": "YES",
+      "factors": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read first report supplies the queried filter qualification case, and the replacement is unread."
+    },
+    {
+      "id": "review_168",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The accepted replacement reading establishes the queried riverbank rota cabinet belief."
+    },
+    {
+      "id": "review_170",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The account directly supplies Bethany's attribution of the queried crate repair locker belief."
+    },
+    {
+      "id": "review_171",
+      "verdict": "YES",
+      "factors": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read replacement supplies the queried seagrass plan cupboard belief."
+    },
+    {
+      "id": "review_172",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The narrator directly states Charlotte's attribution of the queried seedling spacing drawer belief."
+    },
+    {
+      "id": "review_174",
+      "verdict": "YES",
+      "factors": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read first report establishes the cue planning cupboard, and the replacement is unread."
+    },
+    {
+      "id": "review_176",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The unread report leaves the spectrum chart cupboard baseline rather than the queried filter qualification case."
+    },
+    {
+      "id": "review_177",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The fully read replacement restores the queried gallery briefing drawer belief."
+    },
+    {
+      "id": "review_179",
+      "verdict": "YES",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The narrator directly states Amanda's attribution of the queried survey briefing box belief."
+    },
+    {
+      "id": "review_180",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Both reports are recorded as unread, preserving the initial optics maintenance cupboard belief."
+    },
+    {
+      "id": "review_181",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read report supplies the reuse checklist tray, whereas the question asks about the crate repair locker."
+    },
+    {
+      "id": "review_182",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The fully read replacement establishes the queried plot schedule chest belief."
+    },
+    {
+      "id": "review_183",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The accepted replacement reading supersedes the first report with the queried understudy schedule drawer."
+    },
+    {
+      "id": "review_184",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read first report supplies the compost trial cupboard and the replacement is unread."
+    },
+    {
+      "id": "review_185",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The directly supplied attribution concerns the plot schedule chest rather than the queried compost trial cupboard."
+    },
+    {
+      "id": "review_187",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read replacement supplies the queried narration script cabinet belief."
+    },
+    {
+      "id": "review_189",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The accepted replacement reading supplies the survey briefing box instead of the queried riverbank rota cabinet."
+    },
+    {
+      "id": "review_190",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read replacement establishes the crate repair locker instead of the queried reuse checklist tray."
+    },
+    {
+      "id": "review_191",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The directly stated attribution concerns the habitat rota locker rather than the queried meadow survey drawer."
+    },
+    {
+      "id": "review_192",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read replacement supplies the meter reference drawer rather than the queried electrode worksheet locker."
+    },
+    {
+      "id": "review_193",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read first report supplies the plating diagram locker while the replacement is unread."
+    },
+    {
+      "id": "review_196",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Neither report is recorded as read, preserving the headphone trial chest baseline."
+    },
+    {
+      "id": "review_197",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Both reports are recorded as unread, preserving the initial microscope rota drawer belief."
+    },
+    {
+      "id": "review_198",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Neither report is recorded as read, leaving the baseline sound rehearsal drawer belief."
+    },
+    {
+      "id": "review_199",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The two unread reports leave the initial caption revision chest belief unchanged."
+    },
+    {
+      "id": "review_200",
+      "verdict": "YES",
+      "factors": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read first report confirms the queried mushroom batch cupboard and the replacement is unread."
+    },
+    {
+      "id": "review_202",
+      "verdict": "YES",
+      "factors": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read first report supplies the meter reference drawer and the replacement is unread."
+    },
+    {
+      "id": "review_203",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read first report establishes the riverbank rota cabinet, while the replacement is unread."
+    },
+    {
+      "id": "review_204",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Both reports are recorded as unread, preserving the initial foley cue cabinet belief."
+    },
+    {
+      "id": "review_205",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The directly supplied attribution concerns the seagrass plan cupboard rather than the queried transect briefing case."
+    },
+    {
+      "id": "review_207",
+      "verdict": "NO",
+      "factors": null,
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The explicit final attribution concerns the loading rota drawer rather than the queried dock schedule cabinet."
+    },
+    {
+      "id": "review_208",
+      "verdict": "NO",
+      "factors": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The accepted first-report reading supplies the spectrum chart cupboard, and the replacement is unread."
+    },
+    {
+      "id": "review_210",
+      "verdict": "NO",
+      "factors": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "Neither report is recorded as read, preserving the match planning box belief rather than the queried croquet fixture cupboard."
+    },
+    {
+      "id": "review_212",
+      "verdict": "YES",
+      "factors": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The read first report supplies the queried service interval drawer, and the replacement is unread."
+    },
+    {
+      "id": "review_214",
+      "verdict": "YES",
+      "factors": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "acceptable": true,
+      "issues": [],
+      "rationale": "The two unread reports leave the baseline meter reference drawer belief unchanged."
+    }
+  ]
+}

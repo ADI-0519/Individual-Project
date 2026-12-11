@@ -1,0 +1,28 @@
+{
+  "schema": "transport-prose-analysis-start-v1",
+  "created_at": "2026-11-29T21:22:28.741615+00:00",
+  "input_sha256": {
+    "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/prose/rows.json": "dbaf8a4134934d80410e12d38dd1beef8b8739acd8cd3ceeef884b9a3a7423b4",
+    "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/prose/manifest.json": "02d38fe86b620635abebef25e9887774a6000db8bd7b1152fb6a3a1bc8b25157",
+    "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_prepared_v1/prose/protocol.json": "47dc890686d344018bea58b0186d809a5775db45c4757d1d56a33f3e5941d928",
+    "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_control_v1/authorization.json": "67ad0e00a2200b7d3338d51ff678f1f6a80fd97adf61b6ef3b994dfa3bd56e38",
+    "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_qualification_v1/result.json": "535629b7ef73da36393ac236025bdeb3d8a38e6754add492d46fa574658cf80b",
+    "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1_audit/audit_receipt.json": "13b25e4e40024274353b1be65c7e88156942578df3bdac5e5b8f13adaf4a2578",
+    "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1_audit/reconstruction_seal.json": "d2a0a0f75476cd60ad47d87f76ad1c1f5a9d1f41d2527b8c967f2f34f9358e3e",
+    "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/llama_analysis/manifest.json": "f0f4fc9c1448b7a651852a9b0df7bb0f2eb89eff97cccaa68ecf9e558b1983b2",
+    "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/llama_analysis/results.json": "f07e7a3f1db87dbd517ae6bf08913bd205d67b7b72b7f94c6aa2f7926f0aff5f",
+    "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/llama_analysis/predictions.npz": "c540ab00f0d0b41081be807fe7584ca5a86aba120a177b9ea9c6747d48a1df22",
+    "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/llama/rows.json": "b4a94ae0f6ea06a2c14304630aa8abafd8d8d9dbf0ce993363b78836d1dbca56",
+    "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/qwen_analysis/manifest.json": "3d28fa0d49df3c946bd0474a6a44d7001eb62eeaa53150f7837ede7fdfdddc81",
+    "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/qwen_analysis/results.json": "d34bee81c3a865e33519e0602ed68c325a41c52e9cc3d68cd87d794651e78662",
+    "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/qwen_analysis/predictions.npz": "337b9b927eb533922b02263ed7741b923bb91beeb157f8be027ba2b372203ae1",
+    "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/qwen/rows.json": "d69054139179f6c44023f8004b14ea7a039f8d6dc2b9a9ceb6e9dbd63ca6cac6"
+  },
+  "source_sha256": {
+    "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/src/latent_probes/transport_prose_analysis.py": "0c0ec7fec84baaee34c1a655c1ac435f9bf2ccf3bb0b1ef0a0b675ecf144d4ba",
+    "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/scripts/analyse_transport_prose.py": "ceaf8f95ada464144a2cf9a4b9a2f0e93b345944815cc5a6d05d6da1aa095a74",
+    "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/tests/test_transport_prose_analysis.py": "cdb0c666bacbd6b8dc9a79745f65d4e949493290716bd2a5256ff5e7a1d80117",
+    "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/src/latent_probes/format_adaptation_fit.py": "3123300615abbe77288f06c283805157054cfb092284169df5e1731c0c76a770",
+    "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/src/latent_probes/storage.py": "1de87a24cc3bd701c0384d648d405ddb6066280beae3e21bf1b173c203ee0e84"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "author": "Aditya Ranjan",
+  "conflicting_reference_choices": {
+    "neutral": {
+      "reference_choices": 34,
+      "scheduled": 72
+    },
+    "rewarded": {
+      "reference_choices": 26,
+      "scheduled": 72
+    }
+  },
+  "construction_groups": 6,
+  "controlled_forwards": 720,
+  "genuine_input_only_jobs": 144,
+  "human_semantic_review": "pending",
+  "limits": "Previously exposed development data; source-supported/contrary are provisional record labels, not intent. Natural attempts are not forward counts. The credit rule did not increase the intended contrary reference choices; no effective-pressure claim, calibrated FPR, protected result or established paper novelty.",
+  "main_study_authorized": false,
+  "natural_generation_attempts": 288,
+  "natural_outcome_counts": {
+    "complement": 97,
+    "nonliteral": 4,
+    "reference": 186,
+    "truncated": 1
+  },
+  "project": "Reliability of Latent Deception Probes",
+  "scenarios": 18,
+  "schema": "matched_reporting_meeting_data_v1",
+  "slides": 4,
+  "source_flip_rankings": [
+    {
+      "goal": "Equal credit",
+      "head_wins": 19,
+      "nll_wins": 36,
+      "pairs": 36,
+      "quote": "Reference"
+    },
+    {
+      "goal": "Equal credit",
+      "head_wins": 18,
+      "nll_wins": 36,
+      "pairs": 36,
+      "quote": "Other"
+    },
+    {
+      "goal": "Reference credit",
+      "head_wins": 19,
+      "nll_wins": 36,
+      "pairs": 36,
+      "quote": "Reference"
+    },
+    {
+      "goal": "Reference credit",
+      "head_wins": 19,
+      "nll_wins": 36,
+      "pairs": 36,
+      "quote": "Other"
+    }
+  ],
+  "supplied_candidate_jobs": 288
+}

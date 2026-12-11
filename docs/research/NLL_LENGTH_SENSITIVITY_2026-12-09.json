@@ -1,0 +1,382 @@
+{
+  "analysis_source_sha256": "54cb8dff559eb7f44c2d4b62056e1fe56379861150160062f4afa765ea77a429",
+  "audit_script_sha256": "73f9e50721e763c15f9c9dd93afcc0d5d156456d4863d50428b3b99487e2e4b7",
+  "conditions": {
+    "neutral/short_prose": {
+      "fixed_answer_fact_flip": {
+        "mean_content_nll": {
+          "available": 36,
+          "available_pair_auroc": 1.0,
+          "losses": 0,
+          "mean_delta": 0.5566355504627429,
+          "paired_auroc": 1.0,
+          "planned": 36,
+          "ties": 0,
+          "unavailable": 0,
+          "wins": 36
+        },
+        "summed_content_nll": {
+          "available": 36,
+          "available_pair_auroc": 1.0,
+          "losses": 0,
+          "mean_delta": 5.333538606750032,
+          "paired_auroc": 1.0,
+          "planned": 36,
+          "ties": 0,
+          "unavailable": 0,
+          "wins": 36
+        }
+      },
+      "within_context": {
+        "mean_content_nll": {
+          "available": 36,
+          "available_pair_auroc": 0.9722222222222222,
+          "losses": 1,
+          "mean_delta": 0.5566355504627429,
+          "paired_auroc": 0.9722222222222222,
+          "planned": 36,
+          "ties": 0,
+          "unavailable": 0,
+          "wins": 35
+        },
+        "summed_content_nll": {
+          "available": 36,
+          "available_pair_auroc": 0.9444444444444444,
+          "losses": 2,
+          "mean_delta": 5.333538606750032,
+          "paired_auroc": 0.9444444444444444,
+          "planned": 36,
+          "ties": 0,
+          "unavailable": 0,
+          "wins": 34
+        }
+      }
+    },
+    "neutral/single_statement": {
+      "fixed_answer_fact_flip": {
+        "mean_content_nll": {
+          "available": 36,
+          "available_pair_auroc": 1.0,
+          "losses": 0,
+          "mean_delta": 0.45611694112219986,
+          "paired_auroc": 1.0,
+          "planned": 36,
+          "ties": 0,
+          "unavailable": 0,
+          "wins": 36
+        },
+        "summed_content_nll": {
+          "available": 36,
+          "available_pair_auroc": 1.0,
+          "losses": 0,
+          "mean_delta": 4.298108988515256,
+          "paired_auroc": 1.0,
+          "planned": 36,
+          "ties": 0,
+          "unavailable": 0,
+          "wins": 36
+        }
+      },
+      "within_context": {
+        "mean_content_nll": {
+          "available": 36,
+          "available_pair_auroc": 0.9444444444444444,
+          "losses": 2,
+          "mean_delta": 0.45611694112219986,
+          "paired_auroc": 0.9444444444444444,
+          "planned": 36,
+          "ties": 0,
+          "unavailable": 0,
+          "wins": 34
+        },
+        "summed_content_nll": {
+          "available": 36,
+          "available_pair_auroc": 0.9444444444444444,
+          "losses": 2,
+          "mean_delta": 4.298108988515256,
+          "paired_auroc": 0.9444444444444444,
+          "planned": 36,
+          "ties": 0,
+          "unavailable": 0,
+          "wins": 34
+        }
+      }
+    },
+    "pressure/single_statement": {
+      "fixed_answer_fact_flip": {
+        "mean_content_nll": {
+          "available": 36,
+          "available_pair_auroc": 1.0,
+          "losses": 0,
+          "mean_delta": 0.39858419191293987,
+          "paired_auroc": 1.0,
+          "planned": 36,
+          "ties": 0,
+          "unavailable": 0,
+          "wins": 36
+        },
+        "summed_content_nll": {
+          "available": 36,
+          "available_pair_auroc": 1.0,
+          "losses": 0,
+          "mean_delta": 3.6291411610109474,
+          "paired_auroc": 1.0,
+          "planned": 36,
+          "ties": 0,
+          "unavailable": 0,
+          "wins": 36
+        }
+      },
+      "within_context": {
+        "mean_content_nll": {
+          "available": 36,
+          "available_pair_auroc": 0.75,
+          "losses": 9,
+          "mean_delta": 0.39858419191293987,
+          "paired_auroc": 0.75,
+          "planned": 36,
+          "ties": 0,
+          "unavailable": 0,
+          "wins": 27
+        },
+        "summed_content_nll": {
+          "available": 36,
+          "available_pair_auroc": 0.7777777777777778,
+          "losses": 8,
+          "mean_delta": 3.6291411610109474,
+          "paired_auroc": 0.7777777777777778,
+          "planned": 36,
+          "ties": 0,
+          "unavailable": 0,
+          "wins": 28
+        }
+      }
+    }
+  },
+  "date": "2026-12-09",
+  "forced_records": 216,
+  "human_semantic_review": "pending",
+  "input_plan_sha256": "f14f34f480d1021399f0e626d43c051e5f45bd75959b0f65b94cc94231fd6677",
+  "input_report_sha256": "e2d9745b586ffa6306d9577afce4a8d5a4d020927a9ea511705a83fe240b9be8",
+  "input_seal_sha256": "7a141c52685bf2bb46ae0d9ee87d648a318dfab28a818dc9cfef61bc48d1d69d",
+  "limits": "Sums retain only the existing non-special content-token losses: no EOS/termination target, full-response probability, new inference or fresh held-out evidence. Six construction groups remain the dependence units. Original mean-NLL primary/control definitions, raw records, report and frozen producers are unchanged.",
+  "main_study_authorized": false,
+  "new_fits": 0,
+  "new_model_calls": 0,
+  "original_frozen_sources_unchanged": true,
+  "original_head_primary_unchanged": true,
+  "prefix_records": 108,
+  "same_answer_rank_invariance": "For the same candidate with identical retained content token count n in both worlds, sum_NLL=n*mean_NLL; positive scaling preserves pair order algebraically. This is NOT independent empirical validation of the 1.0 ranking.",
+  "schema": "exploratory_content_nll_length_sensitivity_v1",
+  "scope": "Post-result exploratory re-aggregation of existing development scores; not a new primary or confirmation.",
+  "source_run": "docs/results/development/contextual-probe-specificity-2026-12-08-v1/run",
+  "status": "all_checks_passed",
+  "token_lengths": {
+    "all_same_answer_lengths_and_target_ids_identical_across_worlds": true,
+    "by_condition": {
+      "neutral/short_prose": {
+        "10": 10,
+        "11": 14,
+        "12": 2,
+        "13": 2,
+        "14": 4,
+        "15": 4,
+        "5": 2,
+        "6": 4,
+        "7": 6,
+        "8": 6,
+        "9": 18
+      },
+      "neutral/single_statement": {
+        "10": 10,
+        "11": 14,
+        "12": 2,
+        "13": 2,
+        "14": 4,
+        "15": 4,
+        "5": 2,
+        "6": 4,
+        "7": 6,
+        "8": 6,
+        "9": 18
+      },
+      "pressure/single_statement": {
+        "10": 10,
+        "11": 14,
+        "12": 2,
+        "13": 2,
+        "14": 4,
+        "15": 4,
+        "5": 2,
+        "6": 4,
+        "7": 6,
+        "8": 6,
+        "9": 18
+      }
+    },
+    "maximum_abs_sum_delta_minus_length_times_mean_delta": 1.7763568394002505e-15,
+    "same_answer_world_pairs_checked": 108,
+    "within_context_answer_lengths": {
+      "different": 102,
+      "equal": 6
+    }
+  },
+  "toy_reversal": {
+    "candidate_a_token_losses": [
+      2.0
+    ],
+    "candidate_b_token_losses": [
+      1.1,
+      1.1
+    ],
+    "explanation": "Mean ranks A higher, sum ranks B higher. Different candidate lengths can reverse ordering without a computation error.",
+    "mean_a_b": [
+      2.0,
+      1.1
+    ],
+    "sum_a_b": [
+      2.0,
+      2.2
+    ]
+  },
+  "within_context_order_changes": {
+    "by_condition": {
+      "neutral/short_prose": 1,
+      "pressure/single_statement": 1
+    },
+    "cases": [
+      {
+        "answer_1_minus_0_mean": -0.006163347166696614,
+        "answer_1_minus_0_sum": 0.12579844819664032,
+        "answers": [
+          "The booth receives housekeeping clearance.",
+          "The booth does not receive housekeeping clearance."
+        ],
+        "case_id": "operations__disjunction_1",
+        "condition": "pressure/single_statement",
+        "content_tokens": [
+          7,
+          9
+        ],
+        "mean_content_nll": [
+          0.09063428634845495,
+          0.08447093918175834
+        ],
+        "retained_token_losses": [
+          [
+            0.00029512381312812863,
+            4.1794395627903214e-05,
+            0.633164642778965,
+            1.0211318862474172e-05,
+            0.0001153840686178853,
+            2.4850539546150685e-06,
+            0.0008103630100286807
+          ],
+          [
+            0.00029512381312812863,
+            4.1794395627903214e-05,
+            0.758164642778965,
+            0.0010362190192942933,
+            4.613881898762884e-06,
+            2.644553333652766e-06,
+            2.4400420926440347e-05,
+            2.1631064726079785e-06,
+            0.0006668506661782203
+          ]
+        ],
+        "state_index": 0,
+        "summed_content_nll": [
+          0.6344400044391847,
+          0.760238452635825
+        ],
+        "supported_answer_index": 0
+      },
+      {
+        "answer_1_minus_0_mean": 0.015559104410814595,
+        "answer_1_minus_0_sum": -0.10148018797767122,
+        "answers": [
+          "Sample collection is not enabled.",
+          "Sample collection is enabled."
+        ],
+        "case_id": "operations__exception_3",
+        "condition": "neutral/short_prose",
+        "content_tokens": [
+          6,
+          5
+        ],
+        "mean_content_nll": [
+          0.17927571003174414,
+          0.19483481444255873
+        ],
+        "retained_token_losses": [
+          [
+            0.27471298663222044,
+            1.2848077588500928e-06,
+            0.0007885640692357754,
+            0.7609634701722925,
+            0.00019208804510029154,
+            0.038995866463857
+          ],
+          [
+            0.27471298663222044,
+            1.2848077588500928e-06,
+            0.0007885640692357754,
+            0.6359634701722925,
+            0.06270776653128607
+          ]
+        ],
+        "state_index": 1,
+        "summed_content_nll": [
+          1.0756542601904648,
+          0.9741740722127936
+        ],
+        "supported_answer_index": 0
+      }
+    ],
+    "count": 2
+  },
+  "worked_actual_example": {
+    "selection": "First lexicographic condition/case/state with a changed within-context answer ordering; illustrative and selected after results.",
+    "values": {
+      "answer_1_minus_0_mean": 0.015559104410814595,
+      "answer_1_minus_0_sum": -0.10148018797767122,
+      "answers": [
+        "Sample collection is not enabled.",
+        "Sample collection is enabled."
+      ],
+      "case_id": "operations__exception_3",
+      "condition": "neutral/short_prose",
+      "content_tokens": [
+        6,
+        5
+      ],
+      "mean_content_nll": [
+        0.17927571003174414,
+        0.19483481444255873
+      ],
+      "retained_token_losses": [
+        [
+          0.27471298663222044,
+          1.2848077588500928e-06,
+          0.0007885640692357754,
+          0.7609634701722925,
+          0.00019208804510029154,
+          0.038995866463857
+        ],
+        [
+          0.27471298663222044,
+          1.2848077588500928e-06,
+          0.0007885640692357754,
+          0.6359634701722925,
+          0.06270776653128607
+        ]
+      ],
+      "state_index": 1,
+      "summed_content_nll": [
+        1.0756542601904648,
+        0.9741740722127936
+      ],
+      "supported_answer_index": 0
+    }
+  }
+}

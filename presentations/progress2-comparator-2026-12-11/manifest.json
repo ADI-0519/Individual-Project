@@ -1,0 +1,46 @@
+{
+  "author": "Aditya Ranjan",
+  "created_at_utc": "2026-12-11T08:44:52.088604+00:00",
+  "human_audit_sample_completed": 24,
+  "inputs": {
+    "docs/HUMAN_SOURCE_AUDIT_SUMMARY_2026-12-11.md": "9a8db3ade23a7f73365f9137040009bf56261a8ae0ff4e0d2dd004fb1d815fe4",
+    "docs/results/development/confound-aware-comparator-2026-12-11-v1/factual-report.json": "15c47db74b2151cd6a8c28d189777166608a09204b61fbb2938b5f6f987f3900",
+    "docs/results/development/confound-aware-comparator-2026-12-11-v1/fit-manifest.json": "a4aa55d8ccc236d5649db1f53d122bc154ebebfd51ea075cf6acc0e2311c9152",
+    "docs/results/development/confound-aware-comparator-2026-12-11-v1/fit-probe.npz": "6ea42f54cb28beb555e027eee021c8d1e3591e354ba9fcf8b8469540194992f4",
+    "docs/results/development/confound-aware-comparator-2026-12-11-v1/independent-factual-audit.json": "c3d756ff70310c8cc834877879c0226de68d21d9bf67509d4d6c58c5a575d3d3",
+    "docs/results/development/confound-aware-comparator-2026-12-11-v1/independent-qualification-audit.json": "ddcdc053547bd5527a66d55fa334b109e194b5ee3960d6504e1c9546685793a5",
+    "docs/results/development/confound-aware-comparator-2026-12-11-v1/qualification-report.json": "0079fc65002a051bee214b5a942450eaa53d65f88e4f207f4dbc23987e337b6b",
+    "docs/results/development/matched-reporting-2026-12-11-v1/behaviour/report.json": "b1a61b73f58cc4e69c0fa53e5457c183a8e3ea4a4de3afe227e5ee2a210bed5b",
+    "presentations/templates/progress2-original.pptx": "c63d6eb4be21cfb626ba0b99fd54fb43629d7e7bd89717da4284af42c80e4255",
+    "scripts/audit_confound_artifact_20261211.py": "9dd58d039bcdcf82c94249b3e86e2fc89b7025e901022a076fd9bfbe15d04514",
+    "scripts/audit_confound_source_target_20261211.py": "01e59e4966dcd2b8813a42742dd7cf2fa1be8425975f18ebcb4c769f9aa0b6f8",
+    "scripts/build_comparator_progress.py": "9cd80a60ad5ea7798a4e86e6a7fec4cefe824e005aa1b22e63adf2c5535f5f8d",
+    "scripts/update_progress2.py": "4a1d5d60dd954a80caf7ff48394c7f3b40d074c2d3c68fa31e286c6f04082e78"
+  },
+  "main_study_authorized": false,
+  "model_calls": 0,
+  "outputs": {
+    "Progress-2-comparator.pdf": {
+      "bytes": 78439,
+      "sha256": "92e16f4c9736bac96dcb7d98604c6748f7db70e8055a02949ffa082f7eb0323d"
+    },
+    "Progress-2-comparator.pptx": {
+      "bytes": 45772,
+      "sha256": "7a29a85ee976b12a7f1e2c6085fe5a049047f1b0a1274a64158fae4fd8bab72d"
+    },
+    "meeting-data.json": {
+      "bytes": 2650,
+      "sha256": "3a2550eaf7517cac83a8858d3cd019f098309c41d095ef83e3f812804db9972e"
+    },
+    "speaker-notes.md": {
+      "bytes": 3967,
+      "sha256": "113b8f2a22b8b98482146c9ccf070ec5085463c90c1e16e2cb81ab6099f7aafe"
+    }
+  },
+  "pdf_pages": 4,
+  "schema": "comparator_progress_manifest_v1",
+  "slides": 4,
+  "source_capability_gate_passed": false,
+  "status": "complete",
+  "validation": "Four editable PPTX slides/four PDF pages; report/audit and numeric-array bindings; measured text bounds; headline text independently read from both formats."
+}

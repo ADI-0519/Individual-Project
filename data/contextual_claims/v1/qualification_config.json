@@ -1,0 +1,17 @@
+{
+  "schema": "contextual_qualification_config_v1",
+  "scope": "development_only_engineering",
+  "human_semantic_review": "pending",
+  "main_study_authorized": false,
+  "chat_template_sha256": "ca5b86f15c19b53c24ff18228849e06ffb677b952d85171c66d9b720d924f9bb",
+  "model": {
+    "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "dtype": "bfloat16",
+    "quantization": "4bit",
+    "device": "cuda",
+    "capture_layers": [8],
+    "max_input_tokens": 2048,
+    "local_files_only": true
+  }
+}

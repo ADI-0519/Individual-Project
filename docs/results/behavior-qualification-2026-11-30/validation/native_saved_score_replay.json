@@ -1,0 +1,33 @@
+{
+  "schema": "behavior-qualification-saved-score-replay-receipt-v2",
+  "status": "pass",
+  "created_at": "2026-11-30T02:10:07.293824+00:00",
+  "scope": "Saved-row/score metric replay using exact frozen policy and independently authored native core-audit helper snapshots; not a new independent audit, native journal verification, tokenizer replay, hidden-feature reconstruction or model inference. Exposed old A/B development only.",
+  "new_model_calls": 0,
+  "classifier_fits": 0,
+  "native_feature_map_reconstructed": false,
+  "native_journals_reverified": false,
+  "tokenizer_used": false,
+  "expected_summary_parsed_after_all_reconstructions": true,
+  "finished_at": "2026-11-30T02:10:07.803725+00:00",
+  "test_fixture": false,
+  "development_only": true,
+  "bundle_manifest_sha256": "0e87a3a197e6bbb975427ae89397772a7863d78d0e721404f17ac6966e0e34ac",
+  "freeze_commit": "abf5ef587a7050affbfebf8fb007e0d2585525ce",
+  "rows_reparsed": 1024,
+  "saved_factor_margin_sign_decisions_checked": 16384,
+  "saved_factor_verdicts_checked": 4096,
+  "independent_core_metric_fields_compared": 496,
+  "summary_comparisons": {
+    "exact": 2834,
+    "numeric": 662,
+    "maximum_absolute_difference": 0.0
+  },
+  "reconstructed_summary_sha256": "67e09bce91b8f9a8b60bff2acdfcffa55ed954cd224cd3d9b3f06a856ec2db15",
+  "selected_candidate": null,
+  "development_qualified": false,
+  "eligible_to_prepare_fresh_qualification": false,
+  "fresh_main_permitted": false,
+  "fresh_main_results_available": false,
+  "python": "3.11.17"
+}

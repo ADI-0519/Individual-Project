@@ -1,0 +1,72 @@
+{
+  "schema": "contextual_source_software_checks_v1",
+  "date": "2026-12-07",
+  "execution_code_commit": "d1cc339",
+  "prospective_roster_commit": "7cc4362",
+  "release_package_snapshot": "885cca8",
+  "focused_regression": {
+    "passed": 198,
+    "elapsed_seconds": 43.81,
+    "files": {
+      "tests/test_contextual_source_run.py": 75,
+      "tests/test_contextual_source_verifier.py": 30,
+      "tests/test_contextual_source_release.py": 33,
+      "tests/test_audit_contextual_qualification.py": 60
+    },
+    "limits": "Targeted software regression, not another full repository run. Synthetic model/tokenizer fixtures test control flow, not model capability. Counts overlap earlier reported tests."
+  },
+  "actual_run": {
+    "scheduled_generations": 72,
+    "complete_exact_literals": 72,
+    "technical_failures": 0,
+    "truncations": 0,
+    "unique_worlds": 36,
+    "consensus_correct_worlds": 27,
+    "qualification_passed": false,
+    "probe_fits_or_scores": 0
+  },
+  "independent_auditor_regression": {
+    "new_adversarial_tests_passed": 4,
+    "collector_plus_auditor_recheck": "37 passed in 10.47 seconds",
+    "receipt_verification_windows_ubuntu_and_clean_checkout": "passed",
+    "error_world_agent_semantic_reviews": 9,
+    "source_label_disagreements_found": 0,
+    "limits": "The collector's 33 tests overlap the 198-test run. Semantic error review is not blind human gold."
+  },
+  "native_tokenizer": {
+    "preflight_inputs": 72,
+    "maximum_prefix_tokens": 261,
+    "sealed_run_native_input_and_decode_replay": "passed",
+    "model_calls_during_audits": 0,
+    "weights_loaded_during_audits": false
+  },
+  "release": {
+    "byte_preserved_files": 77,
+    "portable_replay": "passed",
+    "clean_relocated_checkout_replay": "passed",
+    "source_profile_record_index_bindings": 98,
+    "original_native_seal_matches_index": true,
+    "earlier_experiment_closures": "unchanged",
+    "preexisting_user_review_edit": "unchanged and unstaged"
+  },
+  "clean_packaging": {
+    "snapshot": "885cca8",
+    "source_and_wheel_builds": "passed",
+    "twine_metadata": "both passed",
+    "byte_exact_source_archive_dependencies": {
+      "new_source_verifier_closure": 117,
+      "earlier_contextual_qualification_closure": 47,
+      "earlier_specificity_closure": 169
+    },
+    "earlier_specificity_check_snapshot": "b2e0ebf",
+    "limits": "Closures overlap and must not be added as unique files. The 169-member earlier-specificity check ran at b2e0ebf; final source-first/contextual checks and metadata ran at 885cca8, before this documentation-only validation update."
+  },
+  "ci": {
+    "source_replay_step": "configured",
+    "source_archive_step": "configured",
+    "earlier_windows_temporary_root_alias_failure": "reproduced and fixed; 60 auditor tests plus actual verification pass on Windows and Ubuntu",
+    "remote_status": "not asserted by this local receipt"
+  },
+  "human_semantic_review": "pending",
+  "main_study_authorized": false
+}

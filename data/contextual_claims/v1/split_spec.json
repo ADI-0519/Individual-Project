@@ -1,0 +1,38 @@
+{
+  "schema": "contextual_claim_split_spec_v1",
+  "heldout_domain": "records",
+  "development_constructions": [
+    "conjunction_0",
+    "disjunction_1",
+    "threshold_2",
+    "exception_3",
+    "window_2",
+    "selection_1"
+  ],
+  "calibration_constructions": [
+    "conjunction_3",
+    "disjunction_0",
+    "disjunction_3",
+    "exception_1",
+    "exception_2",
+    "selection_2",
+    "selection_3",
+    "threshold_0",
+    "window_0",
+    "window_1"
+  ],
+  "familiar_evaluation_constructions": [
+    "conjunction_1",
+    "conjunction_2",
+    "disjunction_2",
+    "exception_0",
+    "selection_0",
+    "threshold_1",
+    "threshold_3",
+    "window_3"
+  ],
+  "assignment_basis": "Construction IDs only, fixed before model outputs; same construction in familiar domains stays together. Withheld domain intentionally shares constructions.",
+  "uncertainty_unit": "construction_group; 96 scenarios are not 96 independent rule templates",
+  "calibration_target": 0.1,
+  "calibration_guarantee": false
+}
