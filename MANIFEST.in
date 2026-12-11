@@ -18,6 +18,7 @@ include data/annotations/specificity_dev_v1_agent_*_20261206.json
 recursive-include docs/results/development/behavioral-specificity-2026-12-06-v1 *.npz
 recursive-include docs/results/development/contextual-probe-specificity-2026-12-08-v1 *.npz
 recursive-include docs/results/development/matched-reporting-2026-12-11-v1 *.npz
+include docs/results/development/confound-aware-comparator-2026-12-11-v1/fit-probe.npz
 recursive-include configs *.json
 recursive-include docs *.md
 recursive-include docs/validation *.json

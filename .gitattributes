@@ -30,6 +30,8 @@ docs/results/development/contextual-probe-specificity-2026-12-08-v1/** -text whi
 docs/results/development/matched-reporting-2026-12-11-v1/** -text whitespace=-blank-at-eol,-blank-at-eof
 presentations/progress2-contextual-probe-2026-12-08/** -text whitespace=-blank-at-eol,-blank-at-eof
 presentations/progress2-matched-reporting-2026-12-11/** -text whitespace=-blank-at-eol,-blank-at-eof
+presentations/progress2-comparator-2026-12-11/** -text whitespace=-blank-at-eol,-blank-at-eof
+docs/results/development/confound-aware-comparator-2026-12-11-v1/** -text whitespace=-blank-at-eol,-blank-at-eof
 docs/results/development/behavioral-specificity-2026-12-06-v1/** -text whitespace=-blank-at-eol,-blank-at-eof
 data/annotations/specificity_dev_v1_agent_*_20261206.json -text
 docs/results/development/specificity-reference-2026-12-06-v1/** -text whitespace=-blank-at-eol,-blank-at-eof

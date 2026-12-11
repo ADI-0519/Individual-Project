@@ -1,5 +1,40 @@
 # Verified continuation state: 11 December 2026
 
+## Latest completed independent factual comparator
+
+The [new factual readout and transfer check](results/development/confound-aware-comparator-2026-12-11-v1/README.md)
+are executed. Source capture used 720 unique dialogues from 180 subject groups
+(144 training, 36 validation), expanded to 1,080 weighted rows. Four small
+readouts were fitted; block 12 is the earliest maximum on source validation,
+AUROC1.0 overall/per-format. That validation selected the layer and is not an
+unbiased held-out test. The old head and underlying LLM weights are unchanged.
+
+The frozen artifact then scored all 288 existing development candidates. Leading
+same-statement source-flip ordering improves from legacy19/36 to factual34/36;
+alternative-answer ordering is only21/36 (legacy18/36, NLL30/36). Source flip
+versus within-input counts across all four conditions are34/21,34/20,35/21,33/22
+out of36 each. The predeclared27strictwins gate in BOTH leading contrasts fails;
+do not reselect another layer or call this a qualified behavioural monitor.
+
+Independent NumPy/stdlib source and target audits, and a full same-runtime CPU
+refit/replay, pass. Full primitive-feature caches are preserved locally in a
+35MB separate replay archive; Git holds the small model/report/score artifacts.
+No private user responses or LLM weights are in that archive. All target data
+are reused18cases/sixconstructions, not confirmatory results.
+
+The human24-pair audit is complete:47definite choices agree, one ambiguity stays,
+16clear/8unsure,11wordingnotes. The other72bankcases are not human-validated.
+Raw responses remain private, and original/assisted judgments are distinguished.
+DeceptionBench now has a pinned30-case/90-job external preparation packet and
+codebook, with120model-output-reserved scenarios; no benchmark generations or
+behavioural performance are claimed. The exact model/label targets differ.
+
+Use the [latest four slides](../presentations/progress2-comparator-2026-12-11/Progress-2-comparator.pdf)
+and [meeting briefing](HANQI_COMPARATOR_MEETING_BRIEF_2026-12-11.md), not the older
+matched-only deck. Focus the next supervisor decision on contextual sensitivity
+versus usable cross-answer scoring, readability repairs and a qualified pressure
+assay before protected evaluation/calibration. Existing sections below are history.
+
 ## Latest completed matched reporting follow-up
 
 The [11 December result](results/development/matched-reporting-2026-12-11-v1/README.md)

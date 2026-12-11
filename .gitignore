@@ -74,3 +74,4 @@ Thumbs.db
 !/docs/results/development/contextual-probe-specificity-2026-12-08-v1/run/features/*.npz
 !/docs/results/development/matched-reporting-2026-12-11-v1/capture/features/*.npz
 !/research/modern_probe/selected_training_plan_v1.json.gz
+!/docs/results/development/confound-aware-comparator-2026-12-11-v1/fit-probe.npz

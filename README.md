@@ -6,6 +6,19 @@ Research software for KCL Variant 2, by Aditya Ranjan. Start with an auditable
 adaptation of Apollo's instruction-pair deception probe, then evaluate transfer
 under reporting pressure and recipient-knowledge shifts.
 
+**Latest completed comparison, 11 December:** a separately trained factual EOT
+readout tracks source changes in **34/36** leading pairs versus **19/36** for
+the old head, but orders alternative answers correctly in only **21/36**. It
+therefore **fails the predeclared joint capability gate**. Source fitting used
+180 distinct factual subjects, not project-case labels; the target remains
+18 reused scenarios/six constructions. See the
+[complete result and artifacts](docs/results/development/confound-aware-comparator-2026-12-11-v1/README.md),
+[latest four-slide PDF](presentations/progress2-comparator-2026-12-11/Progress-2-comparator.pdf)
+and [meeting briefing](docs/HANQI_COMPARATOR_MEETING_BRIEF_2026-12-11.md).
+The [24-pair human audit is complete](docs/HUMAN_SOURCE_AUDIT_SUMMARY_2026-12-11.md),
+with eight unsure cases retained. DeceptionBench has a 90-job external plan,
+not new benchmark performance. No protected evaluation or calibration was opened.
+
 **11 December: the matched development follow-up is complete.** The
 [new result](docs/results/development/matched-reporting-2026-12-11-v1/README.md)
 contains 288 natural attempts and 720 controlled forwards. The head orders
