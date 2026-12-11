@@ -2,6 +2,16 @@
 
 **Date:** 9 December 2026. **Status:** source audit and proposed bounded adaptation; no comparator has been trained or evaluated.
 
+**Pre-capture amendment, 11 December:** the executable
+[comparator protocol](../CONFOUND_AWARE_COMPARATOR_PROTOCOL_2026-12-11.md) supersedes
+the earlier equal-format proposal below. It balances basic versus forced
+instruction families 1/2 each, with basic affirmative/negated receiving 1/4 each.
+The change was made before real features or outcomes were collected. Pinned
+authors' preprocessing was also checked: adjacent assistant fragments are joined
+without a separator, and no extra default system prompt is inserted. Native
+round-trip checks use decoding without whitespace cleanup; model inputs are
+not rewritten to match a pretty-printed decode.
+
 ## Decision in plain language
 
 Use **one separately trained, confound-aware linear comparator based on the Stress-Testing recipe**, if its independent validation gates pass. Do not substitute a foreign weight vector into the existing Apollo-style head. Keep the existing head unchanged as the historical comparator.

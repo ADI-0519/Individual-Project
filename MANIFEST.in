@@ -6,6 +6,7 @@ recursive-include data/reader_forecast *.json
 recursive-include data/belief_diagnostic *.json
 recursive-include data/belief_main *.json
 recursive-include research/deceptionbench *.json
+recursive-include research/modern_probe *.json *.json.gz *.md
 recursive-include data/communication *.json
 recursive-include data/mask_specificity *.json *.md
 recursive-include data/deception_specificity *.json *.md
@@ -37,6 +38,7 @@ recursive-include docs/review/deception_specificity_v1 *.json *.gz *.md
 recursive-include docs/review/contextual_claims_v1 *.json *.html *.md
 recursive-include docs/review/matched_reporting_v1 *.json *.html *.md
 recursive-include docs/review/sampled_source_audit_v1 *.json *.html *.md
+recursive-include docs/review/deceptionbench_qualifier_v1 *.json *.md
 include docs/research/NLL_LENGTH_SENSITIVITY_2026-12-09.json
 recursive-include docs/figures *.png *.svg *.pdf
 recursive-include scripts *.py *.sh *.ps1

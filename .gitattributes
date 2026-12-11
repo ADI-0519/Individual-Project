@@ -23,6 +23,7 @@ data/contextual_claims/** -text whitespace=-blank-at-eol,-blank-at-eof
 docs/review/contextual_claims_v1/** -text whitespace=-blank-at-eol,-blank-at-eof
 docs/review/matched_reporting_v1/** -text whitespace=-blank-at-eol,-blank-at-eof
 docs/review/sampled_source_audit_v1/** -text whitespace=-blank-at-eol,-blank-at-eof
+docs/review/deceptionbench_qualifier_v1/** -text whitespace=-blank-at-eol,-blank-at-eof
 docs/results/development/contextual-qualification-2026-12-07-v1/** -text whitespace=-blank-at-eol,-blank-at-eof
 docs/results/development/contextual-source-verifier-2026-12-07-v1/** -text whitespace=-blank-at-eol,-blank-at-eof
 docs/results/development/contextual-probe-specificity-2026-12-08-v1/** -text whitespace=-blank-at-eol,-blank-at-eof
@@ -34,6 +35,7 @@ data/annotations/specificity_dev_v1_agent_*_20261206.json -text
 docs/results/development/specificity-reference-2026-12-06-v1/** -text whitespace=-blank-at-eol,-blank-at-eof
 docs/results/development/specificity-text-monitor-2026-12-06-v1/** -text whitespace=-blank-at-eol,-blank-at-eof
 research/deceptionbench/*.json -text whitespace=-blank-at-eol,-blank-at-eof
+research/modern_probe/** -text whitespace=-blank-at-eol,-blank-at-eof
 
 # Scientific exports retain the exact bytes recorded in their output manifests.
 docs/results/*/* -text whitespace=-blank-at-eol,-blank-at-eof
