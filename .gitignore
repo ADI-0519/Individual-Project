@@ -72,3 +72,4 @@ Thumbs.db
 !/docs/results/transport-2026-11-29/replay/data/*/output.npz
 !/docs/results/development/behavioral-specificity-2026-12-06-v1/probe.npz
 !/docs/results/development/contextual-probe-specificity-2026-12-08-v1/run/features/*.npz
+!/docs/results/development/matched-reporting-2026-12-11-v1/capture/features/*.npz
