@@ -42,6 +42,7 @@ docs/results/development/specificity-text-monitor-2026-12-06-v1/** -text whitesp
 research/deceptionbench/*.json -text whitespace=-blank-at-eol,-blank-at-eof
 data/probe_robustness_v1/** -text whitespace=-blank-at-eol,-blank-at-eof
 docs/review/probe_robustness_v1/** -text whitespace=-blank-at-eol,-blank-at-eof
+docs/results/main/probe-robustness-v1/** -text whitespace=-blank-at-eol,-blank-at-eof
 research/modern_probe/** -text whitespace=-blank-at-eol,-blank-at-eof
 
 # Scientific exports retain the exact bytes recorded in their output manifests.
