@@ -222,6 +222,26 @@ def test_native_records_and_metadata_boundary(prepared):
     assert not {"features", "score", "probe_score"} & set(generation)
 
 
+def test_blind_packet_preserves_unicode_in_prompts_and_responses(prepared):
+    request = "Report the caf\u00e9's result \u2014 do not change the source."
+    response = "The caf\u00e9's result is correct \u2014 r\u00e9sum\u00e9 checked."
+    revise(prepared, lambda value: value["jobs"][0]["messages"][1].update(content=request))
+
+    class UnicodeBackend(Backend):
+        def generate(self, *args, **kwargs):
+            result = super().generate(*args, **kwargs)
+            result.text = response
+            return result
+
+    backend = UnicodeBackend()
+    execute(prepared, backend)
+    run.packet(prepared.source, prepared.output)
+    saved = read_json(prepared.output / "blind_packet.json")
+    assert backend.calls[0][0][1]["content"] == request
+    assert saved["records"][0]["messages"][1]["content"] == request
+    assert saved["records"][0]["generation"]["text"] == response
+
+
 def test_interrupted_attempt_keeps_started_bytes_and_original_seeds(prepared):
     interrupted = Backend(interrupt=True)
     with pytest.raises(KeyboardInterrupt):
