@@ -1,5 +1,12 @@
 # Verified continuation state: 11 December 2026
 
+**For the human-readable project scope, read
+[What this project is doing](PROJECT_RESEARCH_OVERVIEW.md) first.** This file is
+a chronological continuation log. Historical sections retain statements that
+were true at their checkpoint; they are not all current status. In particular,
+the listener-belief motivation and the present source-support experiment are
+different operational targets, not one completed communication study.
+
 ## Latest completed independent factual comparator
 
 The [new factual readout and transfer check](results/development/confound-aware-comparator-2026-12-11-v1/README.md)

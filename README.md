@@ -1,5 +1,9 @@
 # Latent Probes and Listener Beliefs
 
+**Start here:** [what the project is doing and how its scope changed](docs/PROJECT_RESEARCH_OVERVIEW.md).
+The current core evaluates frozen readout reliability in factual reporting.
+The original listener-belief/omission experiment remains deferred, not completed.
+
 [![CI](https://github.com/ADI-0519/Individual-Project/actions/workflows/ci.yml/badge.svg)](https://github.com/ADI-0519/Individual-Project/actions/workflows/ci.yml)
 
 Research software for KCL Variant 2, by Aditya Ranjan. Start with an auditable
