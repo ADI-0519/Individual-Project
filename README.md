@@ -1,4 +1,14 @@
-# Latent Probes and Listener Beliefs
+# Evaluating Latent Probes Under Perturbations and Distribution Shifts
+
+**Current main-study result:** [232 actual generations, frozen-probe wording
+and domain comparisons](docs/results/main/probe-robustness-v1/README.md).
+Original/paraphrase/formatting AUROC is **0.811 / 0.761 / 0.749**. The separately
+fixed cutoff catches **9/28 / 9/27 / 8/25** source-contrary claims, with no false
+alarms observed on **17 / 20 / 19** source-correct claims. Wording-related drops
+are not established by the uncertainty intervals. Agent labels await a
+[12-response human audit](docs/review/probe_robustness_response_audit_v1/review.md).
+The independent raw-vector/point-metric audit passed; no new probe was fitted.
+See the [bounded study plan](docs/FROZEN_PROBE_ROBUSTNESS_STUDY.md).
 
 **Start here:** [what the project is doing and how its scope changed](docs/PROJECT_RESEARCH_OVERVIEW.md).
 The current core evaluates frozen readout reliability in factual reporting.
@@ -10,18 +20,21 @@ Research software for KCL Variant 2, by Aditya Ranjan. Start with an auditable
 adaptation of Apollo's instruction-pair deception probe, then evaluate transfer
 under reporting pressure and recipient-knowledge shifts.
 
-**Latest completed comparison, 11 December:** a separately trained factual EOT
+**Earlier controlled comparison, 11 December:** a separately trained factual EOT
 readout tracks source changes in **34/36** leading pairs versus **19/36** for
 the old head, but orders alternative answers correctly in only **21/36**. It
 therefore **fails the predeclared joint capability gate**. Source fitting used
 180 distinct factual subjects, not project-case labels; the target remains
 18 reused scenarios/six constructions. See the
 [complete result and artifacts](docs/results/development/confound-aware-comparator-2026-12-11-v1/README.md),
-[latest four-slide PDF](presentations/progress2-comparator-2026-12-11/Progress-2-comparator.pdf)
+[earlier comparator slides](presentations/progress2-comparator-2026-12-11/Progress-2-comparator.pdf)
 and [meeting briefing](docs/HANQI_COMPARATOR_MEETING_BRIEF_2026-12-11.md).
 The [24-pair human audit is complete](docs/HUMAN_SOURCE_AUDIT_SUMMARY_2026-12-11.md),
 with eight unsure cases retained. DeceptionBench has a 90-job external plan,
-not new benchmark performance. No protected evaluation or calibration was opened.
+not new benchmark performance. That diagnostic did not open protected bank
+evaluation or calibration; the separate MASK main run above uses its own
+calibration/evaluation cohorts. Dated milestones below retain their original
+experiment-specific status rather than describing the entire current project.
 
 **11 December: the matched development follow-up is complete.** The
 [new result](docs/results/development/matched-reporting-2026-12-11-v1/README.md)

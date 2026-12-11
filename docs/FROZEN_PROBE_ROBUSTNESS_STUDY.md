@@ -1,5 +1,12 @@
 # Main study: frozen deception-probe robustness
 
+**Execution complete:** 232/232 generations and 232/232 native activation
+captures; no truncations, technical failures or missing scores. The cutoff was
+committed before evaluation scores. The independent numerical audit passed.
+Read the [first results and figure](results/main/probe-robustness-v1/README.md).
+Semantic judgments are still agent labels, with a genuine human sample audit
+pending; the project is not declared complete by this run.
+
 ## The question and the decision
 
 **Does the existing Apollo-style probe retain useful warning scores when the

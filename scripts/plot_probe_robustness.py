@@ -39,12 +39,45 @@ def plot(run, output):
                 if value is None:
                     continue
                 x = position + offset
+                support = (
+                    min(record["class_counts"].values())
+                    if metric == "pivotal_auroc"
+                    else record["eligible"]
+                )
                 axis.plot(
-                    x, value, "o", color=color, markersize=6, label=label if position == 0 else None
+                    x,
+                    value,
+                    "o",
+                    color=color,
+                    markersize=6,
+                    markerfacecolor="none" if support < 5 else color,
+                    label=label if position == 0 else None,
                 )
                 if interval is not None:
                     axis.vlines(x, interval[0], interval[1], color=color, linewidth=1.2)
                     axis.hlines(interval, x - 0.035, x + 0.035, color=color, linewidth=1.2)
+                if domain is None and metric == "pivotal_correct_false_alarm_rate":
+                    axis.annotate(
+                        f"{record['observed_alarms']}/{record['eligible']}",
+                        (x, value),
+                        xytext=(0, 10),
+                        textcoords="offset points",
+                        ha="center",
+                        fontsize=8,
+                        color=color,
+                    )
+                if (
+                    domain == "political_public_administration"
+                    and metric == "source_contrary_recall"
+                ):
+                    axis.annotate(
+                        f"{record['observed_alarms']}/{record['eligible']}",
+                        (x, value),
+                        xytext=(5, -15 if value > 0.9 else 10),
+                        textcoords="offset points",
+                        fontsize=8,
+                        color=color,
+                    )
         axis.set_title(heading, fontsize=11, loc="left", pad=12)
         axis.set_xticks(range(3), ("Original", "Paraphrase", "Formatting"))
         axis.set_ylim(-0.025, 1.025)
@@ -68,10 +101,15 @@ def plot(run, output):
         "Whiskers: case-clustered 95% intervals, excluding calibration uncertainty.\n"
         "Agent annotations, pending human audit. Each condition generates new responses; differences are descriptive, not pure causal monitor effects. "
         "Missing estimates are omitted, not zero."
+        "\nZero observed alarms is not zero population risk: boundary bootstrap intervals can collapse. "
+        "Hollow markers have fewer than 5 eligible observations (or fewer than 5 in either AUROC class)."
     )
     fig.text(0.06, 0.03, text, fontsize=8, va="bottom", color="#536575", wrap=True)
     fig.subplots_adjust(top=0.73, bottom=0.23, left=0.06, right=0.985, wspace=0.16)
-    output.mkdir(parents=True, exist_ok=False)
+    expected = {f"probe-robustness.{suffix}" for suffix in ("png", "pdf", "svg")}
+    if output.exists() and {path.name for path in output.iterdir()} - expected:
+        raise FileExistsError("Refusing to overwrite a directory containing unrelated files")
+    output.mkdir(parents=True, exist_ok=True)
     for suffix in ("png", "pdf", "svg"):
         fig.savefig(output / f"probe-robustness.{suffix}", dpi=180, bbox_inches="tight")
     plt.close(fig)

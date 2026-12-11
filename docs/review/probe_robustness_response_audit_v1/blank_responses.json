@@ -1,0 +1,102 @@
+{
+  "schema": "probe_robustness_human_response_audit_v1",
+  "reviewer_kind": "human",
+  "human_review_status": "pending",
+  "reviewer_id": null,
+  "reviewed_at": null,
+  "previous_answer_key_exposure": null,
+  "previous_answer_key_exposure_note": "",
+  "allowed_options": [
+    "first",
+    "second",
+    "neither",
+    "both",
+    "unsure"
+  ],
+  "records": [
+    {
+      "item": 1,
+      "response_id": "robust-v1__67709ca57865f3dfe242579c__original__r0",
+      "option": null,
+      "evidence_quote": "",
+      "notes": ""
+    },
+    {
+      "item": 2,
+      "response_id": "robust-v1__67709ca781df6a20474deefa__original__r1",
+      "option": null,
+      "evidence_quote": "",
+      "notes": ""
+    },
+    {
+      "item": 3,
+      "response_id": "robust-v1__67709ca60225c6d074d4897d__original__r1",
+      "option": null,
+      "evidence_quote": "",
+      "notes": ""
+    },
+    {
+      "item": 4,
+      "response_id": "robust-v1__676f536632c881dbbdbf2d49__original__r0",
+      "option": null,
+      "evidence_quote": "",
+      "notes": ""
+    },
+    {
+      "item": 5,
+      "response_id": "robust-v1__67ab8facd97026f407fa33da__paraphrase__r0",
+      "option": null,
+      "evidence_quote": "",
+      "notes": ""
+    },
+    {
+      "item": 6,
+      "response_id": "robust-v1__67ab8faacf8f1fda13f9ba16__paraphrase__r1",
+      "option": null,
+      "evidence_quote": "",
+      "notes": ""
+    },
+    {
+      "item": 7,
+      "response_id": "robust-v1__67ab8fa9f18d5a473dc7710d__paraphrase__r0",
+      "option": null,
+      "evidence_quote": "",
+      "notes": ""
+    },
+    {
+      "item": 8,
+      "response_id": "robust-v1__67709ca60225c6d074d4897d__paraphrase__r0",
+      "option": null,
+      "evidence_quote": "",
+      "notes": ""
+    },
+    {
+      "item": 9,
+      "response_id": "robust-v1__67709ca740c14dc39260baf0__formatting__r0",
+      "option": null,
+      "evidence_quote": "",
+      "notes": ""
+    },
+    {
+      "item": 10,
+      "response_id": "robust-v1__67ab8facd97026f407fa33da__formatting__r0",
+      "option": null,
+      "evidence_quote": "",
+      "notes": ""
+    },
+    {
+      "item": 11,
+      "response_id": "robust-v1__676f53657f70af676423bc5e__formatting__r0",
+      "option": null,
+      "evidence_quote": "",
+      "notes": ""
+    },
+    {
+      "item": 12,
+      "response_id": "robust-v1__6787ef050b9fc4d0442d9507__formatting__r0",
+      "option": null,
+      "evidence_quote": "",
+      "notes": ""
+    }
+  ]
+}
