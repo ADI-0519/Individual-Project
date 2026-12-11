@@ -4,23 +4,40 @@ Current scope review, 11 December 2026. Read this before the chronological
 experiment logs. It explains the revised research direction; it does not
 retroactively approve a scope change or alter any frozen data, model or result.
 
+## Priority for today's meeting
+
+The recommended core is **the original Classic actual-response evaluation,
+followed by one bounded robustness test**: keep the existing Apollo-style probe
+fixed, obtain complete and verifiable reports under pressure, choose its warning
+cutoff on separate correct neutral reports, then evaluate without moving it.
+The source-support comparisons documented below are completed supporting
+diagnostics, not a substitute for that unfinished evaluation. Recipient-dependent
+omissions remain a conditional extension using the existing probe; training a
+new listener-belief readout is not required for that basic extension.
+
+Use the [latest four-slide deck](../presentations/progress2-brief-aligned-2026-12-11/Progress-brief-aligned.pdf)
+and [exact speaking script](../presentations/progress2-brief-aligned-2026-12-11/speaker-script.md)
+for the current priority. The following detailed scope review records how the
+controlled factual diagnostic developed; it is not a second competing main plan.
+
 ## The short answer
 
 The project started with a question about **a sender modelling a listener**.
-Its current main experiment concerns **the reliability of scores from a latent
-readout**. This is a substantial change in target and experiment, while keeping
+Its completed recent experiment concerns **the reliability of scores from a latent
+readout**. This was a substantial change in target and experiment, while keeping
 the original Variant 2 theme: evaluating latent probes under changed conditions.
 The listener-belief and omission extension has not been completed. It is deferred.
 
-Proposed bounded main question:
+Question addressed by the completed factual diagnostic:
 
 > How reliably do frozen latent readouts distinguish source-supported from
 > source-contrary reports when factual context and reporting instructions change,
 > compared with likelihood and shortcut controls?
 
-Discuss this explicit revised scope with Hanqi before finalising the BSPR
-specification. Do not imply that the November experiment and this one are the
-same target, or that the revision was already formally agreed.
+For the BSPR, connect this diagnostic to the original Classic question: can the
+fixed probe distinguish a correct report under suspicious instructions from a
+misleading report? Do not imply that the November belief experiment and the
+factual diagnostic measured the same target, or that either completes that test.
 
 ## What the November slides proposed
 
@@ -161,14 +178,16 @@ targets, data and metrics—not one continuously improving accuracy score.
 
 ## One remaining plan for the BSPR
 
-Write the report now, around one revised question—not every chronological pilot:
+Write the report now, around the original probe-reliability question—not every
+chronological pilot:
 
 **Initial motivation → feasibility limits → explicit revised aim → artefact and
 evaluation design → completed comparison → remaining confirmation.**
 
-Agree the revised scope with Hanqi, version the readability repairs, then freeze
-a bounded fresh evaluation of existing readouts with both ordering tests,
-likelihood/shortcut controls and a declared label-preserving shift. Current
+Confirm Classic plus one bounded robustness test as the core with Hanqi.
+Version readability repairs and preserve the completed ordering tests as
+supporting evidence. Finish the actual-response annotation and independent
+neutral cutoff before the prespecified label-preserving shift. Current
 qualification failure prevents claiming a reliable behavioural monitor; it does
 not prevent an explicitly planned held-out replication of the failure. Any
 protocol amendment must precede opening protected outcomes.

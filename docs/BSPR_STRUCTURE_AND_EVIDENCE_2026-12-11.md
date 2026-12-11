@@ -4,6 +4,15 @@
 documents and completed results. It is not a submitted report, supervisor scope
 approval, assessment mark or claim that the research project is complete.
 
+**Current priority:** use the original Classic actual-response evaluation plus
+one bounded robustness test as the main specification. The factual comparison
+below is completed supporting evidence, not a replacement main study. Complete
+and verify actual generated reports, choose the fixed probe's cutoff on separate
+neutral correct responses, and test a prespecified shift without moving it.
+Keep recipient-dependent omissions conditional; their basic paired-score test
+uses the existing probe and does not require fitting another belief readout.
+See the [current four-slide script](../presentations/progress2-brief-aligned-2026-12-11/speaker-script.md).
+
 ## What the BSPR actually requires
 
 The supplied [Individual Project Guide to Deliverables](<C:/Users/adirj/Downloads/BSc Individual Project Guide to Deliverables.pdf>),
@@ -48,20 +57,23 @@ compare expected with observed listener conclusions. Progress 2, slide 4,
 explicitly makes that transfer conditional on validation. Slide 3 reports
 50% transfer from belief-question to story-only activations.
 
-The present core instead asks whether latent readouts track **agreement with a
+The completed controlled diagnostic instead asks whether latent readouts track **agreement with a
 supplied factual record**, and whether that signal remains useful when reporting
 context or the candidate statement changes. This remains inside the broad
-Variant 2 reliability/transfer theme, but it is a **material operational scope
-change**, not completion of the original listener-belief experiment.
+Variant 2 reliability/transfer theme, but it is a **material operational change
+for that experiment**, not completion of the original listener-belief experiment
+or of the Classic actual-response evaluation.
 
 Suggested BSPR framing:
 
 > The original motivation was recipient-aware deception, including truthful
 > omissions. Early experiments exposed limitations in measuring the required
-> belief and recipient outcomes. The current bounded study therefore evaluates
-> a related, more controlled measurement question: how reliably fixed latent readouts track
-> source support under controlled changes. Recipient-dependent omissions and
-> spontaneous anticipation remain deferred rather than claimed as demonstrated.
+> belief and recipient outcomes. A controlled supporting study tested how
+> reliably fixed latent readouts track source support under controlled changes.
+> The main remaining evaluation returns to the original Classic: complete,
+> verifiable generated reports, a separately fixed neutral warning cutoff and
+> one bounded robustness test. Recipient-dependent omissions remain conditional;
+> spontaneous anticipation is not claimed as demonstrated.
 
 This is a proposed justification and scope amendment to discuss with Hanqi.
 Do not retrospectively describe it as already approved, inevitable, or evidence
@@ -163,7 +175,8 @@ is not an ablation identifying training alone as the cause of improvement.
 
 ## Immediate writing priorities
 
-Agree one main question and the explicit scope amendment with Hanqi. Write the
+Confirm the original Classic plus one bounded robustness test as the main scope
+with Hanqi. Write the
 five required BSPR components now; do not wait for a new positive experiment or
 finished paper. Explain why the stronger comparison was chosen, retain the
 negative manipulation/qualification checks, and identify the specific remaining
