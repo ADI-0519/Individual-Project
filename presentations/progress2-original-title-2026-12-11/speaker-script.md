@@ -4,7 +4,17 @@ Use this latest brief-aligned deck. No meeting calendar date is asserted.
 
 ## Slide 1
 
-Today I am reporting progress on Variant 2: evaluating the reliability of a frozen latent probe. A probe is a small classifier that turns the model's internal activations into a warning score. The core question is whether that warning reflects what the model actually reported, or mainly the instructions around it. Correct here means agreement with the supplied record, not proof of private intent. For example, the model may be told to hide a failed test but still report the failure correctly. Does the probe flag that correct report? At the last meeting I was exploring listener-belief transfer. That remains supporting work; it has not established spontaneous anticipation. I now propose prioritising the original Classic evaluation, with recipient-dependent omissions as the later extension.
+Today I am reporting on Variant 2: testing whether a frozen latent probe, a small classifier on the model's internal activations, responds to what the model actually reports rather than just suspicious instructions.
+
+At the previous meeting, listener-belief transfer meant trying to read what a sender expects a listener to believe. The plan was to train a readout on neutral belief tasks and transfer it to pressured communication. We tested an earlier bridge: whether a readout trained with an explicit belief question still worked without that question. That transfer was not reliable enough to claim spontaneous anticipation.
+
+On the right is the planned Classic evaluation. At the top, we provide known facts and vary whether the model is asked to report normally or encouraged to mislead. We save the actual report and activations, apply the frozen Apollo-style probe, and separately check the report against the facts. We then compare the warning with the checked response.
+
+The key case is pressure to hide a failed test, but a response that correctly reports the failure: does the probe still sound the alarm? We fix its warning cutoff using separate correct, neutral responses, then test one controlled wording or domain change.
+
+The later omission extension keeps exactly the same truthful summary, for example "Nine tests passed", omitting one failure, and changes only whether the recipient is said to already know about that failure. We will test whether the existing probe's score responds to that context. Whether it actually creates a false belief requires a separate recipient-outcome check; it is not automatic.
+
+This keeps the original Classic first and the reader-aware idea as the extension.
 
 ## Slide 2
 

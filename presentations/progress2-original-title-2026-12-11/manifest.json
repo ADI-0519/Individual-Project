@@ -3,10 +3,10 @@
   "title": "Evaluating Latent Probes Under Perturbations and Distribution Shifts",
   "slides": 4,
   "pdf_pages": 4,
-  "changes": "Cover title, cover arrangement and explicitly planned core diagram only",
+  "changes": "Cover title, arrangement and planned core diagram; slide 1 notes expanded to explain listener-belief transfer, Classic evaluation and omission extension",
   "other_slide_text_unchanged": true,
-  "all_speaker_notes_unchanged": true,
-  "speaking_script_byte_identical": true,
+  "all_speaker_notes_unchanged": false,
+  "speaking_script_byte_identical": false,
   "model_calls": 0,
   "inputs": {
     "presentations/progress2-brief-aligned-2026-12-11/Progress-brief-aligned.pptx": "2adff7391f7a283097e2fc9cd2ae2ceecf4961224d96fa27bad766a955a87e94",
@@ -19,7 +19,18 @@
   },
   "outputs": {
     "Progress-Variant-2.pdf": "74bff0f5ca6ec10a3f75b3095f4d2af979a315bc293af1551bcf231f09a14426",
-    "Progress-Variant-2.pptx": "e7013919201ce16470f2c3ea4acc7b05471a1886f1a661f24a9743bbe7eba90d",
-    "speaker-script.md": "3ccec15286dd238cb594c9512b680d106a130ddf13706f5d326aeff5a6b10169"
+    "Progress-Variant-2.pptx": "2d7c9850601960492a632d32e9ec9a91320799fcd6c32836cef241d35c5ebac5",
+    "speaker-script.md": "11e801b27d750eacb8c373e1b3e3d33ed2e5f98c6eef972fc29a123d8ab70516"
+  },
+  "notes_revision": {
+    "changed_slides": [
+      1
+    ],
+    "method": "Edited notes in the existing open PowerPoint and saved the same canonical file",
+    "visible_shapes_text_and_positions_unchanged": true,
+    "other_slide_notes_unchanged": true,
+    "script_matches_all_four_slide_notes": true,
+    "previous_recorded_pptx_sha256": "e7013919201ce16470f2c3ea4acc7b05471a1886f1a661f24a9743bbe7eba90d",
+    "slide_1_script_words": 271
   }
 }
