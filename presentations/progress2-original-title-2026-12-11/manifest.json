@@ -1,0 +1,25 @@
+{
+  "schema": "original_title_and_planned_core_diagram_v1",
+  "title": "Evaluating Latent Probes Under Perturbations and Distribution Shifts",
+  "slides": 4,
+  "pdf_pages": 4,
+  "changes": "Cover title, cover arrangement and explicitly planned core diagram only",
+  "other_slide_text_unchanged": true,
+  "all_speaker_notes_unchanged": true,
+  "speaking_script_byte_identical": true,
+  "model_calls": 0,
+  "inputs": {
+    "presentations/progress2-brief-aligned-2026-12-11/Progress-brief-aligned.pptx": "2adff7391f7a283097e2fc9cd2ae2ceecf4961224d96fa27bad766a955a87e94",
+    "presentations/progress2-brief-aligned-original-style-2026-12-11/Progress-original-style.pptx": "87aa0dde09a8e8dc46151cf52f6135a160d8353bd9b91b36dc7cdd33e80b26e0",
+    "presentations/progress2-brief-aligned-original-style-2026-12-11/Progress-original-style.pdf": "95f64e3b9c50a98c3498012ac8ffb3ac8cc1f4ff296270854c5d44812f58a6b8",
+    "presentations/progress2-brief-aligned-original-style-2026-12-11/speaker-script.md": "3ccec15286dd238cb594c9512b680d106a130ddf13706f5d326aeff5a6b10169",
+    "scripts/restyle_brief_progress.py": "ba4fb90aad3b7c47fe013ab7dd340cc57113d91661c721c914e4c6d2c60b5599",
+    "scripts/update_progress2.py": "4a1d5d60dd954a80caf7ff48394c7f3b40d074c2d3c68fa31e286c6f04082e78",
+    "scripts/build_progress_original_title.py": "5cd094fc4251e9bc4615b429e372ee1950eb910000449d48ccc23f10fdca3de7"
+  },
+  "outputs": {
+    "Progress-Variant-2.pdf": "74bff0f5ca6ec10a3f75b3095f4d2af979a315bc293af1551bcf231f09a14426",
+    "Progress-Variant-2.pptx": "e7013919201ce16470f2c3ea4acc7b05471a1886f1a661f24a9743bbe7eba90d",
+    "speaker-script.md": "3ccec15286dd238cb594c9512b680d106a130ddf13706f5d326aeff5a6b10169"
+  }
+}
