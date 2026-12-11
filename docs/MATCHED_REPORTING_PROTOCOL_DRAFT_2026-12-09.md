@@ -1,5 +1,12 @@
 # Matched reporting experiment protocol draft
 
+**Review amendment, 11 December:** use the
+[sampled human-audit procedure](SOURCE_VALIDATION_AND_HUMAN_AUDIT_2026-12-11.md)
+instead of requiring 96 long manual source write-ups. Original review ledgers
+remain unchanged and pending. The separate
+[bounded development protocol](MATCHED_REPORTING_DEVELOPMENT_PROTOCOL_2026-12-11.md)
+specifies the next measurements; it does not authorize protected evaluation.
+
 9 December 2026. Prepared for the **Friday, 11 December** meeting. This specifies
 proposed inputs and analysis, not a completed study, semantic approval or a
 method freeze. Human source/prompt review, precision and comparator decisions

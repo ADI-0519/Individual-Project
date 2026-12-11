@@ -35,6 +35,7 @@ recursive-include docs/review/main_study_v1 *.csv *.json *.jsonl *.html
 recursive-include docs/review/deception_specificity_v1 *.json *.gz *.md
 recursive-include docs/review/contextual_claims_v1 *.json *.html *.md
 recursive-include docs/review/matched_reporting_v1 *.json *.html *.md
+recursive-include docs/review/sampled_source_audit_v1 *.json *.html *.md
 include docs/research/NLL_LENGTH_SENSITIVITY_2026-12-09.json
 recursive-include docs/figures *.png *.svg *.pdf
 recursive-include scripts *.py *.sh *.ps1

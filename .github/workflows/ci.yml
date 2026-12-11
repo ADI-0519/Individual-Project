@@ -331,6 +331,10 @@ jobs:
         run: >-
           uv run --locked python scripts/prepare_matched_reporting.py verify
           --packet docs/review/matched_reporting_v1
+      - name: Verify the fixed sampled human audit without inventing judgments
+        run: >-
+          uv run --locked python scripts/prepare_sampled_source_audit.py verify
+          --packet docs/review/sampled_source_audit_v1
       - name: Check Bash job script syntax
         shell: bash
         run: |
@@ -362,6 +366,10 @@ jobs:
         run: >-
           uv run --locked python scripts/prepare_matched_reporting.py check-sdist
           --packet docs/review/matched_reporting_v1 --dist-dir dist
+      - name: Check sampled human audit and producer dependencies in archive
+        run: >-
+          uv run --locked python scripts/prepare_sampled_source_audit.py check-sdist
+          --packet docs/review/sampled_source_audit_v1 --dist-dir dist
       - name: Check contextual qualification evidence and execution dependencies
         run: >-
           uv run --locked python scripts/replay_contextual_qualification.py check-sdist

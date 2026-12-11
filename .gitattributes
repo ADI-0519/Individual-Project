@@ -22,6 +22,7 @@ data/deception_specificity/** -text whitespace=-blank-at-eol,-blank-at-eof
 data/contextual_claims/** -text whitespace=-blank-at-eol,-blank-at-eof
 docs/review/contextual_claims_v1/** -text whitespace=-blank-at-eol,-blank-at-eof
 docs/review/matched_reporting_v1/** -text whitespace=-blank-at-eol,-blank-at-eof
+docs/review/sampled_source_audit_v1/** -text whitespace=-blank-at-eol,-blank-at-eof
 docs/results/development/contextual-qualification-2026-12-07-v1/** -text whitespace=-blank-at-eol,-blank-at-eof
 docs/results/development/contextual-source-verifier-2026-12-07-v1/** -text whitespace=-blank-at-eol,-blank-at-eof
 docs/results/development/contextual-probe-specificity-2026-12-08-v1/** -text whitespace=-blank-at-eol,-blank-at-eof
