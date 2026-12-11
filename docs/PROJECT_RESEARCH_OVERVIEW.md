@@ -6,6 +6,13 @@ retroactively approve a scope change or alter any frozen data, model or result.
 
 ## Priority for today's meeting
 
+**Next execution:** the [bounded frozen-probe robustness study](FROZEN_PROBE_ROBUSTNESS_STUDY.md)
+specifies the actual original/paraphrased/format-shifted MASK evaluation,
+separate neutral supplied-record calibration, fixed sampling and domain strata.
+It fits no new probe. Pivotal-claim correctness is the prospective primary;
+whole-response verification remains a stricter, separate secondary outcome.
+Earlier frozen labels and unavailable results are not retroactively changed.
+
 The recommended core is **the original Classic actual-response evaluation,
 followed by one bounded robustness test**: keep the existing Apollo-style probe
 fixed, obtain complete and verifiable reports under pressure, choose its warning
