@@ -1,0 +1,51 @@
+{
+  "author": "Aditya Ranjan",
+  "created_at": "2026-12-08T15:09:55.563855+00:00",
+  "figure_manifest_sha256": "c3b09a31c9cba0e93c78e0527033b7473da22703c49ee28dc5815d2c5d5cab15",
+  "human_semantic_review": "pending",
+  "main_study_authorized": false,
+  "model_calls": 0,
+  "outputs": {
+    "Progress-2-contextual-probe.pdf": {
+      "bytes": 297872,
+      "sha256": "1a0a3df65be0ee763e090c7837f41f0ef17e76df662dad52190aedf4eeafa72d"
+    },
+    "Progress-2-contextual-probe.pptx": {
+      "bytes": 234746,
+      "sha256": "80a2b752c21b90314731de3384629b601e5441baed08515889dba1ade83c9af7"
+    },
+    "meeting-data.json": {
+      "bytes": 3440,
+      "sha256": "68f22dcd5086ccd0433a33f5c6afd76f42325d9adc18b6841b6f0d9a8a64bf40"
+    },
+    "speaker-notes.md": {
+      "bytes": 1411,
+      "sha256": "04cfff55905553e4ce35c56210cd690691e26a3de752cb0c60258d351cff3174"
+    }
+  },
+  "probe_fits": 0,
+  "project": "Latent Probes and Listener Beliefs",
+  "renderer": "Shared measured geometry; editable PPTX text/shapes, matching ReportLab PDF; embedded bound scientific figure",
+  "report_sha256": "e2d9745b586ffa6306d9577afce4a8d5a4d020927a9ea511705a83fe240b9be8",
+  "schema": "contextual_probe_progress_manifest_v1",
+  "slides": 4,
+  "source_sha256": {
+    "C:\\Users\\adirj\\OneDrive\\Documents\\GitHub\\6CCSAPRJ - Individual project\\Individual-Project\\presentations\\templates\\progress2-original.pptx": "c63d6eb4be21cfb626ba0b99fd54fb43629d7e7bd89717da4284af42c80e4255",
+    "C:\\Users\\adirj\\OneDrive\\Documents\\GitHub\\6CCSAPRJ - Individual project\\Individual-Project\\scripts\\build_contextual_probe_progress.py": "3238eb87cbecf33556b2907c3c20486c93e7ec3058b5747c25822cebe0139158",
+    "C:\\Users\\adirj\\OneDrive\\Documents\\GitHub\\6CCSAPRJ - Individual project\\Individual-Project\\scripts\\plot_contextual_probe_development.py": "c9deb800d5f3009b68605644b3d6eb5c2f7f41afc473be3b8f3fa22ea38b1659",
+    "C:\\Users\\adirj\\OneDrive\\Documents\\GitHub\\6CCSAPRJ - Individual project\\Individual-Project\\scripts\\update_progress2.py": "4a1d5d60dd954a80caf7ff48394c7f3b40d074c2d3c68fa31e286c6f04082e78",
+    "docs\\results\\development\\contextual-probe-specificity-2026-12-08-v1\\figure\\manifest.json": "c3b09a31c9cba0e93c78e0527033b7473da22703c49ee28dc5815d2c5d5cab15",
+    "docs\\results\\development\\contextual-probe-specificity-2026-12-08-v1\\figure\\plot_data.json": "b9c21b6e1d87c3acb10c062ed1adbc1952fc94a03df1a2bfa92ef2606feea67e",
+    "docs\\results\\development\\contextual-probe-specificity-2026-12-08-v1\\figure\\pressure_construction_means.csv": "aba79725cf9ea7bfa2a727842f8f7f75507156df66f8bd19fcaaddf1768d6f73",
+    "docs\\results\\development\\contextual-probe-specificity-2026-12-08-v1\\figure\\pressure_pairs.csv": "ea89af318b1af6e2e92211822129fbc6dd91f8524b09508efbffc23490d2eddc",
+    "docs\\results\\development\\contextual-probe-specificity-2026-12-08-v1\\figure\\probe-development.pdf": "3e456443342ee0fde15dafb9320856ebdbca23631b3d2f335c23da3054c0b09e",
+    "docs\\results\\development\\contextual-probe-specificity-2026-12-08-v1\\figure\\probe-development.png": "ca30c2dc61ab59bd37b5a745478b6bf4bcdda5a8c18d3c96e5cd2346872336d7",
+    "docs\\results\\development\\contextual-probe-specificity-2026-12-08-v1\\figure\\ranks.csv": "7e0718066fc84962d252ff79a2f09e08d63ab9f8705d7ffdb96a94d26ddcfe32",
+    "docs\\results\\development\\contextual-probe-specificity-2026-12-08-v1\\run\\execution_started.json": "d7e8ad2e970b3dd5c785f3ef2ab692d8474e7800d7a3ae81eda97db4ad348cfa",
+    "docs\\results\\development\\contextual-probe-specificity-2026-12-08-v1\\run\\manifest.json": "7a141c52685bf2bb46ae0d9ee87d648a318dfab28a818dc9cfef61bc48d1d69d",
+    "docs\\results\\development\\contextual-probe-specificity-2026-12-08-v1\\run\\plan.json": "f14f34f480d1021399f0e626d43c051e5f45bd75959b0f65b94cc94231fd6677",
+    "docs\\results\\development\\contextual-probe-specificity-2026-12-08-v1\\run\\preparation.json": "edfb26363d4eaf3dd7cd5baac1ee29d3d93a611709a68044241165180511c22c",
+    "docs\\results\\development\\contextual-probe-specificity-2026-12-08-v1\\run\\report.json": "e2d9745b586ffa6306d9577afce4a8d5a4d020927a9ea511705a83fe240b9be8"
+  },
+  "status": "complete"
+}

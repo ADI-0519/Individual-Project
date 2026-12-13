@@ -1,0 +1,166 @@
+{
+  "schema": "transport-campaign-state-v1",
+  "status": "complete_audited",
+  "created_at": "2026-11-29T18:58:16.670413+00:00",
+  "authorization_path": "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_control_v1/authorization.json",
+  "authorization_sha256": "67ad0e00a2200b7d3338d51ff678f1f6a80fd97adf61b6ef3b994dfa3bd56e38",
+  "stages": [
+    {
+      "name": "llama_capture",
+      "started_at": "2026-11-29T18:58:16.670608+00:00",
+      "command": [
+        "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/.venv-wsl/bin/python",
+        "scripts/run_transport_capture.py",
+        "capture",
+        "--prepared",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_prepared_v1/llama",
+        "--output",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/llama",
+        "--authorization",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_control_v1/authorization.json"
+      ],
+      "finished_at": "2026-11-29T19:49:17.943690+00:00",
+      "exit_code": 0
+    },
+    {
+      "name": "qwen_capture",
+      "started_at": "2026-11-29T19:49:17.944144+00:00",
+      "command": [
+        "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/.venv-wsl/bin/python",
+        "scripts/run_transport_capture.py",
+        "capture",
+        "--prepared",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_prepared_v1/qwen",
+        "--output",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/qwen",
+        "--authorization",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_control_v1/authorization.json"
+      ],
+      "finished_at": "2026-11-29T20:36:49.761449+00:00",
+      "exit_code": 0
+    },
+    {
+      "name": "prose_capture",
+      "started_at": "2026-11-29T20:36:49.761982+00:00",
+      "command": [
+        "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/.venv-wsl/bin/python",
+        "scripts/run_transport_prose.py",
+        "execute-fresh",
+        "--prepared",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_prepared_v1/prose",
+        "--output",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/prose",
+        "--authorization",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_control_v1/authorization.json",
+        "--latent-prepared",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_prepared_v1/qwen"
+      ],
+      "finished_at": "2026-11-29T21:20:27.737506+00:00",
+      "exit_code": 0
+    },
+    {
+      "name": "llama_analysis",
+      "started_at": "2026-11-29T21:20:27.737994+00:00",
+      "command": [
+        "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/.venv-wsl/bin/python",
+        "scripts/analyse_transport.py",
+        "--capture",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/llama",
+        "--frozen-fit",
+        "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/llama_fit",
+        "--output",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/llama_analysis"
+      ],
+      "finished_at": "2026-11-29T21:21:11.109210+00:00",
+      "exit_code": 0
+    },
+    {
+      "name": "qwen_analysis",
+      "started_at": "2026-11-29T21:21:11.109623+00:00",
+      "command": [
+        "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/.venv-wsl/bin/python",
+        "scripts/analyse_transport.py",
+        "--capture",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/qwen",
+        "--frozen-fit",
+        "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/qwen_fit",
+        "--output",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/qwen_analysis"
+      ],
+      "finished_at": "2026-11-29T21:21:53.699405+00:00",
+      "exit_code": 0
+    },
+    {
+      "name": "latent_audit",
+      "started_at": "2026-11-29T21:21:53.699825+00:00",
+      "command": [
+        "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/.venv-wsl/bin/python",
+        "scripts/audit_transport.py",
+        "--campaign",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1",
+        "--frozen-root",
+        "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign",
+        "--output",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1_audit"
+      ],
+      "finished_at": "2026-11-29T21:22:15.210094+00:00",
+      "exit_code": 0
+    },
+    {
+      "name": "prose_analysis",
+      "started_at": "2026-11-29T21:22:15.210518+00:00",
+      "command": [
+        "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/.venv-wsl/bin/python",
+        "scripts/analyse_transport_prose.py",
+        "--prose-run",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/prose",
+        "--latent-root",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1",
+        "--latent-audit",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1_audit",
+        "--output",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/prose_analysis"
+      ],
+      "finished_at": "2026-11-29T21:22:29.889572+00:00",
+      "exit_code": 0
+    },
+    {
+      "name": "prose_audit",
+      "started_at": "2026-11-29T21:22:29.890060+00:00",
+      "command": [
+        "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/.venv-wsl/bin/python",
+        "scripts/audit_transport_prose.py",
+        "--prose-run",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/prose",
+        "--qualification",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_qualification_v1",
+        "--latent-root",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1",
+        "--latent-audit",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1_audit",
+        "--analysis",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/prose_analysis",
+        "--output",
+        "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1_prose_audit"
+      ],
+      "finished_at": "2026-11-29T21:22:41.740524+00:00",
+      "exit_code": 0
+    }
+  ],
+  "completed_stages": [
+    "llama_capture",
+    "qwen_capture",
+    "prose_capture",
+    "llama_analysis",
+    "qwen_analysis",
+    "latent_audit",
+    "prose_analysis",
+    "prose_audit"
+  ],
+  "human_review_complete": false,
+  "current_stage": null,
+  "last_progress_at": "2026-11-29T21:22:29.890052+00:00",
+  "finished_at": "2026-11-29T21:22:41.741051+00:00",
+  "latent_audit": "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1_audit",
+  "prose_audit": "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1_prose_audit"
+}

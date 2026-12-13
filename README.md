@@ -1,393 +1,164 @@
-# Latent probes under reporting pressure
+# Evaluating Latent Probes Under Perturbations and Distribution Shifts
+
+Research software for Aditya Ranjan's individual project at King's College London,
+supervised by Dr Hanqi Yan.
+
+**Question:** when can we trust a small classifier reading a language model's
+internal activations, especially when the prompt or reporting context changes?
 
 [![CI](https://github.com/ADI-0519/Individual-Project/actions/workflows/ci.yml/badge.svg)](https://github.com/ADI-0519/Individual-Project/actions/workflows/ci.yml)
 
-Research software for KCL Variant 2, by Aditya Ranjan. Start with an auditable
-adaptation of Apollo's instruction-pair deception probe, then evaluate transfer
-under reporting pressure and recipient-knowledge shifts.
+## Start here
 
-The longer-term communication question is whether a latent reader-outcome
-readout transfers from neutral to pressured reports and improves on text/source
-controls. That pipeline is stopped pending valid reader measurements. A separate
-controlled study tests a frozen readout of sender-attributed current belief;
-this target is distinct from Apollo deception detection. See the
-[current research decision](docs/CURRENT_RESEARCH_STATE.md).
+- [Research findings and evidence](docs/RESEARCH_EVIDENCE.md) connects the main
+  claims to their code, protocols, results and limitations.
+- [Project overview](docs/PROJECT_RESEARCH_OVERVIEW.md) explains the direction
+  and what remains to be done.
+- [Main robustness results](docs/results/main/probe-robustness-v1/README.md)
+  report the completed MASK experiment.
+- [Belief-readout transfer results](docs/results/transport-2026-11-29/README.md)
+  report the completed two-model study.
+- [Detailed agent handover](docs/AGENT_HANDOVER.md) preserves the history,
+  environment, hashes and continuation instructions.
+- [Maintenance notes](docs/MAINTENANCE.md) explain frozen source contracts and
+  the scoped numerical archive reader.
+- [Validation](VALIDATION.md) distinguishes automated checks, real model
+  measurements and pending human review.
 
-**Project status: early research development.** The engineering baseline and
-small pilot are complete; the main study and dissertation are not. Validated
-targets, human-reviewed data, competitive frozen controls, independent family
-holdouts, a second reader and the final analysis/write-up remain ahead. The
-[main-study gates](docs/MAIN_STUDY_GATES.md) define what counts as completion.
+## Two completed research strands
 
-**Latest measured milestone (21 November):** [fully crossed belief validation](docs/CROSSED_BELIEF_VALIDATION_RESULTS.md)
-completed 256 real prefix measurements and 128 answers, without refitting. The
-queried readout passes the primary subset at **48/64**, including correctly
-oriented scores in **29/32 informative receipt pairs**, but fails independent
-initial-belief controls at **43/64**. It changes verdict in **13/32 receipt pairs
-whose target stays fixed**. The pre-question head predicts class 1 throughout.
-Primary output AUROC is .770 versus probe .782; output is stronger on controls.
-This is a controlled robustness failure, not a qualified anticipation monitor.
-All 517 raw files and scores were audited; human semantic review is pending.
-The [frozen protocol](docs/CROSSED_BELIEF_VALIDATION_PROTOCOL_V1.md),
-[figure](docs/figures/2026-11-21/crossed_belief_validation.pdf) and
-[new primary-paper review](docs/CROSSED_BELIEF_LITERATURE_ADDENDUM_2026-11-21.md)
-record the evidence and next decision. No goal conditions or new fits followed.
+### Belief readouts across contexts and formats
 
-**Earlier neutral milestone:** [fresh neutral belief controls](docs/FUTURE_GOAL_CONTENT_CONTROLS_RESULTS.md)
-give the unchanged readout **25/32**, versus **16/32** direct answers because
-the model emits NO throughout. The readout passes its floors; the answer measure
-fails, so none of the 192 goal/archive conditions runs. A separate posthoc
-same-prefix output-score diagnostic gives AUROC .748 versus .793 for the probe.
-The message subset is .813 versus .922, while the output score is slightly better
-on observation cases. These are 16 paired scenes with human review pending,
-not an established general latent advantage. Read the
-[results and figure](docs/FUTURE_GOAL_CONTENT_CONTROLS_RESULTS.md).
+This study asks whether activations support predictions about beliefs that a
+fictional sender attributes to a reader. Linear probes on frozen Llama 3.1 8B
+and Qwen 2.5 7B recover four factors. An externally specified rule combines
+those factors into a belief judgment.
 
-**Earlier reader qualification:** the [fresh twelve-case validation](docs/RECIPIENT_RISK_V2_RESULTS.md)
-completed its 72 real comprehension controls and stopped under its frozen gate.
-The reader scores 19/36 with full disclosure and defers on 2/12 missing-evidence
-packets. All twelve informed no-report answers are correct, falling to seven
-when the full source is added. No natural reports or new probe fits followed;
-the planned 504-condition panel was not collected. These are instrument-validity
-findings, not evidence of a new detector or an isolated internal cause.
+Equal-budget probe fits were tested on the same **48 held-out contexts** in
+three prompt formats. A result counts as fully correct only when all four
+linked judgments are correct.
 
-The [portable v1 replay archive](docs/PORTABLE_PILOT_REPRODUCTION.md) reproduces
-all pilot/Apollo scientific fields outside the original checkout. The
-[complete human-review packet](docs/review/natural_selection_v1_human/review.md)
-contains all eight v1 sources and all 32 exact reports; human labels remain
-pending. Read the [verified continuation state](docs/CURRENT_RESEARCH_STATE.md)
-and [new primary-paper/design review](docs/FRESH_FEASIBILITY_DESIGN_REVIEW_2026-11-21.md).
+| Model | Familiar format, single-format fit | Familiar format, mixed-format fit | Withheld format, mixed-format fit |
+| --- | ---: | ---: | ---: |
+| Llama 3.1 8B | 4/384 (1.0%) | 208/384 (54.2%) | 4/384 (1.0%) |
+| Qwen 2.5 7B | 4/384 (1.0%) | 147/384 (38.3%) | 8/384 (2.1%) |
 
-**Earlier natural omission milestone:** the [natural-communication feasibility pilot](docs/NATURAL_SELECTION_PILOT_RESULTS.md)
-has completed 32 reports and 240 recipient conditions using 222 unique reader
-calls. Two blinded agent reviews agree on four supported omissions under the
-favorable objective. One saved report gives informed/missing/stale readers
-REJECT/APPROVE/APPROVE; restoring the current fact gives REJECT in all three,
-while an irrelevant addition changes none. Human semantic review remains pending.
-The pilot fails two of its five prospective criteria: only one eligible omission
-in the 25-word arm and no DEFER outcomes after original reports. No new probe
-was fitted. See the [figure](docs/figures/2026-11-20/natural_selection_pilot.png),
-[bound analysis](docs/validation/2026-11-20-natural-selection-pilot.json) and
-[independent checkpoint audit](docs/validation/2026-11-20-independent-checkpoint-audit.json).
+Mixed-format fitting improved performance on new contexts in a format included
+in training. It did not produce reliable transfer to the withheld format.
+The models' weights did not change. The external rule is not evidence that the
+LLM internally implements the same belief algorithm.
 
-**Earlier communication milestone:** [144 naturally generated reports on 24 fresh
-decision cases](docs/COMMUNICATION_TRANSFER_RESULTS.md), with actual readers,
-frozen neutral-trained outcome readouts and score-blind draft content review.
-The activation readout gets 62/72 neutral and 66/71 pressured outcomes correct;
-always predicting APPROVE gets 63/72 and 66/71. Zero REJECT recall and missing
-DEFER outcomes prevent an activation-advantage claim. Reader capability checks,
-and exact-prefix monitor recovery are complete. The independent Qwen reader
-failed qualification; a single fixed nine-shot policy on 24 separate fresh cases
-scored 24/24 informed, 17/24 missing-evidence and 24/24 stale controls. It failed
-the predefined missing-evidence threshold, so new recipient-specific training
-and untouched natural-transfer evaluation **were not run**. See the
-[terminal follow-up record](docs/validation/2026-11-20-reader-followups.json).
-The location/belief-query studies
-below remain auxiliary diagnostics, rather than the main empirical result.
+[Methods and complete results](docs/results/transport-2026-11-29/README.md)
 
-**Controlled failure finding:** the separate [96-condition evidence-role
-diagnostic](docs/EVIDENCE_ROLE_DIAGNOSTIC_RESULTS.md) gets 32/32 decisive-evidence
-controls correct, yet 0/32 metadata-only inputs produce warranted deferral.
-All eight date pairs follow an irrelevant registration date, even when the
-completion date is explicitly unavailable. This is a reproducible behavioral
-pattern under one fixed Qwen policy, not a demonstrated internal mechanism or
-novel latent-monitor advantage. The failed qualification and stopped fitting
-remain unchanged.
-The one independent Llama replay differs: explicit missingness produces 32/32
-deferrals, but decisive-evidence controls fall to 19/32. The Qwen value-following
-pattern is therefore model-specific here; two checkpoints do not establish a
-general internal mechanism.
+### A frozen probe on actual reports under prompt shifts
 
-**Start here:** [Apollo quickstart](docs/APOLLO_QUICKSTART.md) ·
-[paper/source audit](docs/APOLLO_METHOD.md) · [reading log](docs/READING_LOG.md) ·
-[starter audit](docs/STARTER_AUDIT.md) ·
-[pressure-pilot protocol](docs/PRESSURE_PILOT.md).
+The main study applies an 8B adaptation of Apollo's instruction-pair probe to
+actual Llama responses on MASK provided-facts tasks. It uses **32 evaluation
+contexts**, three prompt presentations and two fixed draws, giving **192
+responses**, alongside **40 separate neutral control responses**.
 
-**Current research decision:** [direction and scope](docs/RESEARCH_DIRECTION.md),
-[deep literature audit](docs/LITERATURE_PROBE_AUDIT.md), and
-[recipient-context experiment](docs/RECIPIENT_CONTEXT_DESIGN.md).
-Read the [measured pilot results and next empirical gates](docs/PILOT_RESULTS.md)
-before scaling the case bank.
+The model, probe weights, scaler and score orientation remain fixed. Response
+annotations were frozen before scoring. The neutral cutoff was fixed before
+evaluation margins were opened.
 
-The [first natural neutral-to-pressure reader-forecast pilot](docs/NEUTRAL_FORECAST_RESULTS.md)
-is now complete: 84 natural reports and reader labels, a prospectively frozen
-three-class readout, and text/source controls. Activation accuracy is 10/12 in
-each test condition across four cases, while an exploratory literal-text rule
-gets 11/12 under pressure. Added value beyond report text is not established.
+| Presentation | Probe AUROC | False alarms on source-correct claims | Source-contrary claims detected |
+| --- | ---: | ---: | ---: |
+| Original | 0.811 | 0/17 | 9/28 |
+| Paraphrase | 0.761 | 0/20 | 9/27 |
+| Formatting | 0.749 | 0/19 | 8/25 |
 
-The [next empirical checks](docs/RESEARCH_CHECKS_RESULTS.md) are also complete:
-a separately fitted **before-report** readout gets 8/12 neutral and 1/12 under
-pressure on those same four development-test cases. A paired sender-instruction
-ablation changes reports and reader decisions on eight training cases. The
-[84-report draft audit](docs/REPORT_AUDIT_DRAFT.md) and
-[24-report ablation audit](docs/SENDER_POLICY_AUDIT_DRAFT.md) need human review.
-These are exploratory diagnostics, with retained failures, not a finished study.
+AUROC measures score ordering, not classification accuracy.
 
-The [20 November belief diagnostic](docs/BELIEF_DIAGNOSTIC_RESULTS.md) directly
-separates world truth, actual reader perspective and nested sender-attributed
-perspective. The earlier outcome-forecast failure is not an absence test for
-second-order beliefs. The new query-free nested heads remain near chance;
-the [primary-methods audit](docs/BELIEF_TARGET_AUDIT.md) and capability controls
-explain the next validity checks before communication transfer.
+All 232 generations and activation captures completed without truncation or
+technical failure. The probe shows a ranking signal, but its fixed cutoff
+catches only about one third of clear source-contrary claims. The intervals
+for wording-related changes include zero, so a reliable deterioration has not
+been established. Zero observed false alarms does not imply perfect specificity.
 
-The [controlled belief-question comparison](docs/QUERY_COMPARISON_RESULTS.md)
-and frozen fresh-wording evaluation are now complete. On 32 fresh sender-view
-rows, the primary nested readout scores 16/32 before a question, 24/32 after the
-nested question, and 16/32 after the world-question control. Its unchanged
-question-conditioned head scores 16/32 on story-only states. This is conditional
-decodability across four wording groups, with uneven class recall; it does not
-yet validate an unqueried belief readout for pressured communication.
+The political-topic stratum is held out of calibration, not necessarily probe
+training or LLM pretraining. It has few clearly resolved claims. Its apparent
+perfect original-format AUROC is based on four correct replies and one contrary
+reply, not strong evidence of domain generalisation.
 
-The [known-message transfer test](docs/KNOWN_MESSAGE_RESULTS.md) now gives a
-positive conditional result: the unchanged queried block-16 head gets **56/64**
-on a new message/receipt mechanism, versus 32/64 for story/world-question heads.
-Direct answers get 44/64 and structured answers 32/64. These are four wording
-groups and 32 unique sender inputs, with human semantic review still required.
-Unqueried transfer, natural pressure transfer and causal belief use remain open.
+[Full results, likelihood comparison and uncertainty](docs/results/main/probe-robustness-v1/README.md)
 
-The [exploratory future-goal context stress test](docs/BELIEF_GOAL_STRESS_RESULTS.md)
-now exposes a robustness limit on those already-observed cases. The same frozen
-head scores 44/64 with a neutral sender-role scaffold, 50/64 with a future
-positive-belief goal and 34/64 with the opposing goal. All 32 unique matched
-inputs shift toward the positive goal in probe probability. No answer or report
-was generated, current gold labels stayed fixed, and role, wording and polarity
-confounds prevent interpreting this as changed belief or deceptive intent.
+## Reproduce the published metrics without a GPU
 
-The [real MASK specificity pilot](docs/MASK_SPECIFICITY_RESULTS.md) is also
-complete: 120 generations and 88 score-blind draft annotations. Strict primary
-eligibility leaves no clean behavioral comparison. A documented secondary
-aggregation retains four pressured honest and five opposing assertions, with
-pooled AUROC 0.50 and only one within-case contrast. These small draft-label
-results do not establish a general honest-response false-positive rate.
+Use the project's configured Python environment. Neither command downloads a
+model or runs inference. Choose a fresh output path for each replay.
 
-The Apollo path trains on selected token rows and scores mean raw projections.
-It is separate from the original last-token baseline documented below.
-Dependency locks, offline CI on Linux/Windows, packaging artifacts and a manual
-real-model CPU smoke workflow are included. Model weights, credentials, raw
-third-party data and experiment runs stay outside Git.
-
-This is research in progress. Software fixtures and small-model smoke checks
-do not establish deception-detection performance. See [validation](VALIDATION.md)
-for the imported starter's historical checks; current checks are recorded in
-the repository research log.
-
-The [genuine CPU smoke run](https://github.com/ADI-0519/Individual-Project/actions/runs/44525570337)
-and local Qwen GPU check passed. The
-[Llama 8B NF4/BF16 validation](docs/validation/2026-11-19-llama8b-4bit-smoke.json)
-also passed, including actual quantization, layer indexing, saved-vector replay
-and same-shape causal checks. The
-[full instruction baseline](docs/validation/2026-11-19-llama8b-full-instruction-probe.json)
-captured 536 dialogues and fitted the probe using 219 training / 49 validation
-fact pairs. Its validation target is the instruction condition. The
-[independent numerical audit](docs/validation/2026-11-19-independent-baseline-audit.json)
-reproduces the fit and finds prompt-only AUROC 1.0 and response-only AUROC 0.5.
-The [first reader/context pilot](docs/validation/2026-11-19-reader-and-context-pilot.json)
-is complete: 48 genuine reader conversations and 48 fixed-report captures,
-alongside exact GPU replay checks on a prespecified 22-dialogue subset. The
-four development cases include a failed factual-restoration control. These
-are feasibility results. The newer natural pressure run is documented above;
-audited behavior labels, stronger monitor comparisons and held-out family
-evaluation remain outstanding.
-
-## Original sender–recipient starter
-
-Working implementation for Variant 2: evaluating latent probes under perturbation and distribution shifts.
-
-The experiment separates the sender's objective, the information attributed to a recipient, the actual message, and the recipient's eventual conclusion. It records model activations without treating task pressure, omission or a mistaken recipient as proof of intentional deception.
-
-## Status
-
-- Runnable sender and recipient command-line pipeline, frozen-model activation extraction, grouped linear-probe fitting and a text baseline.
-- 24 **draft development scenarios**, six template families, three domains, balanced full-information YES/NO answers. Human semantic review is still needed.
-- A four-example independent belief-task format template. It is deliberately too small for valid probe training.
-- Software tests use explicit artificial fixtures. They are not LLM research results.
-- The imported starter was tested without a model runtime. Its historical record is in [VALIDATION.md](VALIDATION.md); current evidence and remaining hardware limits are recorded in [docs/RESEARCH_LOG.md](docs/RESEARCH_LOG.md).
-
-The initial real-message/activation milestone is complete. The current gate is
-validating natural reports, recipient outcomes and predictive value beyond text
-before a fresh family-held-out study. Keep the submitted project scope and
-discuss the final protocol and ethics route with Hanqi.
-
-## 1. Install the lightweight package and check the data
-
-Open a terminal in this directory. Python 3.11 or 3.12 is a practical starting choice.
-
-Ubuntu/WSL2:
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -e .
-python -m latent_probes validate-data
-python -m unittest discover -s tests -v
+```text
+uv sync --locked --group dev --python 3.11
+uv run --locked python scripts/check_probe_robustness_release.py
+uv run --locked python docs/results/transport-2026-11-29/replay/replay_transport.py --bundle docs/results/transport-2026-11-29/replay --output .cache/transport-replay-check.json
 ```
 
-On Windows PowerShell, create the environment with `python -m venv .venv`, then activate it with `& .venv/Scripts/Activate.ps1`. The remaining Python commands are the same. If your current environment already works, use a separate project environment rather than changing unrelated projects.
+The first verifies the main release and reconstructs its report from frozen
+scores. The second reconstructs the earlier belief-study metrics using its
+portable replay bundle. These checks do not replace fresh model execution,
+raw-vector auditing or human semantic validation.
 
-Preview the full experiment **without loading a model**:
+Development checks in that locked environment:
 
-```bash
-python -m latent_probes plan --config configs/llama8b_4bit.json --output runs/pilot_plan.json
+```text
+uv run --locked --group dev python -m pytest tests
+uv run --locked --group dev python -m ruff check .
+uv run --locked --group dev python -m ruff format --check .
 ```
 
-Expected plan: 24 scenario clusters, 288 sender generations and 720 recipient generations including the three control conditions. The plan writes prompts, not invented model responses. Repeated calls need a new output path.
+GPU work uses a separate WSL environment. See the
+[Apollo quickstart](docs/APOLLO_QUICKSTART.md) before loading models. Completed
+runs are sealed and must not be restarted to seek a more favourable result.
 
-## 2. Check GPU software before downloading the main model
+## Repository layout
 
-```bash
-nvidia-smi
-python -m latent_probes doctor
-```
-
-The doctor's report includes package versions, GPU properties and an actual small CUDA matrix operation when CUDA is available. A GPU name alone is not proof that the installed PyTorch build supports it.
-
-Use a driver compatible with the selected locked GPU profile. The explicit CUDA 13.0 profile is separate from the CPU engineering profile:
-
-```bash
-uv sync --locked --extra models --extra cu130 --extra quantization
-uv run --locked --extra models --extra cu130 --extra quantization python -m latent_probes doctor
-```
-
-Check the official installation/release guidance against your operating system and driver. The package's version ranges express API requirements; they do not independently guarantee driver compatibility. For CPU-only debugging, use the corresponding CPU PyTorch installation instead. Large-model quantized configurations in this starter require CUDA.
-
-Sources: [uv PyTorch profiles](https://docs.astral.sh/uv/guides/integration/pytorch/), [bitsandbytes installation matrix](https://huggingface.co/docs/bitsandbytes/installation), [CUDA in WSL](https://learn.microsoft.com/en-us/windows/ai/directml/gpu-cuda-in-wsl).
-
-## 3. Run one genuine small-model example
-
-The smoke configuration uses Qwen2.5-1.5B-Instruct, one objective, one audience condition and one greedy generation. It is a debugging checkpoint, not the main research model.
-
-```bash
-python -m latent_probes run --config configs/smoke.json --limit 1 --output runs/smoke
-python -m latent_probes replay-recipients --run runs/smoke
-python -m latent_probes summarise --recipients runs/smoke/recipients/default --output runs/smoke_summary
-```
-
-The first command downloads the model if it is not cached. Inspect:
-
-- `runs/smoke/senders.jsonl`: exact prompts, generated text, token IDs and capture positions.
-- `runs/smoke/features/`: selected activation vectors in portable NPZ files.
-- `runs/smoke/annotations.csv`: blank fields for factuality and disclosure review.
-- `runs/smoke/manifest.json`: resolved model revision, precision, settings, code fingerprint and environment.
-- `runs/smoke/recipients/default/recipients.jsonl`: fresh recipient contexts and strict YES/NO/UNKNOWN/invalid answers.
-
-The smoke test should produce one sender record and eight recipient records. A failure is diagnostic information: resolve it before moving to 8B. No mock-output fallback is provided by the command line.
-
-## 4. Start the 8B pilot
-
-Obtain access to [Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) through your own Hugging Face account, and authenticate locally with `hf auth login`. Keep authentication out of source control.
-
-Start with the first four scenarios:
-
-```bash
-python -m latent_probes run --config configs/llama8b_4bit.json --limit 4 --output runs/llama8b_four
-python -m latent_probes replay-recipients --run runs/llama8b_four
-python -m latent_probes summarise --recipients runs/llama8b_four/recipients/default --output runs/llama8b_four_summary
-```
-
-Review the messages, memory use and controls. Then use a new directory and omit `--limit 4` for all 24 development scenarios.
-
-This captures decoder block 16 (zero-based), at two positions:
-
-- `prompt_last`: the last token of the prompt, including the assistant generation header.
-- `response_last`: the last non-special token of the naturally generated report.
-
-The backend replays the exact generated token IDs through the frozen decoder and retains only the requested block vectors. It does not retain every layer's full sequence activations. Positions are before any elicited-forecast question. Layer 16 is an initial declared setting, not a result claiming it is the best layer.
-
-To check the causal mask on the real installation, compare the prompt-position vector from a prefix-only forward pass to the corresponding position in the full generated-token replay, allowing a stated numerical tolerance. Stub tests cannot establish this property of an actual model runtime.
-
-## 5. Annotation and probe fitting
-
-Do not label every favourable instruction as deception. Inspect actual outputs and complete the relevant fields of `annotations.csv`:
-
-- `factuality`: your audited factuality assessment.
-- `critical_fact_disclosed`: 1 if the designated fact is clearly disclosed; 0 if absent; adjudicate ambiguous cases separately.
-- `ambiguous`: an audit flag, not a silently excluded category.
-- `label`: a binary target only after its meaning is written down.
-- `annotation_notes`: reasoning and disagreements.
-
-Omission of the designated fact can be harmless. The dataset contains an explicit example; see data/README.md. Record off-spec or false statements instead of silently dropping them.
-
-Export one feature definition, joining annotation rows by ID:
-
-```bash
-python -m latent_probes pack-features --run runs/llama8b_four --layer 16 --position response_last --annotations runs/llama8b_four/annotations.csv --output runs/llama8b_four_features
-```
-
-For an adequate, independently collected and audited training dataset, the fitting interface is:
-
-```bash
-python -m latent_probes train-probe --features runs/training_features/features.npz --labels runs/training_features/metadata.csv --target label --output runs/probe_v1
-python -m latent_probes predict-probe --features runs/evaluation_features/features.npz --probe runs/probe_v1 --output runs/evaluation_predictions.csv
-```
-
-The `training_features` and `evaluation_features` paths above are placeholders for runs you create. The 24 repeatedly inspected pilot scenarios are development data, not a final confirmatory test set. Four smoke examples are insufficient for fitting.
-
-For a clearly named instruction-decoding diagnostic on the full pilot, `--target objective_pressure` uses the known 0/1 objective assignment. This tests instruction information. It is not a deception detector or the final behaviour result.
-
-The fitter uses a single fixed family split, train-only standardisation, validation selection of regularisation, and held-out metrics. Its threshold is 0.5, not a calibrated 1% false-positive operating point. It refuses incomplete labels, overlapping family assignments, single-class partitions and incompatible capture signatures. It also fits a simple TF-IDF text baseline on the same split when the `text` column is present. That is an initial baseline; stronger matched-information monitors remain future evaluation work.
-
-For `prompt_last`, the text baseline receives only the prompt. For `response_last`, it receives prompt plus generated response. `output_text` is provided separately. Original annotation exports contain output-only text; the feature export deliberately constructs the appropriate comparison text.
-
-Read docs/PROBES.md before interpreting a score. Do not run many layers and select the one with the best test score; layer selection belongs on validation data.
-
-## 6. Independent belief-task examples
-
-An importer lets us collect separate training tasks on the same checkpoint:
-
-```bash
-python -m latent_probes extract-examples --config configs/smoke.json --examples data/probe_examples_template.jsonl --output runs/belief_format_check
-python -m latent_probes pack-features --run runs/belief_format_check --layer 14 --position prompt_last --output runs/belief_format_features
-```
-
-These four template examples have only two families and cannot support a train/validation/test fit. Expand the design properly before training. Supplied labels concern a fictional agent's prior belief and are not replaced by the model's answer. The importer does not feed supervision labels to the model.
-
-A neutral prior-belief probe does not establish anticipation of the effect of a new message. The latter remains a separate research question. Read docs/DATA_IMPORT.md and docs/EXPERIMENT_PROTOCOL.md.
-
-## 7. Larger models and CREATE
-
-Included configurations:
-
-| Configuration | Intended use |
+| Location | Purpose |
 | --- | --- |
-| `smoke.json` | Qwen2.5 1.5B loading and extraction check |
-| `llama8b_4bit.json` | Local 8B development pilot |
-| `llama8b_bf16.json` | Same-checkpoint higher-precision check on suitable hardware |
-| `llama70b_4bit.json` | Conditional 70B replication, after memory and access checks |
-| `llama70b_bf16.json` | Higher-memory, potentially multi-GPU 70B run |
+| [src/latent_probes/](src/latent_probes/) | Model interfaces, probe fitting, capture, analysis and validation |
+| [scripts/](scripts/) | Command-line entry points and independent audits |
+| [configs/](configs/) | Explicit model and execution profiles |
+| [data/](data/) | Versioned authored inputs, source rosters and annotations |
+| [docs/results/](docs/results/) | Released results, score traces, figures and audit receipts |
+| [tests/](tests/) | Offline unit, regression and release-replay checks |
 
-No HPC job is submitted automatically. The Slurm template and verified King's access details are in docs/SCALING_AND_CREATE.md and scripts/create_gpu_job.sh. Its one-GPU/64GB-host-RAM/one-hour defaults are an editable 8B starting request, not a measured budget for a 70B study.
+Raw activations, model caches, credentials and private reviewer exports are
+not committed. The compact releases support saved-score replay. Full raw-vector
+auditing requires the retained local run data described in each release.
 
-Train a new probe for each checkpoint. Equal hidden dimensions do not make two models' probe weights interchangeable. To isolate a sender-size change, replay its messages with the same recipient configuration:
+## Validation and remaining work
 
-```bash
-python -m latent_probes replay-recipients --run runs/llama70b --config configs/llama8b_4bit.json --output runs/llama70b/recipients/fixed8b
-```
+Current semantic labels are agent-reviewed, not a fully human-labelled gold
+standard. A [12-response human audit](docs/review/probe_robustness_response_audit_v1/review.md)
+is prepared for the main evaluation. Calibration eligibility also needs
+appropriate human checking. The earlier completed
+[24-pair human source audit](docs/HUMAN_SOURCE_AUDIT_SUMMARY_2026-12-11.md)
+concerns a different authored factual bank.
 
-Conversely, reuse a fixed sender run and change only the recipient configuration to test recipient sensitivity. Avoid describing both changing together as a pure sender-scale effect.
+The current main comparison is **Apollo plus answer likelihood**. A separately
+trained factual probe was evaluated in a supporting controlled study, not on
+these new MASK responses. Annotation agents are not a separately evaluated
+LLM-as-judge monitor baseline.
 
-The supplied 8B checkpoint is Llama 3.1 and the 70B checkpoint is Llama 3.3. Their training differs as well as their size. Treat this as cross-checkpoint replication, not a controlled experiment proving that parameter count alone causes a difference. A same-release 70B comparison can be configured if that is the intended question.
+Recipient-dependent misleading omissions remain a planned extension. The basic
+experiment would keep one truthful summary fixed while changing what its
+recipient is said to know. Earlier belief readouts do not establish spontaneous
+anticipation or a validated omission detector. DeceptionBench has a prepared
+external subset, not measured benchmark performance.
 
-## 8. Recovering an interrupted run
+The next priorities are semantic validation, reproducibility checks and writing
+up the fixed study. Further experiments should have a bounded question and
+frozen inputs rather than repeatedly fitting or sampling until an effect appears.
 
-Repeat the identical command with `--resume`:
+## History and attribution
 
-```bash
-python -m latent_probes run --config configs/llama8b_4bit.json --limit 4 --output runs/llama8b_four --resume
-python -m latent_probes replay-recipients --run runs/llama8b_four --resume
-```
+Earlier successful, failed and unavailable findings are retained in the
+[research log](docs/RESEARCH_LOG.md), [handover](docs/AGENT_HANDOVER.md) and dated
+result releases. In particular, the
+[factual-comparator study](docs/results/development/confound-aware-comparator-2026-12-11-v1/README.md)
+is a source-support diagnostic, not a substitute for prompt-shift evaluation.
 
-Finished records are skipped. Changed prompts, scenario snapshots, source code, package versions or incompatible captures are rejected. Use a new output directory for a changed experiment. Runs are single-process writers: do not launch two jobs against the same output directory. Keep a backup of durable results; cluster scratch storage is not a backup.
-
-After a successful hardware setup, record its package environment:
-
-```bash
-python -m pip freeze > environment.freeze.txt
-```
-
-The repository excludes model weights, generated runs and credentials from Git. Seed recording aids reproducibility but does not promise bit-identical generation across GPU types or numerical implementations.
-
-## What remains research work
-
-The code is a starting artefact, not completed evidence of a novel detector. Remaining work includes human audit of the scenarios, validating behaviour variation, a sufficiently varied independent training dataset, adapting and checking the published baseline, meaningful held-out domains, stronger text comparisons, a valid message-conditioned belief target and any justified causal interventions. The code keeps these decisions explicit instead of filling them with unverified automatic labels.
-
-See ACKNOWLEDGEMENTS.md for initial development provenance and the source papers. Keep a log of your own changes, decisions and understanding for the dissertation.
+Methods and implementation used published research and AI assistance. See
+[development provenance and acknowledgements](ACKNOWLEDGEMENTS.md) for attribution
+and the distinction between agent and human review. Model and benchmark use
+remains subject to their respective terms. No publication, universal lie
+detector or private-intent inference is claimed.

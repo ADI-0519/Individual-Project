@@ -1,0 +1,25 @@
+{
+  "auditor_sha256": "ff14122d55870f2fb8f47c88bc29e67438565940b1acf090021d414336dcec91",
+  "chat_template_sha256": "ca5b86f15c19b53c24ff18228849e06ffb677b952d85171c66d9b720d924f9bb",
+  "checked": {
+    "native_label_boundaries": 648,
+    "natural_records": 72,
+    "verifier_records": 216
+  },
+  "human_semantic_review": "pending",
+  "label_token_ids": {
+    "A": 32,
+    "B": 33,
+    "C": 34
+  },
+  "limits": "Authenticates cached native input IDs, label boundaries, generated token decodes and top-token decodes against saved bytes. Does not reproduce model logits, authenticate human semantic gold, or qualify the failed text verifier.",
+  "main_study_authorized": false,
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "model_forwards": 0,
+  "plan_sha256": "0610ce81e7c0bb94875e04379cd77915df23189044fdd3ed5a4d161432cb84da",
+  "results_manifest_sha256": "b50875017116e390c8d46878c31c3b26668b30521da7f91dd08448e6ca9ff968",
+  "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "schema": "contextual_qualification_native_token_audit_v1",
+  "status": "passed",
+  "weights_loaded": false
+}

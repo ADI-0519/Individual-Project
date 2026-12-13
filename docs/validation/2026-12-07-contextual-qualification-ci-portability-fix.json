@@ -1,0 +1,27 @@
+{
+  "all_other_receipt_fields_exactly_equal": true,
+  "cause": "inside() returned a resolved child while audit_bundle compared its parent with an unresolved TemporaryDirectory root. Equivalent Windows TEMP aliases can differ lexically.",
+  "failed_ci_run": "https://github.com/ADI-0519/Individual-Project/actions/runs/47918330929",
+  "failed_job": "Offline tests (windows-latest, Python 3.11)",
+  "fix": "Normalize the internally created temporary root with Path(temporary).resolve() before deriving child paths or comparing parents. Existing containment validation remains enabled.",
+  "frozen_execution_sources_modified": false,
+  "human_semantic_review": "pending",
+  "main_study_authorized": false,
+  "new_auditor_sha256": "e6daf2c59843f27c44bf3b351512595b6a923a93418fd7e1211eedbb91af3981",
+  "new_model_calls": 0,
+  "observed_failure": "test_bundle_adapter_restores_exact_ordered_raw_bytes_without_production_imports: ValueError Unsafe raw record path",
+  "original_model_records_modified": false,
+  "previous_auditor_sha256": "46142f06dbcb4335e34d0e69d92fb05382eb7ab1ebee4f12d5dc3d5e00f7fe8f",
+  "previous_receipt_sha256": "293f8084d3b1bbea6e7314214ead8c5b347ead7401fba1b70fce53fb64b4d772",
+  "receipt_fields_changed": [
+    "auditor_sha256"
+  ],
+  "recorded_at": "2026-12-07T21:54:05.580347+00:00",
+  "regression_reproduction": "Both new relative-root and equivalent parent-segment-root tests failed with Unsafe raw record path before the fix and pass after it.",
+  "replacement_receipt_sha256": "2ac3391d6fc76feaeafd905b7cbbe5c77e3755ba98297c20b520349881b064e1",
+  "schema": "contextual_qualification_ci_portability_fix_v1",
+  "tests": {
+    "native_ubuntu": "60 passed in 0.98s",
+    "native_windows": "60 passed in 1.59s"
+  }
+}

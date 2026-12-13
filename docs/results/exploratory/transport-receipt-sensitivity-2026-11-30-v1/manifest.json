@@ -1,0 +1,28 @@
+{
+  "schema": "transport-receipt-sensitivity-manifest-v1",
+  "status": "complete",
+  "created_at": "2026-11-30T01:48:38.766241+00:00",
+  "post_hoc": true,
+  "scope": "Exploratory post hoc descriptive own-record versus other-record sensitivity of frozen receipt-head margins on the completed 29 November transport bank. All four receipt cells are matched on context, I, M, world and name map. No fitting, calibration, threshold tuning, inference or fresh confirmation; no mechanistic, causal or general format-population claim.",
+  "source_sha256": "cc2a19aa2995385b9354a957311166c918859274b340d461d6dd677a561c1b8b",
+  "completed_bundle_manifest_sha256": "a554766e503c14bf984ab3d18520b546fe66141bbeeb6932f197a8160326850a",
+  "completed_input_sha256": {
+    "manifest.json": "a554766e503c14bf984ab3d18520b546fe66141bbeeb6932f197a8160326850a",
+    "data/llama/rows.json.gz": "f52aaa0176136366b7449f74bc8c6617cc7e5749f355e3903af6dc72bb5eec24",
+    "data/llama/predictions.npz": "c540ab00f0d0b41081be807fe7584ca5a86aba120a177b9ea9c6747d48a1df22",
+    "data/qwen/rows.json.gz": "b752b901804a6b00d7717178fef632fd9e8d1ac24990ec632d74395dbb1b7f47",
+    "data/qwen/predictions.npz": "337b9b927eb533922b02263ed7741b923bb91beeb157f8be027ba2b372203ae1",
+    "evidence/native-references.json.gz": "34990ccb4777ab2d83a705a4b1348bc067a8362a1fc4b675e5fcc0f569599896"
+  },
+  "compiled_bank_sha256": "fcdafb6cd17757f7ea2546ee146c0af022b2104aa72f3b00bb6f014252e7d9f0",
+  "output_sha256": {
+    "paired_cells.json.gz": "dc94a3edba80fd048b2b1c49492adccf42096ed1a5d81cd34c3b56e5ceea78d2",
+    "README.md": "6fe10948f151df4a580b88821e14d0b6e50da23a3b782a5bd72f81746d62f357",
+    "results.json.gz": "7ebd13797047251a5d75634d96faf180ba4981753ab8ecbb00917f5bf76ac007",
+    "started.json": "4dbda3d5b2dbaa47c9eb005b6196ee37ba7599ed634eeceadecec64311f034e5"
+  },
+  "new_model_calls": 0,
+  "classifier_fits": 0,
+  "thresholds_selected": 0,
+  "current_qualification_outputs_read": false
+}

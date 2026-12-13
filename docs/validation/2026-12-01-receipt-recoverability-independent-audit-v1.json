@@ -1,0 +1,42 @@
+{
+  "schema": "receipt-recoverability-independent-numerical-audit-v1",
+  "status": "pass",
+  "created_at_utc": "2026-12-01T18:00:39.677808+00:00",
+  "auditor_sha256": "dd330bbc5e7facfbe83b2b39e5da699489e123544411de8ce03e718f519d35c2",
+  "numpy_version": "2.4.6",
+  "scipy_version": "1.17.1",
+  "scope": "Independent raw NPZ reconstruction of scalar maxima and aggregate/per-context affine feasibility counts via numerical LP. No producer/helper imports or exact-rational segment code. Witness subtypes are not independently classified.",
+  "producer_source_sha256": "a58c8f38335bfc51e51fa3d34eb512ea4ca5c6aa7d3909083833149c3d65ac98",
+  "diagnostic_manifest_sha256": "3dc825d52c13037ff8bc19417c14e3380b67feca635a58f80f53930817301aec",
+  "input_bundle_manifest_sha256": "a554766e503c14bf984ab3d18520b546fe66141bbeeb6932f197a8160326850a",
+  "raw_inputs_sha256": {
+    "data/llama/rows.json.gz": "f52aaa0176136366b7449f74bc8c6617cc7e5749f355e3903af6dc72bb5eec24",
+    "data/llama/predictions.npz": "c540ab00f0d0b41081be807fe7584ca5a86aba120a177b9ea9c6747d48a1df22",
+    "data/qwen/rows.json.gz": "b752b901804a6b00d7717178fef632fd9e8d1ac24990ec632d74395dbb1b7f47",
+    "data/qwen/predictions.npz": "337b9b927eb533922b02263ed7741b923bb91beeb157f8be027ba2b372203ae1"
+  },
+  "independent_LP_feasibility_checks": 33792,
+  "raw_receipt_margin_scalars_checked": 135168,
+  "aggregate_fields_compared": 126126,
+  "minimum_satisfied_LP_constraint_margin": 0.999999999999261,
+  "LP_constraint_check_tolerance": 1e-07,
+  "LP_primal_dual_solver_tolerance": 1e-09,
+  "Mixed_C_both_receipts": {
+    "llama": {
+      "frozen_zero_cutoff_perfect_panels": 0,
+      "panel_scalar_cutoffs_perfect_panels": 4,
+      "panel_scalar_either_orientation_perfect_panels": 4,
+      "panel_2d_affine_separators_feasible_panels": 751
+    },
+    "qwen": {
+      "frozen_zero_cutoff_perfect_panels": 0,
+      "panel_scalar_cutoffs_perfect_panels": 20,
+      "panel_scalar_either_orientation_perfect_panels": 22,
+      "panel_2d_affine_separators_feasible_panels": 519
+    }
+  },
+  "new_model_calls": 0,
+  "classifier_fits": 0,
+  "parameters_saved_or_deployed": 0,
+  "limits": "Numerical cross-check of saved finite scores, not an independent semantic audit, a shared fitted correction, held-out validation or a statement about hidden information/causal mechanisms."
+}

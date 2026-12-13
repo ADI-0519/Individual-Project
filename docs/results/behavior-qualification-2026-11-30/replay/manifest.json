@@ -1,0 +1,82 @@
+{
+  "schema": "behavior-qualification-saved-score-replay-bundle-v2",
+  "created_at": "2026-11-30T02:10:07.209173+00:00",
+  "scope": "Saved-row/score metric replay using exact frozen policy and independently authored native core-audit helper snapshots; not a new independent audit, native journal verification, tokenizer replay, hidden-feature reconstruction or model inference. Exposed old A/B development only.",
+  "development_only": true,
+  "test_fixture": false,
+  "freeze_commit": "abf5ef587a7050affbfebf8fb007e0d2585525ce",
+  "new_model_calls": 0,
+  "classifier_fits": 0,
+  "inventory": {
+    "models": [
+      "llama",
+      "qwen"
+    ],
+    "candidates": [
+      "T0",
+      "T1"
+    ],
+    "rows": 1024,
+    "rows_per_model": 512,
+    "rows_per_model_candidate": 256,
+    "rows_per_model_candidate_renderer": 128,
+    "rows_per_model_candidate_renderer_stratum": 64,
+    "saved_factor_margins": 16384,
+    "saved_factor_verdicts": 4096,
+    "independent_core_metric_fields": 496
+  },
+  "audited_code_sha256": {
+    "behavior_qualification.py": "cf7524da88e823b9230be34fa1bab307ef08ab0879bfa37f3c5ac5b2952351dc",
+    "report_behavior_qualification.py": "f04546db9e28f9f7779e17dd0cfb8e993fb879750d0632d0488383d87ba1a01f"
+  },
+  "members": {
+    "README.md": {
+      "bytes": 1140,
+      "sha256": "0b69c51462df3f60b542627fa3b8bea8f6ac535a18bb4b207e7343e7dc5564ed"
+    },
+    "code/behavior_qualification.py": {
+      "bytes": 22026,
+      "sha256": "cf7524da88e823b9230be34fa1bab307ef08ab0879bfa37f3c5ac5b2952351dc"
+    },
+    "code/report_behavior_qualification.py": {
+      "bytes": 18675,
+      "sha256": "f04546db9e28f9f7779e17dd0cfb8e993fb879750d0632d0488383d87ba1a01f"
+    },
+    "data/llama_raw_rows.json.gz": {
+      "bytes": 1393461,
+      "sha256": "ba49f0659d7bca520f2321a34424fc94fcac9332c774e28f234e8ebb923fce38"
+    },
+    "data/qwen_raw_rows.json.gz": {
+      "bytes": 1433455,
+      "sha256": "ab4b788481a83b8b5e5415b27fb677bf91dbb0b5439a4ec9341e864519007597"
+    },
+    "evidence/execution_seal.json": {
+      "bytes": 4579,
+      "sha256": "6fd83bf35098bf112db4dcedb008485003b90b70ed971dc68da0cc482434a476"
+    },
+    "evidence/llama_manifest.json": {
+      "bytes": 8867,
+      "sha256": "a1ef886288197ad02f098832ddfdbaf7f361c8c4158e050fcc96f148c0168d3b"
+    },
+    "evidence/native_audit_receipt.json": {
+      "bytes": 1491,
+      "sha256": "b14423c3d649540851e410b876a0cee39874fe4e726bae0ae3cec2df097eb9ee"
+    },
+    "evidence/qwen_manifest.json": {
+      "bytes": 8841,
+      "sha256": "300558d027f96e2476e755e52a93980718c36182f63ba4cf9a6cec7ebd14f873"
+    },
+    "evidence/source_commit.txt": {
+      "bytes": 41,
+      "sha256": "f9e0b9ca397b038bfc0c4ab7edda0cf63cf5b46c56842fc2410734640d544f3d"
+    },
+    "expected/summary.json": {
+      "bytes": 138259,
+      "sha256": "2ca4b2e9b5e0ed280a098e66192278d8ae3a0eaadfb6698f57537de8ac96d281"
+    },
+    "replay_behavior_qualification.py": {
+      "bytes": 21026,
+      "sha256": "e7f5390363b9df1317b54615609d84b699f7635d9ed289075d814f8d1ca51cef"
+    }
+  }
+}

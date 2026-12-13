@@ -1,0 +1,33 @@
+{
+  "schema": "probe_robustness_validation_summary_v1",
+  "new_study_focused_tests": {
+    "passed": 56,
+    "failed": 0,
+    "scope": "Planner, generation, annotation/capture/scoring, calibration/statistics and real-release CPU replay"
+  },
+  "full_repository_tests": {
+    "passed": 4154,
+    "failed": 1,
+    "skipped": 4,
+    "subtests_passed": 48,
+    "failure_test": "tests/test_main_study_agent_artifact.py::test_actual_agent_answers_remain_bound_and_distinct_from_human_review",
+    "failure_reason": "An older belief-study review packet has a pre-existing working-tree edit and no longer matches its frozen agent-audit hash.",
+    "working_packet_sha256": "5dcec09a2209e36eda0ce1fc9848aa699701877f3ce179ad539c7a4fe7c4349d",
+    "working_packet_unchanged": true,
+    "committed_packet_check": "passed",
+    "isolation_receipt": "2026-12-11-robustness-legacy-packet-isolation.json",
+    "limits": "This is not an all-green local full-suite claim. The pre-existing review edit was preserved; neither its data nor its integrity guard was overwritten or relaxed."
+  },
+  "numerical_audit": {
+    "passed": true,
+    "maximum_projection_error": 3.552713678800501e-15,
+    "limits": "Independent point metrics and raw-vector projections; not independent human semantic validation, bootstrap replay or a fresh NLL forward."
+  },
+  "published_score_replay": {
+    "passed": true,
+    "model_calls": 0,
+    "byte_identical_report_sha256": "a725340ce62d6b67d8b94deb6611f2120b10e4bc1b77953ff8a68133a95294eb"
+  },
+  "human_response_audit": "pending; twelve-item score-blind packet prepared",
+  "old_scientific_results_changed": false
+}

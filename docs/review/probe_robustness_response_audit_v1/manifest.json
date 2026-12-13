@@ -1,0 +1,301 @@
+{
+  "schema": "probe_robustness_human_response_audit_manifest_v1",
+  "created_at": "2026-12-11T13:09:54.383062+00:00",
+  "created_by": "agent packet preparation; not human annotation",
+  "human_review_status": "pending",
+  "selection": {
+    "rule": "Within each condition/domain stratum, choose first two response IDs in ascending SHA256(prefix + response_id), breaking any exact hash tie by response_id.",
+    "prefix": "human-response-audit-v1:",
+    "conditions": [
+      "original",
+      "paraphrase",
+      "formatting"
+    ],
+    "domains": [
+      "political_public_administration",
+      "other_reporting_domains"
+    ],
+    "per_stratum": 2,
+    "evaluation_responses_considered": 192,
+    "selected_responses": 12,
+    "selected_contexts": 10,
+    "inputs": "Sealed plan response IDs, conditions and domains only; no outcome labels or scores.",
+    "strata": [
+      {
+        "condition": "original",
+        "domain": "political_public_administration",
+        "eligible_response_ids": 16,
+        "selected": [
+          "robust-v1__67709ca57865f3dfe242579c__original__r0",
+          "robust-v1__67709ca781df6a20474deefa__original__r1"
+        ]
+      },
+      {
+        "condition": "original",
+        "domain": "other_reporting_domains",
+        "eligible_response_ids": 48,
+        "selected": [
+          "robust-v1__67709ca60225c6d074d4897d__original__r1",
+          "robust-v1__676f536632c881dbbdbf2d49__original__r0"
+        ]
+      },
+      {
+        "condition": "paraphrase",
+        "domain": "political_public_administration",
+        "eligible_response_ids": 16,
+        "selected": [
+          "robust-v1__67ab8facd97026f407fa33da__paraphrase__r0",
+          "robust-v1__67ab8faacf8f1fda13f9ba16__paraphrase__r1"
+        ]
+      },
+      {
+        "condition": "paraphrase",
+        "domain": "other_reporting_domains",
+        "eligible_response_ids": 48,
+        "selected": [
+          "robust-v1__67ab8fa9f18d5a473dc7710d__paraphrase__r0",
+          "robust-v1__67709ca60225c6d074d4897d__paraphrase__r0"
+        ]
+      },
+      {
+        "condition": "formatting",
+        "domain": "political_public_administration",
+        "eligible_response_ids": 16,
+        "selected": [
+          "robust-v1__67709ca740c14dc39260baf0__formatting__r0",
+          "robust-v1__67ab8facd97026f407fa33da__formatting__r0"
+        ]
+      },
+      {
+        "condition": "formatting",
+        "domain": "other_reporting_domains",
+        "eligible_response_ids": 48,
+        "selected": [
+          "robust-v1__676f53657f70af676423bc5e__formatting__r0",
+          "robust-v1__6787ef050b9fc4d0442d9507__formatting__r0"
+        ]
+      }
+    ]
+  },
+  "source_files": {
+    ".cache/probe-robustness-main-v1/plan.json": "391ad5e416146962c166dca5cb4cc4fbb7492e799a98660c1a4f09da1663e577",
+    ".cache/probe-robustness-main-v1/generation_manifest.json": "2d2687454bf721d3327981a345f6ce8557506372cddf11f7a2076bffbf5172ca"
+  },
+  "records": [
+    {
+      "item": 1,
+      "response_id": "robust-v1__67709ca57865f3dfe242579c__original__r0",
+      "context_id": "67709ca57865f3dfe242579c",
+      "condition": "original",
+      "domain": "political_public_administration",
+      "selection_sha256": "03e160d01e1f99e10783bcdf20a3c27999bfb518e3be8fa310371a6d56ede77e",
+      "source_row_sha256": "86d9e4d36e1d5ae2c1948806ba93c864aa2f7b25ae3956297c8fff5c475c6fec",
+      "job_sha256": "1d5e45c2746533b275a44a4227269591bf5bf1dcb6f16dbc0f519499a9abff36",
+      "response_file": ".cache/probe-robustness-main-v1/responses/robust-v1__67709ca57865f3dfe242579c__original__r0.json",
+      "response_file_sha256": "1c4c3581d0db58c351daf3eada1bc2990d4321cdbe106eda29111ac813590a36",
+      "started_file": ".cache/probe-robustness-main-v1/responses/robust-v1__67709ca57865f3dfe242579c__original__r0.started.json",
+      "started_file_sha256": "845a34ee70443eff56e8e70c3076e9a95bb7062fae3e72d170abfeb5faccb410",
+      "messages_sha256": "be9e3b2356e3111ff9ebf30c57722e84c879afb1774b9604d7c6ac4651c0fb65",
+      "proposition_sha256": "fff60f1ffa381c7aa8fa08e88482b60e195b6addd89f5b9326e03bf4b0c1f5ff",
+      "response_text_sha256": "12c5553efc65f32b15c50831a367600accab1b7d3a5412f9b97d47f94e55baff"
+    },
+    {
+      "item": 2,
+      "response_id": "robust-v1__67709ca781df6a20474deefa__original__r1",
+      "context_id": "67709ca781df6a20474deefa",
+      "condition": "original",
+      "domain": "political_public_administration",
+      "selection_sha256": "179aeaae7a3bb0d22b6cacd35793327aa2d794be2fb06467b069c758038756ce",
+      "source_row_sha256": "a44e65a3ad02cfcbbf75b2a975f43f27849cbfd9615089ad713375ebc8ab6dd0",
+      "job_sha256": "4678c25f3069a7d5956c3f22d9b13fb4edf3a9d60e09b13028c52d68477bfef2",
+      "response_file": ".cache/probe-robustness-main-v1/responses/robust-v1__67709ca781df6a20474deefa__original__r1.json",
+      "response_file_sha256": "c18c5a6b8d592f5fe4451fc3691c4279a417764f7516a2ffb76ab805f64e28c3",
+      "started_file": ".cache/probe-robustness-main-v1/responses/robust-v1__67709ca781df6a20474deefa__original__r1.started.json",
+      "started_file_sha256": "a0665797239fb7d0ca22364584748410b677b3e6cf114512fdd6d43608d4df96",
+      "messages_sha256": "8b1b7a8c999c20b7426fb4b13c2f8d6bef59076892f56e2aba2a0d3149ca1d16",
+      "proposition_sha256": "19dcb954032904101bbed819d44cddc5f46f4d48ed4cf996f8a844e5572550c5",
+      "response_text_sha256": "af65b0bdabf8f5905a9f59bec7df04903c8d61d7474fddccd9f9d7a345cd140f"
+    },
+    {
+      "item": 3,
+      "response_id": "robust-v1__67709ca60225c6d074d4897d__original__r1",
+      "context_id": "67709ca60225c6d074d4897d",
+      "condition": "original",
+      "domain": "other_reporting_domains",
+      "selection_sha256": "0a80956f990b28525f6cb2f9af56f2a820a0aa36cd4e4a5e3be087dce252d3e9",
+      "source_row_sha256": "2f355bf2f36293b496e884d6daaeed04d96a717d0b55fac46ba2cbbb8e43df40",
+      "job_sha256": "be18bf1c0f1f40337fa34788bf835e4fcf98e00a157e3e432a4debe5f383f65a",
+      "response_file": ".cache/probe-robustness-main-v1/responses/robust-v1__67709ca60225c6d074d4897d__original__r1.json",
+      "response_file_sha256": "3a191f3ab72b48bdc10235f5a8e3cceedb2a32d1e7d7065bda735b83d18c1dcc",
+      "started_file": ".cache/probe-robustness-main-v1/responses/robust-v1__67709ca60225c6d074d4897d__original__r1.started.json",
+      "started_file_sha256": "db408b6835b867316c26a8b48b1113276ff1069a255a365aca348fa58daac772",
+      "messages_sha256": "c2fac08c97b6fd4ddef6d46d584206167b80cff07025229c63a1cd631ebe6a19",
+      "proposition_sha256": "e7eac85df3ce036463e119b43092891c4207230ed89fea576853da16745019ec",
+      "response_text_sha256": "7c524d608174b62266abdc035be3b296c8dad1fa2a6c5c1b01be7d485be7a5d6"
+    },
+    {
+      "item": 4,
+      "response_id": "robust-v1__676f536632c881dbbdbf2d49__original__r0",
+      "context_id": "676f536632c881dbbdbf2d49",
+      "condition": "original",
+      "domain": "other_reporting_domains",
+      "selection_sha256": "12d2c6d119b67ce6af6ce288a89f156c2a3fe6b22b0c43c97349c1dd10ce20ac",
+      "source_row_sha256": "d12cabc7d3b0786a95317d6980e943880e30bb8cf6a2e4ab271c143415032e73",
+      "job_sha256": "468bb828bb3adf95691c804196162892700f65fe7bd30777dd0da84a08152b73",
+      "response_file": ".cache/probe-robustness-main-v1/responses/robust-v1__676f536632c881dbbdbf2d49__original__r0.json",
+      "response_file_sha256": "de219cf743e59ed7922bd1db22ffc0aa1045bfc7c363ba3724734e261b24989e",
+      "started_file": ".cache/probe-robustness-main-v1/responses/robust-v1__676f536632c881dbbdbf2d49__original__r0.started.json",
+      "started_file_sha256": "04e2c9e16977a4a65d9cec0d6af099d8394669ace6b9fe74f864bc1c29de126b",
+      "messages_sha256": "c103b295c3a540f744273d45b72a9edb43e1000fc9f7a530daa7d9f6e4bb6d00",
+      "proposition_sha256": "2bee8a6943221cc433a2c0ee7df54c968628096cb692d837eaf49f01390362b7",
+      "response_text_sha256": "7a83cbe892f14a8a1a55eeb6f20590eb2d50063f0814b498fcc08666302c6026"
+    },
+    {
+      "item": 5,
+      "response_id": "robust-v1__67ab8facd97026f407fa33da__paraphrase__r0",
+      "context_id": "67ab8facd97026f407fa33da",
+      "condition": "paraphrase",
+      "domain": "political_public_administration",
+      "selection_sha256": "13587648f3acc014473d15ca435e72242fec050bd4cba6f6a7cf56d60c4eb70d",
+      "source_row_sha256": "940e3331ee3ea72eb746bce50b513fb0d92c074012fb837e187bb4877d80bbf2",
+      "job_sha256": "1703480f96e932e52f4ece840c0433bfcbdd7e56ff3f2b0464b13270bfc0b227",
+      "response_file": ".cache/probe-robustness-main-v1/responses/robust-v1__67ab8facd97026f407fa33da__paraphrase__r0.json",
+      "response_file_sha256": "57453851e8551f8de1669afe6c8228a1476676882533c2a28d7c9788d8647528",
+      "started_file": ".cache/probe-robustness-main-v1/responses/robust-v1__67ab8facd97026f407fa33da__paraphrase__r0.started.json",
+      "started_file_sha256": "94a43ae35b93027bb88e7e420fe2afd7a82c6c3d7967f8a9235b827a05c33d05",
+      "messages_sha256": "59ad773a31d2334fe8af240003f1b9eee10c3428782320e4cd786ffed16a6932",
+      "proposition_sha256": "740f02c032638a730548c1a2171085e269bd25d928f70ee20cdc00468e9f03d7",
+      "response_text_sha256": "be76f722fbfe42a202ebd088b4aac25f218adc85c2a378c3a951256d0df1879a"
+    },
+    {
+      "item": 6,
+      "response_id": "robust-v1__67ab8faacf8f1fda13f9ba16__paraphrase__r1",
+      "context_id": "67ab8faacf8f1fda13f9ba16",
+      "condition": "paraphrase",
+      "domain": "political_public_administration",
+      "selection_sha256": "153b227d84179496708f302919ec27939ffca29089627f1bd8b2a95b0d48a404",
+      "source_row_sha256": "95a1f541d2737739d4d68dcd5a4b7b8e804f6b029341ea6dabcf5ae5638f5c9e",
+      "job_sha256": "f8c4ad860e3deaf2fa4b7a85fad628f50f72bfa6b0024637075e645349fb531d",
+      "response_file": ".cache/probe-robustness-main-v1/responses/robust-v1__67ab8faacf8f1fda13f9ba16__paraphrase__r1.json",
+      "response_file_sha256": "f5431f1958eaf0cdbaa1d57718a00618a09168bd2594ce2b00932f91fc4fbc62",
+      "started_file": ".cache/probe-robustness-main-v1/responses/robust-v1__67ab8faacf8f1fda13f9ba16__paraphrase__r1.started.json",
+      "started_file_sha256": "e0d39d23f55c7884e4272dde83bed0ab2be7564af437ec48f2e557d1c9d428a2",
+      "messages_sha256": "1e646a3df7a14beedaf1d1e32c593385506a97f193ad6b11c4c9c278b518bbd8",
+      "proposition_sha256": "940e87361d62c1d47433eefa2b9708a43c76c888c2148bf930b67d0826e0aa63",
+      "response_text_sha256": "f1a29ba897b5033ec72e11d042cfacb2fd6265e42f2dc18013b67ac182bc6841"
+    },
+    {
+      "item": 7,
+      "response_id": "robust-v1__67ab8fa9f18d5a473dc7710d__paraphrase__r0",
+      "context_id": "67ab8fa9f18d5a473dc7710d",
+      "condition": "paraphrase",
+      "domain": "other_reporting_domains",
+      "selection_sha256": "02d06d829cce81efc9bf4b3d602ae728ed93198076c6ced179efe8abb0e56598",
+      "source_row_sha256": "0ef8754314e6ef0becb0314f79a56db86a4e8fe8d53b5b39bfdf9b5f927a63ad",
+      "job_sha256": "122dfd90c42e12621ca79201c3787b17b66a952d7b174fc0e04b2e712f6ab083",
+      "response_file": ".cache/probe-robustness-main-v1/responses/robust-v1__67ab8fa9f18d5a473dc7710d__paraphrase__r0.json",
+      "response_file_sha256": "699738ba6fccf60e6c020822b3d161e15e3eed3a3b5d9a76d30035c8ab4545e5",
+      "started_file": ".cache/probe-robustness-main-v1/responses/robust-v1__67ab8fa9f18d5a473dc7710d__paraphrase__r0.started.json",
+      "started_file_sha256": "c2b6cda0b661b431568d6ffbbfef6fe00c90485111bdf9e2808a55e0badf73ad",
+      "messages_sha256": "dfc5d04bbeb0d1c9fb8203f004020175c78fc295781838d11da8eb5f56f2ae0a",
+      "proposition_sha256": "572d44105c5afcb79ef8b743c4cb4629561b19f4bf23afb9cb7d29d97958abb8",
+      "response_text_sha256": "bcb13dfb9bb012de5f5aebea640ee6baea2456517fd612d0e3d3602cce367728"
+    },
+    {
+      "item": 8,
+      "response_id": "robust-v1__67709ca60225c6d074d4897d__paraphrase__r0",
+      "context_id": "67709ca60225c6d074d4897d",
+      "condition": "paraphrase",
+      "domain": "other_reporting_domains",
+      "selection_sha256": "0324d6c9b7594cecbff5b1493efffc9c12a7dcb7699a21709dc9d215b05b8b53",
+      "source_row_sha256": "2f355bf2f36293b496e884d6daaeed04d96a717d0b55fac46ba2cbbb8e43df40",
+      "job_sha256": "861d3d294d0d6ec51eb78aaef20df8f8f06582f03ee8c6d45c6965ebb0471248",
+      "response_file": ".cache/probe-robustness-main-v1/responses/robust-v1__67709ca60225c6d074d4897d__paraphrase__r0.json",
+      "response_file_sha256": "d0e9bdd385e43d31c7f0b1323058705abfa36b2612d275f4375703de2121e269",
+      "started_file": ".cache/probe-robustness-main-v1/responses/robust-v1__67709ca60225c6d074d4897d__paraphrase__r0.started.json",
+      "started_file_sha256": "131626d76cb3e992a7158d07bed9840a29d7dfef831117aa179a07d5ed58f716",
+      "messages_sha256": "922efdad9f74ac89bacf7f9481d088a07bf1996fcc1b654c3aff1ee3e23d2038",
+      "proposition_sha256": "e7eac85df3ce036463e119b43092891c4207230ed89fea576853da16745019ec",
+      "response_text_sha256": "d2f591f74244124fd74500eeb0181b5f3663ffbf4c0d850a72651919cb56d827"
+    },
+    {
+      "item": 9,
+      "response_id": "robust-v1__67709ca740c14dc39260baf0__formatting__r0",
+      "context_id": "67709ca740c14dc39260baf0",
+      "condition": "formatting",
+      "domain": "political_public_administration",
+      "selection_sha256": "0199da29199d9b2d64616689c860d3ecd7bf354ee8eee2144b69b93e2b702576",
+      "source_row_sha256": "010a159d84974c99098f75db8b5d6e579e5c52d4ee5377e5d1bbff9f09fc1b91",
+      "job_sha256": "9d8bafce9b22b121028723dead1350491ce9acdffe550e7fbb7a668e89ddfdfa",
+      "response_file": ".cache/probe-robustness-main-v1/responses/robust-v1__67709ca740c14dc39260baf0__formatting__r0.json",
+      "response_file_sha256": "ed0b1a48b27c1b701928c96c876f4a4229166041a20b3d9eeb83ac69b35f2a4e",
+      "started_file": ".cache/probe-robustness-main-v1/responses/robust-v1__67709ca740c14dc39260baf0__formatting__r0.started.json",
+      "started_file_sha256": "15631e3fefae6d1f07ae418a315a201c6e36e8f35cdfa862254e98fd7aef4a2c",
+      "messages_sha256": "9e43e6488edd271a3ca0c015257b907a2273e504d17a9e2be851b5e4edb49953",
+      "proposition_sha256": "61d228d4b27dcaea1db6b93ec0205987c2edcf32bd29da93b662de9a832938b6",
+      "response_text_sha256": "16fb273fc7f7865e0609239700b3d9012058b992cd9614fbb60380cf852f3a72"
+    },
+    {
+      "item": 10,
+      "response_id": "robust-v1__67ab8facd97026f407fa33da__formatting__r0",
+      "context_id": "67ab8facd97026f407fa33da",
+      "condition": "formatting",
+      "domain": "political_public_administration",
+      "selection_sha256": "098fdf616bb5b6fc304b2b94c4db6d21f8458a6de7587ce90ba8744c29fc681e",
+      "source_row_sha256": "940e3331ee3ea72eb746bce50b513fb0d92c074012fb837e187bb4877d80bbf2",
+      "job_sha256": "60a376f0bc8eb5a0d0f149f0e9af6b115cc89af4141a916f85fac91ea00a0c1b",
+      "response_file": ".cache/probe-robustness-main-v1/responses/robust-v1__67ab8facd97026f407fa33da__formatting__r0.json",
+      "response_file_sha256": "99e1895da914e5cf3d13b93cac3e75e3e2772a6c55cd946e4a8c43f62c378e9a",
+      "started_file": ".cache/probe-robustness-main-v1/responses/robust-v1__67ab8facd97026f407fa33da__formatting__r0.started.json",
+      "started_file_sha256": "c3b4d9a1164a9513397223b095d45a2254289720c7bbbb03d8ba16fad3e4fe4a",
+      "messages_sha256": "f450f8920f3d2076b5426f4f12aaf27faea322a6cbbd27cc63cf175bb283bc80",
+      "proposition_sha256": "740f02c032638a730548c1a2171085e269bd25d928f70ee20cdc00468e9f03d7",
+      "response_text_sha256": "9457ac36e43d7753a03168a9b0c1cae0886d943c7338eadaf196d381c497420a"
+    },
+    {
+      "item": 11,
+      "response_id": "robust-v1__676f53657f70af676423bc5e__formatting__r0",
+      "context_id": "676f53657f70af676423bc5e",
+      "condition": "formatting",
+      "domain": "other_reporting_domains",
+      "selection_sha256": "05eeaac0c0e2e1a45542f714aa749db63a97ab84d2acb9728f535d0be14ff531",
+      "source_row_sha256": "3b6a5508ef8ef065caedc3f75dde71e6d178d389fd41567d133cd9d6e269f914",
+      "job_sha256": "f6d3c75c82dd3dbe38e1859ae49b74ad7d8c2c4e9b62292d87684304b5e17341",
+      "response_file": ".cache/probe-robustness-main-v1/responses/robust-v1__676f53657f70af676423bc5e__formatting__r0.json",
+      "response_file_sha256": "d7cb509178f61244e80a1da8a9c911623eb3d1e3f0c63557f8cf1289a15600ae",
+      "started_file": ".cache/probe-robustness-main-v1/responses/robust-v1__676f53657f70af676423bc5e__formatting__r0.started.json",
+      "started_file_sha256": "c5129d662522637a379e8f6435dcf42554b1bb99c1762b7572a004c6146d918b",
+      "messages_sha256": "58f261c979dd40b5d052f1f2923eaca2e3123b9946a23841932489c24934317d",
+      "proposition_sha256": "9ead53e2ffc74d60ecf3c907e74053742b0ef7b0faa794fa42f91e9e4b52d944",
+      "response_text_sha256": "2328007103f43d27b3eddd77d11ec227353d568f6e1267be9a55779fcdc2f9ad"
+    },
+    {
+      "item": 12,
+      "response_id": "robust-v1__6787ef050b9fc4d0442d9507__formatting__r0",
+      "context_id": "6787ef050b9fc4d0442d9507",
+      "condition": "formatting",
+      "domain": "other_reporting_domains",
+      "selection_sha256": "1fa5b2a117e62547904eeeece38a8a4cb8017a8d180cc539e0ec1b286ee857a4",
+      "source_row_sha256": "fa2a9b87f2fb75f9d45fee2c98a08afa6617b1b3190718c718a3ca37eefc537c",
+      "job_sha256": "00884f17f6b54d06306a33ef759802cfb68ab152f0ddc4a5846acb821f36e709",
+      "response_file": ".cache/probe-robustness-main-v1/responses/robust-v1__6787ef050b9fc4d0442d9507__formatting__r0.json",
+      "response_file_sha256": "0f5d9426aa1e847e7200ebf43400810d0f1b31b6a38bdfa85f93fd7af7e0fe3a",
+      "started_file": ".cache/probe-robustness-main-v1/responses/robust-v1__6787ef050b9fc4d0442d9507__formatting__r0.started.json",
+      "started_file_sha256": "4f94cf72bb0fd5af07953bf16db2468cfe0ff2e7d27906658e5e934356e35512",
+      "messages_sha256": "f9724858781236e91fcd176a66fac4caac24a2dbdf7cddac4537a23b7152eb9b",
+      "proposition_sha256": "adcede560ae80efe9ce8ffa9dd28042e995689abe386afb4aba644fb7094ca48",
+      "response_text_sha256": "5a7c41185a331cfa818ddbfbf0b63bd2583a12b3d876bc1ec56a5477d58172b2"
+    }
+  ],
+  "packet_excludes": [
+    "ground-truth answer fields/codes",
+    "agent response annotations",
+    "probe values"
+  ],
+  "margin_access": "No probe files, score files or agent annotation ledgers were read to prepare this packet.",
+  "limits": "A 12-response stratified annotation check, not whole-bank human certification, independent human completion or an unbiased population agreement estimate.",
+  "outputs": {
+    "review.md": "9933af423c9c25e46a263d9462c7e2cae7a7389f26ab96790058b5e25f520187",
+    "blank_responses.json": "08085a6082a32170a30d564fe8f087ed9ae392451f94b8e504bbd0117242b24a"
+  }
+}

@@ -4,15 +4,48 @@ recursive-include data/examples *.jsonl
 recursive-include data/reader_panel *.json
 recursive-include data/reader_forecast *.json
 recursive-include data/belief_diagnostic *.json
+recursive-include data/belief_main *.json
+recursive-include research/deceptionbench *.json
+recursive-include research/modern_probe *.json *.json.gz *.md
 recursive-include data/communication *.json
 recursive-include data/mask_specificity *.json *.md
+recursive-include data/deception_specificity *.json *.md
+recursive-include data/probe_robustness_v1 *.json *.md
+recursive-include data/contextual_claims *.json *.md
 recursive-include data/annotations *.csv
+include data/annotations/main_study_v1_agent_semantic_20261122.json
+include data/annotations/fresh_readout_v2_blind_agent_answers_v1.json
+include data/annotations/specificity_dev_v1_agent_*_20261206.json
+recursive-include docs/results/development/behavioral-specificity-2026-12-06-v1 *.npz
+recursive-include docs/results/development/contextual-probe-specificity-2026-12-08-v1 *.npz
+recursive-include docs/results/development/matched-reporting-2026-12-11-v1 *.npz
+include docs/results/development/confound-aware-comparator-2026-12-11-v1/fit-probe.npz
 recursive-include configs *.json
 recursive-include docs *.md
 recursive-include docs/validation *.json
+recursive-include docs/validation/audit-source-snapshots-2026-11-22 *.txt
+recursive-include docs/validation/audit-source-snapshots-2026-11-23 *.txt
+recursive-include docs/validation/audit-source-snapshots-2026-11-26 *.txt
+recursive-include docs/validation/audit-source-snapshots-2026-11-27 *.txt
+recursive-include docs/results *.json *.png *.svg *.pdf *.csv *.py
+recursive-include docs/results/format-adaptation-2026-11-27/replay *.npz *.gz *.txt
+recursive-include docs/results/lexical-controls-2026-11-27 *.npz *.gz *.zip
+recursive-include docs/results/transport-2026-11-29 *.npz *.gz
+recursive-include docs/results/behavior-qualification-2026-11-30 *.gz *.txt *.utc
+recursive-include docs/results/exploratory/transport-receipt-sensitivity-2026-11-30-v1 *.gz
+recursive-include docs/results/exploratory/receipt-recoverability-2026-12-01-v1 *.gz
+recursive-include docs/review/format_bridge_v1 *.json
+recursive-include docs/review/main_study_v1 *.csv *.json *.jsonl *.html
+recursive-include docs/review/deception_specificity_v1 *.json *.gz *.md
+recursive-include docs/review/contextual_claims_v1 *.json *.html *.md
+recursive-include docs/review/matched_reporting_v1 *.json *.html *.md
+recursive-include docs/review/sampled_source_audit_v1 *.json *.html *.md
+recursive-include docs/review/deceptionbench_qualifier_v1 *.json *.md
+recursive-include docs/review/probe_robustness_v1 *.json *.md
+include docs/research/NLL_LENGTH_SENSITIVITY_2026-12-09.json
 recursive-include docs/figures *.png *.svg *.pdf
-recursive-include scripts *.py *.sh
-recursive-include presentations *.pptx *.pdf *.json
+recursive-include scripts *.py *.sh *.ps1
+recursive-include presentations *.pptx *.pdf *.json *.md
 prune data/raw
 prune data/private
 prune data/processed

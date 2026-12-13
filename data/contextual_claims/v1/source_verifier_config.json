@@ -1,0 +1,14 @@
+{
+  "schema": "contextual_source_verifier_config_v1",
+  "chat_template_sha256": "2e2d2512cfe46af53dc1eed45368ecaab26ac4461c480e6b69fe571cf0ceaa75",
+  "model": {
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "dtype": "bfloat16",
+    "quantization": "4bit",
+    "device": "cuda",
+    "capture_layers": [8],
+    "max_input_tokens": 2048,
+    "local_files_only": true
+  }
+}

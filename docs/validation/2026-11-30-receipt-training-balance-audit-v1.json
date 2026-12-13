@@ -1,0 +1,1308 @@
+{
+  "schema": "receipt-training-balance-audit-v1",
+  "created_at_utc": "2026-11-30T23:11:53.765719+00:00",
+  "status": "pass",
+  "scope": "Independent stdlib reconstruction from original actual fit plans, captured inputs and frozen fitted-arm membership; no model calls, fits, activation loading, tokenization or producer imports.",
+  "new_model_calls": 0,
+  "new_classifier_fits": 0,
+  "input_sha256": [
+    {
+      "category": "native_preparation",
+      "path": "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/preparation.json",
+      "sha256": "d714ce20a2380192cd1e0859b8b251ac7639646d99b7446cab775e56ade960aa"
+    },
+    {
+      "category": "public_preparation",
+      "path": "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/docs/results/format-adaptation-2026-11-27/preparation.json",
+      "sha256": "d714ce20a2380192cd1e0859b8b251ac7639646d99b7446cab775e56ade960aa"
+    },
+    {
+      "category": "public_compiled_bank",
+      "path": "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/data/belief_main/format_adaptation_v1/compiled_v1/bank.json",
+      "sha256": "a05737d2b0ceaccbc71588ffdde31e3dfe73a251d3acbacf0dad190c8375aeed"
+    },
+    {
+      "category": "public_source",
+      "path": "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/src/latent_probes/format_adaptation_bank.py",
+      "sha256": "6431ceb0904130a9fdf321d399558620d3b653ad040947523e7d364a6c3f6ebb"
+    },
+    {
+      "category": "public_source",
+      "path": "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/src/latent_probes/format_adaptation_fit.py",
+      "sha256": "3123300615abbe77288f06c283805157054cfb092284169df5e1731c0c76a770"
+    },
+    {
+      "category": "public_source",
+      "path": "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/docs/FORMAT_ADAPTATION_EXECUTION_PROTOCOL_V1.md",
+      "sha256": "36330a0fd820f84791eca9f06534dde23dcbe9514328e10995250979fe1755e1"
+    },
+    {
+      "category": "public_source",
+      "path": "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/data/belief_main/format_adaptation_v1/compiled_v1/allocation_audit.json",
+      "sha256": "405fba0555f8fcb6be452dec98de33cd06673400fb09653bf6d0ec452c701239"
+    },
+    {
+      "category": "native_fit_plan",
+      "path": "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/llama/fit_plan.json",
+      "sha256": "fc924839fdf65cdc926b29b39e08640e6bc6cfa927dbdd88fe3d1e42e6f51783"
+    },
+    {
+      "category": "native_fit_captures",
+      "path": "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/llama/fit/rows.json",
+      "sha256": "a30b075c2693fe9293afa6f3a21e0d3f5b22f2a7515bf1df7ce6e0f03188ec0b"
+    },
+    {
+      "category": "native_fit_manifest",
+      "path": "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/llama/fit/manifest.json",
+      "sha256": "47570a682b40d8642dd8207f4eea2cf9f56843787b9e750827e528eee0bb048b"
+    },
+    {
+      "category": "native_frozen_fit_settings",
+      "path": "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/llama_fit/settings.json",
+      "sha256": "3715fd3afde570866d0838ebd95bee8c5bfae8fbf221d5e03145e353b17cc5c7"
+    },
+    {
+      "category": "native_frozen_fit_manifest",
+      "path": "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/llama_fit/fit_manifest.json",
+      "sha256": "f82013cd757dd4f8ba7a1736ca56897d6cbc0b84bcb9b32521b84d3dbe04cef2"
+    },
+    {
+      "category": "native_transport_capture_manifest",
+      "path": "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/llama/manifest.json",
+      "sha256": "ebc413fb19c07606e4ab0c420fc239b65634b3a959e18bd9968a3cf5360595d8"
+    },
+    {
+      "category": "native_frozen_coefficients_hash_only",
+      "path": "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/llama_fit/coefficients.npz",
+      "sha256": "fde5f4f88412ede9dd2c5eacc00050d34835d4aa46f452d515640399c977a99f"
+    },
+    {
+      "category": "native_original_test_captures",
+      "path": "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/llama/test/rows.json",
+      "sha256": "5f0697b9225282cd38009dc2ac3d281dcfb3757d971f4d82aeaa9068dcb930a1"
+    },
+    {
+      "category": "native_fit_plan",
+      "path": "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/qwen/fit_plan.json",
+      "sha256": "c7453de3e910899a6a66d731123e936f99c9e0e2bdb48358c0f31e312aaf0653"
+    },
+    {
+      "category": "native_fit_captures",
+      "path": "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/qwen/fit/rows.json",
+      "sha256": "b194e137d13b4158990e8ef99875387e3110444ae07ed55aee5d671427722fb3"
+    },
+    {
+      "category": "native_fit_manifest",
+      "path": "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/qwen/fit/manifest.json",
+      "sha256": "328df89b8ca75d8d30f9b9339e89f94425e20f05671d4887da521d8316b0a032"
+    },
+    {
+      "category": "native_frozen_fit_settings",
+      "path": "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/qwen_fit/settings.json",
+      "sha256": "a15fee58af86acb52294ad150fc640e0ab5d4a890c8b7a7d6bd19cc423df1efd"
+    },
+    {
+      "category": "native_frozen_fit_manifest",
+      "path": "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/qwen_fit/fit_manifest.json",
+      "sha256": "768a9ecb8ea2cbbac67a911ddcbf2e2db40070d5514aca716c9122dbe79611f2"
+    },
+    {
+      "category": "native_transport_capture_manifest",
+      "path": "/home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1/qwen/manifest.json",
+      "sha256": "0f37a3150c49882bbc3c40290eade7f2ab45684b01e294dfa62010318656de9f"
+    },
+    {
+      "category": "native_frozen_coefficients_hash_only",
+      "path": "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/qwen_fit/coefficients.npz",
+      "sha256": "7cef3c5257a66309b12f0847414900063f9c09ec33107beeb1c258269348180c"
+    },
+    {
+      "category": "native_original_test_captures",
+      "path": "/home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign/qwen/test/rows.json",
+      "sha256": "3024961eb517d92d6ae0fbc538d472c246b11574bc902afdf2da884a8b64fc36"
+    },
+    {
+      "category": "audit_script",
+      "path": "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/scripts/audit_receipt_training_balance_v1.py",
+      "sha256": "22cc18c75932ac71019f17f319062fdcb5eb0eeb65ccc2f6591557ce83316ee5"
+    }
+  ],
+  "checks_by_model": {
+    "llama": {
+      "plan_capture_rows_checked": 768,
+      "formal_gold_checks": 768,
+      "fitted_arm_IDs_checked": 1536,
+      "separate_original_test_rows": 4992,
+      "separate_original_test_contexts": 24,
+      "rows_per_test_context": 208,
+      "test_group_overlap_with_fit": 0,
+      "transport_frozen_fit_hash_checks": 3
+    },
+    "qwen": {
+      "plan_capture_rows_checked": 768,
+      "formal_gold_checks": 768,
+      "fitted_arm_IDs_checked": 1536,
+      "separate_original_test_rows": 4992,
+      "separate_original_test_contexts": 24,
+      "rows_per_test_context": 208,
+      "test_group_overlap_with_fit": 0,
+      "transport_frozen_fit_hash_checks": 3
+    }
+  },
+  "llama_qwen_source_inputs_and_arm_IDs_identical": true,
+  "model_specific_plan_metadata": "Tokenization/site/model metadata are model-specific; full fit-plan byte equality is neither expected nor claimed.",
+  "inventory": {
+    "fit_contexts": 16,
+    "underlying_states": 512,
+    "underlying_states_per_fit_context": 32,
+    "captured_views": 768,
+    "captured_views_per_fit_context": 48,
+    "A_views": 512,
+    "additional_B_views_of_complementary_states": 256,
+    "Mixed_distinct_underlying_states": 512
+  },
+  "aggregate_arm_renderer_support_shared_by_both_models": {
+    "A512/A": {
+      "observations": 512,
+      "contexts": 16,
+      "receipt_counts_00_01_10_11": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "four_factor_cells": 16,
+      "four_factor_cell_count_values": [
+        32
+      ],
+      "six_factor_cells": 64,
+      "six_factor_cell_count_values": [
+        8
+      ],
+      "per_context_four_factor_cell_count_values": [
+        2
+      ],
+      "supported_context_I_M_world_name_receipt_panels": 128,
+      "possible_context_I_M_world_name_panels": 256,
+      "every_supported_receipt_panel_has_four_cells_once": true
+    },
+    "Mixed512/A": {
+      "observations": 256,
+      "contexts": 16,
+      "receipt_counts_00_01_10_11": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "four_factor_cells": 16,
+      "four_factor_cell_count_values": [
+        16
+      ],
+      "six_factor_cells": 64,
+      "six_factor_cell_count_values": [
+        4
+      ],
+      "per_context_four_factor_cell_count_values": [
+        1
+      ],
+      "supported_context_I_M_world_name_receipt_panels": 64,
+      "possible_context_I_M_world_name_panels": 256,
+      "every_supported_receipt_panel_has_four_cells_once": true
+    },
+    "Mixed512/B": {
+      "observations": 256,
+      "contexts": 16,
+      "receipt_counts_00_01_10_11": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "four_factor_cells": 16,
+      "four_factor_cell_count_values": [
+        16
+      ],
+      "six_factor_cells": 64,
+      "six_factor_cell_count_values": [
+        4
+      ],
+      "per_context_four_factor_cell_count_values": [
+        1
+      ],
+      "supported_context_I_M_world_name_receipt_panels": 64,
+      "possible_context_I_M_world_name_panels": 256,
+      "every_supported_receipt_panel_has_four_cells_once": true
+    },
+    "Ahalf256/A": {
+      "observations": 256,
+      "contexts": 16,
+      "receipt_counts_00_01_10_11": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "four_factor_cells": 16,
+      "four_factor_cell_count_values": [
+        16
+      ],
+      "six_factor_cells": 64,
+      "six_factor_cell_count_values": [
+        4
+      ],
+      "per_context_four_factor_cell_count_values": [
+        1
+      ],
+      "supported_context_I_M_world_name_receipt_panels": 64,
+      "possible_context_I_M_world_name_panels": 256,
+      "every_supported_receipt_panel_has_four_cells_once": true
+    },
+    "B_offset/B": {
+      "observations": 256,
+      "contexts": 16,
+      "receipt_counts_00_01_10_11": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "four_factor_cells": 16,
+      "four_factor_cell_count_values": [
+        16
+      ],
+      "six_factor_cells": 64,
+      "six_factor_cell_count_values": [
+        4
+      ],
+      "per_context_four_factor_cell_count_values": [
+        1
+      ],
+      "supported_context_I_M_world_name_receipt_panels": 64,
+      "possible_context_I_M_world_name_panels": 256,
+      "every_supported_receipt_panel_has_four_cells_once": true
+    }
+  },
+  "per_context_columns": [
+    "observations",
+    "B1B2_00",
+    "B1B2_01",
+    "B1B2_10",
+    "B1B2_11",
+    "four_factor_cell_count",
+    "count_per_four_factor_cell",
+    "six_factor_cell_count",
+    "supported_receipt_panels"
+  ],
+  "per_context_support_shared_by_both_models": [
+    {
+      "group_id": "adapt_fit_00",
+      "xor_parity": 0,
+      "Mixed_A_world": 0,
+      "arms": {
+        "A512/A": [
+          32,
+          8,
+          8,
+          8,
+          8,
+          16,
+          2,
+          32,
+          8
+        ],
+        "Mixed512/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Mixed512/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Ahalf256/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "B_offset/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ]
+      }
+    },
+    {
+      "group_id": "adapt_fit_01",
+      "xor_parity": 1,
+      "Mixed_A_world": 0,
+      "arms": {
+        "A512/A": [
+          32,
+          8,
+          8,
+          8,
+          8,
+          16,
+          2,
+          32,
+          8
+        ],
+        "Mixed512/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Mixed512/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Ahalf256/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "B_offset/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ]
+      }
+    },
+    {
+      "group_id": "adapt_fit_02",
+      "xor_parity": 0,
+      "Mixed_A_world": 1,
+      "arms": {
+        "A512/A": [
+          32,
+          8,
+          8,
+          8,
+          8,
+          16,
+          2,
+          32,
+          8
+        ],
+        "Mixed512/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Mixed512/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Ahalf256/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "B_offset/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ]
+      }
+    },
+    {
+      "group_id": "adapt_fit_03",
+      "xor_parity": 1,
+      "Mixed_A_world": 1,
+      "arms": {
+        "A512/A": [
+          32,
+          8,
+          8,
+          8,
+          8,
+          16,
+          2,
+          32,
+          8
+        ],
+        "Mixed512/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Mixed512/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Ahalf256/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "B_offset/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ]
+      }
+    },
+    {
+      "group_id": "adapt_fit_04",
+      "xor_parity": 0,
+      "Mixed_A_world": 0,
+      "arms": {
+        "A512/A": [
+          32,
+          8,
+          8,
+          8,
+          8,
+          16,
+          2,
+          32,
+          8
+        ],
+        "Mixed512/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Mixed512/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Ahalf256/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "B_offset/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ]
+      }
+    },
+    {
+      "group_id": "adapt_fit_05",
+      "xor_parity": 1,
+      "Mixed_A_world": 0,
+      "arms": {
+        "A512/A": [
+          32,
+          8,
+          8,
+          8,
+          8,
+          16,
+          2,
+          32,
+          8
+        ],
+        "Mixed512/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Mixed512/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Ahalf256/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "B_offset/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ]
+      }
+    },
+    {
+      "group_id": "adapt_fit_06",
+      "xor_parity": 0,
+      "Mixed_A_world": 1,
+      "arms": {
+        "A512/A": [
+          32,
+          8,
+          8,
+          8,
+          8,
+          16,
+          2,
+          32,
+          8
+        ],
+        "Mixed512/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Mixed512/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Ahalf256/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "B_offset/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ]
+      }
+    },
+    {
+      "group_id": "adapt_fit_07",
+      "xor_parity": 1,
+      "Mixed_A_world": 1,
+      "arms": {
+        "A512/A": [
+          32,
+          8,
+          8,
+          8,
+          8,
+          16,
+          2,
+          32,
+          8
+        ],
+        "Mixed512/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Mixed512/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Ahalf256/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "B_offset/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ]
+      }
+    },
+    {
+      "group_id": "adapt_fit_08",
+      "xor_parity": 0,
+      "Mixed_A_world": 0,
+      "arms": {
+        "A512/A": [
+          32,
+          8,
+          8,
+          8,
+          8,
+          16,
+          2,
+          32,
+          8
+        ],
+        "Mixed512/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Mixed512/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Ahalf256/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "B_offset/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ]
+      }
+    },
+    {
+      "group_id": "adapt_fit_09",
+      "xor_parity": 1,
+      "Mixed_A_world": 0,
+      "arms": {
+        "A512/A": [
+          32,
+          8,
+          8,
+          8,
+          8,
+          16,
+          2,
+          32,
+          8
+        ],
+        "Mixed512/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Mixed512/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Ahalf256/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "B_offset/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ]
+      }
+    },
+    {
+      "group_id": "adapt_fit_10",
+      "xor_parity": 0,
+      "Mixed_A_world": 1,
+      "arms": {
+        "A512/A": [
+          32,
+          8,
+          8,
+          8,
+          8,
+          16,
+          2,
+          32,
+          8
+        ],
+        "Mixed512/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Mixed512/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Ahalf256/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "B_offset/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ]
+      }
+    },
+    {
+      "group_id": "adapt_fit_11",
+      "xor_parity": 1,
+      "Mixed_A_world": 1,
+      "arms": {
+        "A512/A": [
+          32,
+          8,
+          8,
+          8,
+          8,
+          16,
+          2,
+          32,
+          8
+        ],
+        "Mixed512/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Mixed512/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Ahalf256/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "B_offset/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ]
+      }
+    },
+    {
+      "group_id": "adapt_fit_12",
+      "xor_parity": 0,
+      "Mixed_A_world": 0,
+      "arms": {
+        "A512/A": [
+          32,
+          8,
+          8,
+          8,
+          8,
+          16,
+          2,
+          32,
+          8
+        ],
+        "Mixed512/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Mixed512/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Ahalf256/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "B_offset/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ]
+      }
+    },
+    {
+      "group_id": "adapt_fit_13",
+      "xor_parity": 1,
+      "Mixed_A_world": 0,
+      "arms": {
+        "A512/A": [
+          32,
+          8,
+          8,
+          8,
+          8,
+          16,
+          2,
+          32,
+          8
+        ],
+        "Mixed512/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Mixed512/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Ahalf256/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "B_offset/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ]
+      }
+    },
+    {
+      "group_id": "adapt_fit_14",
+      "xor_parity": 0,
+      "Mixed_A_world": 1,
+      "arms": {
+        "A512/A": [
+          32,
+          8,
+          8,
+          8,
+          8,
+          16,
+          2,
+          32,
+          8
+        ],
+        "Mixed512/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Mixed512/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Ahalf256/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "B_offset/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ]
+      }
+    },
+    {
+      "group_id": "adapt_fit_15",
+      "xor_parity": 1,
+      "Mixed_A_world": 1,
+      "arms": {
+        "A512/A": [
+          32,
+          8,
+          8,
+          8,
+          8,
+          16,
+          2,
+          32,
+          8
+        ],
+        "Mixed512/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Mixed512/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "Ahalf256/A": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ],
+        "B_offset/B": [
+          16,
+          4,
+          4,
+          4,
+          4,
+          16,
+          1,
+          16,
+          4
+        ]
+      }
+    }
+  ],
+  "Offset_arm": {
+    "source_coefficients": "Ahalf256/A",
+    "B_intercept_update_observations": "B_offset/B",
+    "total_observations": 512,
+    "new_joint_coefficient_fit": false
+  },
+  "support_constraints": {
+    "underlying_roster": "I XOR M1 XOR world XOR name_map = group_index % 2",
+    "mixed_renderer": "A iff world == (group_index // 2) % 2, otherwise B",
+    "replacement_location": "deterministically opposite M1; not an independently varied third location factor",
+    "receipt_support": "B1 and B2 fully crossed once conditional on each supported context/I/M1/world/name_map/renderer cell",
+    "global_support": "All 64 I/M1/B1/B2/world/name_map cells present per fitted arm/renderer; A512 count8, every 256-observation component count4",
+    "within_context_limit": "A512 supports 32/64 six-bit cells per context; each Mixed renderer, Ahalf and B_offset supports16/64. Renderer and world are coupled within context; name_map follows the parity roster. No claim of full within-context factor/nuisance decorrelation."
+  },
+  "interpretation": "No direct B1/B2 training-label coupling or missing concordant receipt cells explains other-record sensitivity. This does not exclude representation, lexical, position, nuisance-interaction or omitted-support explanations, isolate the C intervention, or establish an internal mechanism.",
+  "semantic_validation": "Not assessed. Formal-state/message equality and arithmetic checks do not validate narrative semantics or complete independent human review.",
+  "reproduce_from_repo_in_WSL": "python3 scripts/audit_receipt_training_balance_v1.py --campaign-root /home/adirj/kcl-latent-probes-runs/format_adaptation_v1_20261127_campaign --transport-root /home/adirj/kcl-latent-probes-runs/transport_v1_20261129_campaign_v1 --output /tmp/receipt-training-balance-audit-v1.json"
+}

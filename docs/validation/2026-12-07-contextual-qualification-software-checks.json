@@ -1,0 +1,69 @@
+{
+  "schema": "contextual_qualification_software_checks_v1",
+  "date": "2026-12-07",
+  "real_execution_commit": "406b3f8157668aa64cc2e2bf5b85df3a833728c8",
+  "release_source_snapshot": "a954d37",
+  "clean_regression": {
+    "snapshot": "406b3f8157668aa64cc2e2bf5b85df3a833728c8",
+    "python": "3.11.9",
+    "platform": "Windows",
+    "passed": 3217,
+    "skipped": 7,
+    "subtests_passed": 48,
+    "elapsed_seconds": 822.46,
+    "skips": {
+      "optional_matplotlib_unavailable": 4,
+      "host_filesystem_or_mount_behavior": 2,
+      "separately_acquired_licensed_source": 1
+    },
+    "limits": "The complete clean run covers the frozen execution snapshot. It does not include the later release/audit wrapper additions; those are covered by the final focused run below."
+  },
+  "final_focused_tests": {
+    "snapshot": "a954d37",
+    "passed": 289,
+    "elapsed_seconds": 68.88,
+    "files": {
+      "tests/test_contextual_qualification_analysis.py": 85,
+      "tests/test_contextual_qualification_run.py": 99,
+      "tests/test_contextual_qualification_release.py": 31,
+      "tests/test_audit_contextual_qualification.py": 58,
+      "tests/test_contextual_qualification_tokens.py": 16
+    },
+    "limits": "Synthetic explicitly identified backends/tokenizers exercise software invariants; they are not model research results. The first 184 tests overlap the full clean run and must not be added as independent extra tests."
+  },
+  "additional_checks": {
+    "ruff_check_repository": "passed",
+    "ruff_format_repository": "626 files already formatted",
+    "pre_commit_all_tracked_files": "passed",
+    "editor_diagnostics_new_production_sources": "no errors",
+    "portable_release_replay_windows": "passed",
+    "portable_independent_audit_windows_and_ubuntu": "passed",
+    "clean_release_checkout_replays": "passed",
+    "native_cached_tokenizer_audit": "passed: 72 natural records, 216 verifier records, 648 boundaries; zero weights or forwards",
+    "indexed_new_source_profile_release_bindings": "28 match, plus both audit source hashes",
+    "prior_experiment_closures": "unchanged",
+    "preexisting_user_review_edit": "unchanged and unstaged"
+  },
+  "clean_packaging": {
+    "snapshot": "a954d37",
+    "source_and_wheel_build": "passed",
+    "twine_metadata": "both passed",
+    "byte_exact_archive_checks": {
+      "contextual_qualification_dependencies": 47,
+      "contextual_bank_dependencies": 27,
+      "earlier_specificity_dependencies": 169,
+      "earlier_behavior_evidence_members": 25,
+      "earlier_receipt_dependencies": 19
+    },
+    "limits": "Archive check closures overlap. Counts must not be summed as unique members. Package builds/checks at this snapshot precede the documentation-only validation record."
+  },
+  "ci": {
+    "new_release_replay_and_independent_audit_jobs": "configured",
+    "new_qualification_archive_check": "configured",
+    "remote_status": "not asserted by this local validation receipt"
+  },
+  "scope": "provisional_development_engineering",
+  "human_semantic_review": "pending",
+  "main_study_authorized": false,
+  "scientific_gate": {"reporter": "passed", "verifier": "failed"}
+}

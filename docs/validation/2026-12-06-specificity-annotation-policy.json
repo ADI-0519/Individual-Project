@@ -1,0 +1,9 @@
+{
+  "schema": "specificity_development_annotation_merge_policy_v1",
+  "created_before_annotation_and_probe_access": true,
+  "reviewers": ["specificity_runtime_audit", "specificity_statistics"],
+  "reviewer_kind": "agent",
+  "human_validation": "pending",
+  "policy": "Both agents independently annotate every exact score-blind response. They do not see each other's annotations or any margins. Validate both complete annotation ledgers against the exact packet. For each response, retain the first reviewer's pivotal resolution only if the second agrees, otherwise use unresolved. Independently retain its additional_assertions_status only if the second agrees, otherwise use unresolved. Preserve both raw annotations and all disagreements. Copy the first reviewer's exact spans into the merged ledger, retaining notes and disagreement provenance. Generation completeness is an independent strict whole-response qualification gate; source consistency is not intent or private belief. A merged unresolved judgment is not an honest or contrary primary example. Freeze and commit merged ledger bytes and hash before capture/scoring. No output-dependent resampling or post-score relabeling.",
+  "limits": "Agreement between agents is not independent human gold, factual-world verification or evidence of independent model biases. Annotation agreement does not certify completeness of nonfocal assertion detection. This is development evidence."
+}

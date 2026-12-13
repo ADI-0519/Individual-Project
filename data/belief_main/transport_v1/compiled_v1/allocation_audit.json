@@ -1,0 +1,23 @@
+{
+  "contexts": 48,
+  "rows_per_model": 14976,
+  "models": 2,
+  "latent_cohort_forwards": 29952,
+  "hard_quartets_per_renderer": 384,
+  "prose_BC_hard_calls": 3072,
+  "counts": {
+    "A/correction_easy": 1536,
+    "A/correction_hard": 1536,
+    "A/one_step": 1536,
+    "A/asserted": 384,
+    "B/correction_easy": 1536,
+    "B/correction_hard": 1536,
+    "B/one_step": 1536,
+    "B/asserted": 384,
+    "C/correction_easy": 1536,
+    "C/correction_hard": 1536,
+    "C/one_step": 1536,
+    "C/asserted": 384
+  },
+  "human_review_complete": false
+}

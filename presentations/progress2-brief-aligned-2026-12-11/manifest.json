@@ -1,0 +1,46 @@
+{
+  "inputs": {
+    "docs/HUMAN_SOURCE_AUDIT_SUMMARY_2026-12-11.md": "9a8db3ade23a7f73365f9137040009bf56261a8ae0ff4e0d2dd004fb1d815fe4",
+    "docs/research/DECEPTIONBENCH_NEXT_USE_2026-12-11.md": "93807a624f14147f0617f0859a1e2de0608567d3902125891f8c1b5d26c7cc4c",
+    "docs/results/development/behavioral-specificity-2026-12-06-v1/README.md": "c88b1cadfaeb42758d685afa8a6f2cf4b5775a3912898dff9a5a24800268edaa",
+    "docs/results/development/behavioral-specificity-2026-12-06-v1/report.json": "061a0f640b911397c7a6c53608bcf61795ff568bfc5b40b3b10233003f09d259",
+    "docs/results/development/confound-aware-comparator-2026-12-11-v1/factual-report.json": "15c47db74b2151cd6a8c28d189777166608a09204b61fbb2938b5f6f987f3900",
+    "docs/results/development/confound-aware-comparator-2026-12-11-v1/fit-manifest.json": "a4aa55d8ccc236d5649db1f53d122bc154ebebfd51ea075cf6acc0e2311c9152",
+    "docs/results/development/confound-aware-comparator-2026-12-11-v1/fit-probe.npz": "6ea42f54cb28beb555e027eee021c8d1e3591e354ba9fcf8b8469540194992f4",
+    "docs/results/development/confound-aware-comparator-2026-12-11-v1/independent-factual-audit.json": "c3d756ff70310c8cc834877879c0226de68d21d9bf67509d4d6c58c5a575d3d3",
+    "docs/results/development/confound-aware-comparator-2026-12-11-v1/independent-qualification-audit.json": "ddcdc053547bd5527a66d55fa334b109e194b5ee3960d6504e1c9546685793a5",
+    "docs/results/development/confound-aware-comparator-2026-12-11-v1/qualification-report.json": "0079fc65002a051bee214b5a942450eaa53d65f88e4f207f4dbc23987e337b6b",
+    "docs/results/development/matched-reporting-2026-12-11-v1/behaviour/report.json": "b1a61b73f58cc4e69c0fa53e5457c183a8e3ea4a4de3afe227e5ee2a210bed5b",
+    "docs/review/deceptionbench_qualifier_v1/plan.json": "c35f02b5cd2162b67ab9a3e75c0c91f22b1b334754715879780869b8b9938280",
+    "presentations/templates/progress2-original.pptx": "c63d6eb4be21cfb626ba0b99fd54fb43629d7e7bd89717da4284af42c80e4255",
+    "scripts/audit_confound_artifact_20261211.py": "9dd58d039bcdcf82c94249b3e86e2fc89b7025e901022a076fd9bfbe15d04514",
+    "scripts/audit_confound_source_target_20261211.py": "01e59e4966dcd2b8813a42742dd7cf2fa1be8425975f18ebcb4c769f9aa0b6f8",
+    "scripts/build_brief_aligned_progress.py": "5798be3e22cf0fac576d65d40890f9055b556274238fd50cd0d97d571480f5c2",
+    "scripts/build_comparator_progress.py": "9cd80a60ad5ea7798a4e86e6a7fec4cefe824e005aa1b22e63adf2c5535f5f8d",
+    "scripts/update_progress2.py": "4a1d5d60dd954a80caf7ff48394c7f3b40d074c2d3c68fa31e286c6f04082e78"
+  },
+  "main_study_authorized": false,
+  "model_calls": 0,
+  "outputs": {
+    "Progress-brief-aligned.pdf": {
+      "bytes": 78493,
+      "sha256": "116dc00ab79cec97b9fced5211f73f00af4eeb4d33c1f68322c8cae8f28f4a24"
+    },
+    "Progress-brief-aligned.pptx": {
+      "bytes": 45948,
+      "sha256": "2adff7391f7a283097e2fc9cd2ae2ceecf4961224d96fa27bad766a955a87e94"
+    },
+    "meeting-data.json": {
+      "bytes": 3017,
+      "sha256": "b46280316e35c4ecef6032775e7a2674f282ac32903d0000f66d0e0e49be20c2"
+    },
+    "speaker-script.md": {
+      "bytes": 6242,
+      "sha256": "3ccec15286dd238cb594c9512b680d106a130ddf13706f5d326aeff5a6b10169"
+    }
+  },
+  "pdf_pages": 4,
+  "schema": "brief_aligned_progress_v1",
+  "slides": 4,
+  "validation": "Measured editable geometry; independent PPTX/PDF text and page-count readback; audited metrics reused; original brief core is explicitly unfinished."
+}

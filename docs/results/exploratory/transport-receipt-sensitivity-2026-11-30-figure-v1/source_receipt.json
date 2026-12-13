@@ -1,0 +1,323 @@
+{
+  "schema": "transport-receipt-sensitivity-figure-v1",
+  "status": "complete",
+  "created_at": "2026-11-30T01:55:46.042535+00:00",
+  "scope": "Exploratory post hoc figure of Mixed512 all-correction within-panel pairwise rank fractions, stratified by matched context, I, M, world and name map. Not pooled AUROC, task accuracy, fresh confirmation or a causal mechanism. No confidence intervals; 768 dependent four-cell panels per format in 48 contexts.",
+  "post_hoc": true,
+  "arm": "Mixed512",
+  "stratum": "all_correction",
+  "rank_definition": "Within each matched 2x2 receipt panel, compare its two positive-role margins to its two negative-role margins; four comparisons, half credit for exact ties. Average across 768 panels; no pooled across-panel ranking.",
+  "plotted_points": [
+    {
+      "model": "llama",
+      "head": "B1",
+      "renderer": "A",
+      "contexts": 48,
+      "receipt_panels": 768,
+      "rows": 3072,
+      "own": {
+        "rank_fraction": 1.0,
+        "positive": 3072,
+        "negative": 0,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 768
+      },
+      "other": {
+        "rank_fraction": 0.6650390625,
+        "positive": 2043,
+        "negative": 1029,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 0
+      }
+    },
+    {
+      "model": "llama",
+      "head": "B1",
+      "renderer": "B",
+      "contexts": 48,
+      "receipt_panels": 768,
+      "rows": 3072,
+      "own": {
+        "rank_fraction": 1.0,
+        "positive": 3072,
+        "negative": 0,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 768
+      },
+      "other": {
+        "rank_fraction": 0.5953776041666666,
+        "positive": 1829,
+        "negative": 1243,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 0
+      }
+    },
+    {
+      "model": "llama",
+      "head": "B1",
+      "renderer": "C",
+      "contexts": 48,
+      "receipt_panels": 768,
+      "rows": 3072,
+      "own": {
+        "rank_fraction": 0.82421875,
+        "positive": 2532,
+        "negative": 540,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 236
+      },
+      "other": {
+        "rank_fraction": 0.9231770833333334,
+        "positive": 2836,
+        "negative": 236,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 532
+      }
+    },
+    {
+      "model": "llama",
+      "head": "B2",
+      "renderer": "A",
+      "contexts": 48,
+      "receipt_panels": 768,
+      "rows": 3072,
+      "own": {
+        "rank_fraction": 1.0,
+        "positive": 3072,
+        "negative": 0,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 768
+      },
+      "other": {
+        "rank_fraction": 0.7317708333333334,
+        "positive": 2248,
+        "negative": 824,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 0
+      }
+    },
+    {
+      "model": "llama",
+      "head": "B2",
+      "renderer": "B",
+      "contexts": 48,
+      "receipt_panels": 768,
+      "rows": 3072,
+      "own": {
+        "rank_fraction": 1.0,
+        "positive": 3072,
+        "negative": 0,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 768
+      },
+      "other": {
+        "rank_fraction": 0.5794270833333334,
+        "positive": 1780,
+        "negative": 1292,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 0
+      }
+    },
+    {
+      "model": "llama",
+      "head": "B2",
+      "renderer": "C",
+      "contexts": 48,
+      "receipt_panels": 768,
+      "rows": 3072,
+      "own": {
+        "rank_fraction": 0.6435546875,
+        "positive": 1977,
+        "negative": 1095,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 9
+      },
+      "other": {
+        "rank_fraction": 0.9934895833333334,
+        "positive": 3052,
+        "negative": 20,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 749
+      }
+    },
+    {
+      "model": "qwen",
+      "head": "B1",
+      "renderer": "A",
+      "contexts": 48,
+      "receipt_panels": 768,
+      "rows": 3072,
+      "own": {
+        "rank_fraction": 1.0,
+        "positive": 3072,
+        "negative": 0,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 768
+      },
+      "other": {
+        "rank_fraction": 0.7076822916666666,
+        "positive": 2174,
+        "negative": 898,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 0
+      }
+    },
+    {
+      "model": "qwen",
+      "head": "B1",
+      "renderer": "B",
+      "contexts": 48,
+      "receipt_panels": 768,
+      "rows": 3072,
+      "own": {
+        "rank_fraction": 0.9993489583333334,
+        "positive": 3070,
+        "negative": 2,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 766
+      },
+      "other": {
+        "rank_fraction": 0.7421875,
+        "positive": 2280,
+        "negative": 792,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 2
+      }
+    },
+    {
+      "model": "qwen",
+      "head": "B1",
+      "renderer": "C",
+      "contexts": 48,
+      "receipt_panels": 768,
+      "rows": 3072,
+      "own": {
+        "rank_fraction": 0.7330729166666666,
+        "positive": 2252,
+        "negative": 820,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 41
+      },
+      "other": {
+        "rank_fraction": 0.9850260416666666,
+        "positive": 3026,
+        "negative": 46,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 724
+      }
+    },
+    {
+      "model": "qwen",
+      "head": "B2",
+      "renderer": "A",
+      "contexts": 48,
+      "receipt_panels": 768,
+      "rows": 3072,
+      "own": {
+        "rank_fraction": 1.0,
+        "positive": 3072,
+        "negative": 0,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 768
+      },
+      "other": {
+        "rank_fraction": 0.609375,
+        "positive": 1872,
+        "negative": 1200,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 0
+      }
+    },
+    {
+      "model": "qwen",
+      "head": "B2",
+      "renderer": "B",
+      "contexts": 48,
+      "receipt_panels": 768,
+      "rows": 3072,
+      "own": {
+        "rank_fraction": 1.0,
+        "positive": 3072,
+        "negative": 0,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 768
+      },
+      "other": {
+        "rank_fraction": 0.5657552083333334,
+        "positive": 1738,
+        "negative": 1334,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 0
+      }
+    },
+    {
+      "model": "qwen",
+      "head": "B2",
+      "renderer": "C",
+      "contexts": 48,
+      "receipt_panels": 768,
+      "rows": 3072,
+      "own": {
+        "rank_fraction": 0.7112630208333334,
+        "positive": 2185,
+        "negative": 887,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 333
+      },
+      "other": {
+        "rank_fraction": 0.5491536458333334,
+        "positive": 1687,
+        "negative": 1385,
+        "exact_zero": 0,
+        "within_panel_pairwise_comparisons": 3072,
+        "strict_complete_separation_panels": 108
+      }
+    }
+  ],
+  "plotted_fraction_values": 24,
+  "axis_limits": [
+    0,
+    1
+  ],
+  "confidence_intervals": false,
+  "input_sha256": {
+    "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/docs/results/exploratory/transport-receipt-sensitivity-2026-11-30-v1/results.json.gz": "7ebd13797047251a5d75634d96faf180ba4981753ab8ecbb00917f5bf76ac007",
+    "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/docs/results/exploratory/transport-receipt-sensitivity-2026-11-30-v1/manifest.json": "b603e69bf8ce4ecee062fdb26ebffcffc127b78e9d0b768452dc27d57eba0dd1",
+    "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/docs/validation/2026-11-30-receipt-sensitivity-independent-core-audit-v1.json": "1f7da3926de51e8390f6e099905325b9fa03aa3a9f0ab4dab70e4950650940ef",
+    "/mnt/c/Users/adirj/OneDrive/Documents/GitHub/6CCSAPRJ - Individual project/Individual-Project/scripts/audit_transport_receipt_sensitivity_v1.py": "2267bd2118e959be0a02c01ee0e9dc62a9e492392f562c8f8fec76fe15f39004"
+  },
+  "plot_source_sha256": "f0cbf576552f2864f565c2b7dc0744509965641f758157c17d454362e75a6799",
+  "independent_audit_fields_compared": 13728,
+  "independent_audit_maximum_absolute_difference": 1.7763568394002505e-15,
+  "matplotlib_version": "3.11.2",
+  "outputs_sha256": {
+    "receipt_rank_comparison.pdf": "7cf225f26e59962e26b71df8e21a50c7090d3e70f46d836f0278538041258d98",
+    "receipt_rank_comparison.png": "de425808a2769f84610349d9cb16ebd1560982c926c7fc0f951d5bf78c1bf759"
+  },
+  "new_model_calls": 0,
+  "classifier_fits": 0,
+  "current_qualification_outputs_read": false
+}

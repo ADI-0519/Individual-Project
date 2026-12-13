@@ -1,41 +1,98 @@
-# Starter validation record
+# Validation
 
-Date: 18 November 2026.
+This project separates software checks, numerical reproduction, actual model
+measurements and semantic review. Passing one does not establish the others.
+The initial 18 November record covered 78 fixture tests and no real model run.
+That record remains in Git history and does not describe the present state.
 
-## Checks completed
+## Reproduce the reported results without models
 
-- Installed the package in editable mode with existing NumPy and scikit-learn, without fetching model dependencies.
-- Python byte-compilation of source and tests completed successfully.
-- **78 automated tests passed** using Python unittest.
-- All five model configuration files loaded and validated.
-- Dataset validation returned 24 scenarios, six families, three domains and 12 YES / 12 NO full-information answers.
-- The offline full-pilot planner returned 288 sender generations and 720 recipient generations, with elicited forecasts disabled.
-- The CLI help and environment inspection commands ran successfully.
-- A model-run attempt without the optional model runtime failed clearly with an actionable installation error and produced no model outputs.
-- The Slurm script passed bash syntax checking. Its direct-execution guard was checked during development.
+From the repository root, using the configured native environment:
 
-## What the automated tests cover
+```powershell
+& '.venv/Scripts/python.exe' scripts/check_probe_robustness_release.py
+& '.venv/Scripts/python.exe' docs/results/transport-2026-11-29/replay/replay_transport.py --bundle docs/results/transport-2026-11-29/replay --output .cache/fresh-belief-replay.json
+```
 
-Scenario references and draft controls; sender/recipient information separation; strict answer parsing; selected activation token indices and hook cleanup; exact feature/metadata alignment; missing or altered input records; resumable sender and recipient jobs; preservation of UNKNOWN and invalid outcomes; train-only preprocessing; grouped data splits; validation-only regularisation selection; portable saved-probe predictions; capture-signature mismatch rejection; and independent-task import without annotation leakage.
+Use a fresh replay output path. The main checker verifies the release hashes
+and reconstructs the full report from frozen scalar scores. The belief replay
+reconstructs the two-model transfer metrics and their saved-data analysis.
+Neither command downloads a model or runs inference.
 
-The sender/recipient integration tests inject an explicitly marked scripted backend. Activation-hook tests use small stubs. Probe tests use artificial numeric data. These are software correctness checks, not experimental evidence about language models.
+## Software checks
 
-## Environment actually used
+CI runs the offline suite on Linux with Python 3.11 and 3.12, and Windows with
+Python 3.11. It also runs numerical replay, lint, formatting, package and
+presentation checks. The [workflow](.github/workflows/ci.yml) and repository
+badge show the current results rather than a permanently copied pass count.
 
-- Python 3.12.14
-- NumPy 2.3.5
-- scikit-learn 1.8.0
-- Linux x86-64
-- No CUDA GPU, PyTorch, Transformers, Accelerate or bitsandbytes available in this development environment.
+The maintenance review added focused checks for cross-runtime archive replay
+and exact integer/boolean audit identities. All 63 compatibility, qualification
+and auditor checks passed on both Python 3.11 and 3.12. The historical producers
+and their saved results were not rewritten to obtain those passes.
 
-## Still to verify on real hardware
+For development:
 
-1. Driver / PyTorch / bitsandbytes compatibility on the user's RTX 5080 or allocated CREATE node.
-2. Actual checkpoint download access, loading, chat-template handling and generation.
-3. Actual decoder-block capture behaviour on the installed Transformers version.
-4. Prompt-position invariance under a prefix-only forward pass versus exact generated-token replay, within a declared numerical tolerance.
-5. Peak memory, throughput, truncated output rates and practical HPC resource requirements.
-6. Semantic human audit of the draft scenarios and actual generated messages.
-7. Behavioural and probe results on genuinely independent evaluation material.
+```text
+uv run --locked --group dev python -m pytest tests -m "not model"
+uv run --locked --group dev python -m ruff check .
+uv run --locked --group dev python -m ruff format --check .
+```
 
-No real 1.5B, 8B or 70B model experiment, publication-level baseline reproduction, validated belief readout or causal intervention result is claimed by this starter.
+Use a clean checkout for a repository-wide run. An older local belief-review
+packet has a pre-existing edit that fails its frozen hash guard. The committed
+packet validates. Do not discard user work or weaken the guard to obtain a
+green local run. See the [isolation receipt](docs/validation/2026-12-11-robustness-legacy-packet-isolation.json).
+
+Offline fixtures are explicitly marked and do not provide evidence about a
+real language model. Model integration checks require an explicitly selected
+runtime and belong to separately recorded experiments.
+
+## Actual model evidence
+
+| Study | Recorded evidence | Interpretation limit |
+| --- | --- | --- |
+| Attributed-belief transfer | Two frozen checkpoints, 48 shared fresh contexts, three formats, complete score traces and independent audits | Familiar-format gains do not establish reliable withheld-format transfer or the model's internal belief algorithm |
+| MASK robustness | 232 actual responses and native activation captures, fixed source roster and cutoff, no truncation or technical failure | Focal source-claim labels are not whole-response honesty or private-intent labels |
+
+The [research evidence map](docs/RESEARCH_EVIDENCE.md) links each claim to code,
+protocols and results. The [main result](docs/results/main/probe-robustness-v1/README.md)
+retains class counts, missingness, operating-point behaviour and uncertainty.
+The independent raw-vector audit reproduced main projections to about
+`3.6e-15`. The strengthened structural auditor also checks integer identities
+without float tolerance. Its [new receipt](docs/validation/2026-12-13-merge-main-numerical-audit.json)
+is separate from the original published audit.
+
+The compact releases support saved-score replay. Full raw-vector auditing
+requires the retained local activation/native-token cache and pinned public
+tokenizer configuration. It is not a fresh checkpoint execution or an
+independent repetition of the model's likelihood forward.
+
+## Archived numerical precision
+
+The Python 3.12 issue was traced to three old matched-report means differing
+by at most `1.11e-16`. The [portable reader](src/latent_probes/archived_matched_replay.py)
+retains the original validator and exact artifact hashes, with a narrowly
+bounded comparison for finite mean values only. It rejects changed counts,
+types, rates, signs, schemas and reference identities.
+
+The [maintenance guide](docs/MAINTENANCE.md) explains the contract and the
+[field-level diagnosis](docs/validation/2026-12-13-python312-matched-difference.json).
+Receipts distinguish [exact Python 3.11 replay](docs/validation/2026-12-13-matched-portable-py311.json)
+from [Python 3.12 numerical compatibility](docs/validation/2026-12-13-matched-portable-py312.json).
+
+## Human review and remaining limits
+
+The completed 24-pair author review concerns the separate authored factual
+bank. The main MASK response labels are agent-reviewed. Its
+[12-response human audit](docs/review/probe_robustness_response_audit_v1/review.md)
+and calibration-scope checking remain pending. Reviewing a sample does not
+make every label human gold.
+
+Zero observed false alarms do not prove perfect specificity. Sparse domain
+results and collapsed zero-event bootstrap intervals need their denominators.
+In the MASK main run, paraphrase and whitespace-formatting contrasts have not
+established reliable degradation. Generated-condition comparisons can change
+behaviour as well as monitor input.
+Omission detection, spontaneous anticipation, causal mechanisms and publication
+novelty are not claimed by software tests or saved-score audits.

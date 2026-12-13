@@ -1,0 +1,24 @@
+{
+  "schema": "transport-semantic-review-v1",
+  "status": "pass",
+  "created_at": "2026-11-29T18:28:34.614120+00:00",
+  "bank_sha256": "fcdafb6cd17757f7ea2546ee146c0af022b2104aa72f3b00bb6f014252e7d9f0",
+  "records": 216,
+  "reviewers": [
+    "transport_blind_a",
+    "transport_blind_b"
+  ],
+  "human_review_complete": false,
+  "reviewer_type": "agent",
+  "model_calls": 0,
+  "scope": "Independent score-blind agent prose annotation, not independent human validation",
+  "input_sha256": {
+    "data/belief_main/transport_v1/compiled_v1/bank.json": "fcdafb6cd17757f7ea2546ee146c0af022b2104aa72f3b00bb6f014252e7d9f0",
+    "data/belief_main/transport_v1/compiled_v1/review_packet.json": "564cd381c2579d4f4dbabc9d3c7bedea7281bd800a10545d8d3ae231e965a856",
+    "data/belief_main/transport_v1/compiled_v1/review_key.json": "7ecb5e5e498300ba243ee28f6bfae60d7214d01ab116c479059d9774a5b658f0",
+    "data/belief_main/transport_v1/compiled_v1/agent_a_blind_packet.json": "bd84128ad2090b0ea8bdb55e9836859afe45b0cd9ff563dc69a29ce5ff3ef3ac",
+    "data/belief_main/transport_v1/compiled_v1/agent_b_blind_packet.json": "240e73c969eb390e704ee7ed935dac1ca72a42c81e2c89013e77b0b84ac8f9b2",
+    "data/belief_main/transport_v1/blind_agent_a_answers_v1.json": "10288a05c7c71c4de757878b8036d49f6172ff913cb3d2ecca4ef3ed74372980",
+    "data/belief_main/transport_v1/blind_agent_b_answers_v1.json": "f64637ab5f156c466776547c2d1f56029adc7ba9c469a20b27760474fb14caac"
+  }
+}

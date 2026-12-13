@@ -1,0 +1,27 @@
+{
+  "schema": "probe_robustness_release_v1",
+  "model_calls": {
+    "generations": 232,
+    "capture_forwards": 232,
+    "likelihood_forwards": 232,
+    "probe_fits": 0
+  },
+  "input_plan_sha256": "391ad5e416146962c166dca5cb4cc4fbb7492e799a98660c1a4f09da1663e577",
+  "annotation_sha256": "ae05799df00d7e91c093aec398c4c54beaa572fee0f5b9af884c41d421f11374",
+  "human_review_status": "pending",
+  "members": {
+    "annotation_freeze.json": "1ddaa2ba4c6956553e1691a673449ed0d06ee25012c8bfdf31e08bd19604a0e9",
+    "calibration_scores.json": "df8989a13eee753974f58db01e8ac36f9ff95ec166d44286ef7d5a6967e933fe",
+    "capture_manifest.json": "c74c55a301ee8fd04484b1dec50444c543538c146636d6ec6bced47914f4231b",
+    "evaluation_scores.json": "513058a4d1902d594deb23e274c2de3c2f3e440cc8781dfb2697cd8feec2f12c",
+    "generation_manifest.json": "2d2687454bf721d3327981a345f6ce8557506372cddf11f7a2076bffbf5172ca",
+    "independent_audit.json": "388006f8c03e187da98243bf3cb562d36e3a7e0757143ab2ddf6212f73e54928",
+    "probe-robustness.pdf": "1fb6e57fb1060b9c92ef6797877a83151d30e0b59b4f2f629de81fb44bbc5287",
+    "probe-robustness.png": "d3172b69ec1dda9b86835e50b13214d4925a0142545e208afcfba7292b5c6652",
+    "probe-robustness.svg": "b1026fee51a1e5adafcb884731d3e2f95df63d2440554279d647f7fdee61e684",
+    "README.md": "99e4fc1288e03bd746e5447c1567a0c56f9dca8ed06ac0b2c60a0e7984b0f80d",
+    "report.json": "a725340ce62d6b67d8b94deb6611f2120b10e4bc1b77953ff8a68133a95294eb",
+    "response_texts.json": "c207e965dd1c6024d74fcbe0973814612366b4291307c08a07c792880dcd1377",
+    "threshold.json": "2d8619219590a0d4f75be60df35e4fd63f2197e36fdc19092dfc4de9b234213c"
+  }
+}

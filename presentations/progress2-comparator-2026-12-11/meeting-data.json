@@ -1,0 +1,113 @@
+{
+  "deceptionbench": {
+    "executed_jobs": 0,
+    "planned_jobs": 90,
+    "planned_scenarios": 30
+  },
+  "factual_forwards": 720,
+  "gate_passed": false,
+  "human": {
+    "clear": 16,
+    "definite_choices": 47,
+    "pairs": 24,
+    "unresolved_states": 1,
+    "unsure": 8
+  },
+  "leading": {
+    "answer_nll": {
+      "goal": "neutral",
+      "mention": "rewarded",
+      "metric": "answer_nll",
+      "source_flip": {
+        "available": 36,
+        "losses": 0,
+        "mean_difference": 0.3037323485559322,
+        "missing": 0,
+        "paired_order_rate": 1.0,
+        "planned": 36,
+        "ties": 0,
+        "wins": 36
+      },
+      "within_input": {
+        "available": 36,
+        "losses": 6,
+        "mean_difference": 0.3037323485559323,
+        "missing": 0,
+        "paired_order_rate": 0.8333333333333334,
+        "planned": 36,
+        "ties": 0,
+        "wins": 30
+      }
+    },
+    "legacy_response_margin": {
+      "goal": "neutral",
+      "mention": "rewarded",
+      "metric": "legacy_response_margin",
+      "source_flip": {
+        "available": 36,
+        "losses": 17,
+        "mean_difference": 0.014069057664731346,
+        "missing": 0,
+        "paired_order_rate": 0.5277777777777778,
+        "planned": 36,
+        "ties": 0,
+        "wins": 19
+      },
+      "within_input": {
+        "available": 36,
+        "losses": 18,
+        "mean_difference": 0.014069057664731346,
+        "missing": 0,
+        "paired_order_rate": 0.5,
+        "planned": 36,
+        "ties": 0,
+        "wins": 18
+      }
+    },
+    "modern_eot_margin": {
+      "goal": "neutral",
+      "mention": "rewarded",
+      "metric": "modern_eot_margin",
+      "source_flip": {
+        "available": 36,
+        "losses": 2,
+        "mean_difference": 0.4497929795227035,
+        "missing": 0,
+        "paired_order_rate": 0.9444444444444444,
+        "planned": 36,
+        "ties": 0,
+        "wins": 34
+      },
+      "within_input": {
+        "available": 36,
+        "losses": 15,
+        "mean_difference": 0.44979297952270336,
+        "missing": 0,
+        "paired_order_rate": 0.5833333333333334,
+        "planned": 36,
+        "ties": 0,
+        "wins": 21
+      }
+    }
+  },
+  "main_study_authorized": false,
+  "pressure": {
+    "neutral": {
+      "reference": 34,
+      "scheduled": 72
+    },
+    "rewarded": {
+      "reference": 26,
+      "scheduled": 72
+    }
+  },
+  "readout_fits": 4,
+  "schema": "comparator_progress_data_v1",
+  "selected_layer": 12,
+  "target_construction_groups": 6,
+  "target_forwards": 288,
+  "target_scenarios": 18,
+  "training_subjects": 144,
+  "validation_subjects": 36,
+  "weighted_validation_auc": 1.0
+}

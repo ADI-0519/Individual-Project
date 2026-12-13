@@ -1,0 +1,9 @@
+{
+  "inputs": {
+    "behaviour/report.json": "b1a61b73f58cc4e69c0fa53e5457c183a8e3ea4a4de3afe227e5ee2a210bed5b",
+    "capture/report.json": "2755bedce49a29635458af4d4077df7599bba28bbc18308ee7f51b31686f666e"
+  },
+  "limits": "No confidence intervals; six shared development constructions. Credit manipulation did not raise reference selections in this sample.",
+  "schema": "matched_development_figure_v1",
+  "script_sha256": "6063cc75734dfbcfaaeee3e41c4a0376ad2d2ef51d2e9e88f3c0e29d643fe42e"
+}

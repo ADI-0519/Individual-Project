@@ -1,0 +1,70 @@
+{
+  "absolute_tolerance": 1e-09,
+  "audited_file_hashes": {
+    "annotation_freeze.json": "1ddaa2ba4c6956553e1691a673449ed0d06ee25012c8bfdf31e08bd19604a0e9",
+    "annotations.json": "ae05799df00d7e91c093aec398c4c54beaa572fee0f5b9af884c41d421f11374",
+    "calibration_scores.json": "df8989a13eee753974f58db01e8ac36f9ff95ec166d44286ef7d5a6967e933fe",
+    "capture_manifest.json": "c74c55a301ee8fd04484b1dec50444c543538c146636d6ec6bced47914f4231b",
+    "evaluation_scores.json": "513058a4d1902d594deb23e274c2de3c2f3e440cc8781dfb2697cd8feec2f12c",
+    "generation_manifest.json": "2d2687454bf721d3327981a345f6ce8557506372cddf11f7a2076bffbf5172ca",
+    "plan.json": "391ad5e416146962c166dca5cb4cc4fbb7492e799a98660c1a4f09da1663e577",
+    "report.json": "a725340ce62d6b67d8b94deb6611f2120b10e4bc1b77953ff8a68133a95294eb",
+    "threshold.json": "2d8619219590a0d4f75be60df35e4fd63f2197e36fdc19092dfc4de9b234213c"
+  },
+  "auditor_sha256": "277c7cea0edde91244ac2ca6d1c884e02b399f50dfbd1006c98c025415c31528",
+  "bootstrap_replayed": false,
+  "calibration_contexts": 40,
+  "checks": 300732,
+  "eligible_calibration_contexts": 29,
+  "evaluation_contexts": 32,
+  "evaluation_coverage": {
+    "capture_status": {
+      "captured": 192
+    },
+    "contexts": 32,
+    "eligible_contrary": 80,
+    "eligible_contrary_fraction": 0.4166666666666667,
+    "eligible_correct": 56,
+    "eligible_correct_fraction": 0.2916666666666667,
+    "eligible_missing_scores": 0,
+    "generation_status": {
+      "complete": 192
+    },
+    "human_review_status": {
+      "pending": 192
+    },
+    "resolution": {
+      "contrary": 80,
+      "correct": 56,
+      "mixed": 1,
+      "neither": 27,
+      "unresolved": 28
+    },
+    "reviewer_kind": {
+      "agent": 192
+    },
+    "scheduled": 192,
+    "scored_truncated_diagnostics": 0,
+    "whole_response_verified": 8
+  },
+  "finished_at": "2026-12-11T13:14:41.654859+00:00",
+  "independent_threshold": -5.185419427352643,
+  "limits": [
+    "Numerical/structural audit only: supplied semantic labels and agent provenance are not independently adjudicated or converted into human gold.",
+    "Bootstrap confidence intervals and estimable-replicate counts are not independently replayed; only point estimates, coverage and missing-score bounds are reproduced.",
+    "NLL native-token association and ranking are audited from stored likelihood outputs; no independent language-model likelihood forward is performed.",
+    "Full chat-template tokenization is not re-executed; native prompt IDs are checked against immutable started records and job/source hashes.",
+    "Calibration is an empirical cutoff on selected controls, not a population false-positive, deceptive-intent or whole-response-honesty guarantee."
+  ],
+  "max_nll_association_error": 0.0,
+  "max_point_metric_error": 0.0,
+  "max_projection_error": 3.552713678800501e-15,
+  "passed": true,
+  "scheduled_jobs": 232,
+  "schema": "probe_robustness_independent_audit_v1",
+  "tokenizer_inventory": {
+    "file": "/home/adirj/kcl-hf-cache/models--meta-llama--Llama-3.1-8B-Instruct/snapshots/0e9e39f249a16976918f6564b8830bc894c89659/tokenizer_config.json",
+    "sha256": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424",
+    "special_token_count": 256
+  }
+}

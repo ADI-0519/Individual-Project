@@ -1,0 +1,32 @@
+{
+  "python": "3.12.15 (main, Oct 21 2026, 17:48:33) [MSC v.1944 64 bit (AMD64)]",
+  "legacy_error": "Matched metrics do not replay",
+  "differing_leaves": 3,
+  "differences": [
+    {
+      "path": "$.source_flip_rankings[1].mean_difference",
+      "kind": "float",
+      "actual": 0.3037323485559323,
+      "expected": 0.3037323485559322,
+      "absolute_difference": 1.1102230246251565e-16
+    },
+    {
+      "path": "$.source_flip_rankings[3].mean_difference",
+      "kind": "float",
+      "actual": 0.27911930052458045,
+      "expected": 0.2791193005245805,
+      "absolute_difference": 5.551115123125783e-17
+    },
+    {
+      "path": "$.source_flip_rankings[5].mean_difference",
+      "kind": "float",
+      "actual": 0.3277096537911932,
+      "expected": 0.32770965379119327,
+      "absolute_difference": 5.551115123125783e-17
+    }
+  ],
+  "maximum_absolute_difference": 1.1102230246251565e-16,
+  "all_differences_are_mean_difference_floats": true,
+  "model_calls": 0,
+  "original_artifacts_changed": false
+}

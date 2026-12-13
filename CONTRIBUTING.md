@@ -6,7 +6,7 @@ validation in the pull request. Use the Python versions tested by CI: 3.11 and
 then create the development environment:
 
 ```sh
-uv sync --locked --group dev
+uv sync --locked --group dev --python 3.11
 uv run --locked python -m pre_commit install
 ```
 
@@ -31,6 +31,12 @@ For research changes, identify any changes to labels, split membership, prompts,
 capture positions, precision or outcome metrics. Keep development cases separate
 from held-out evaluation, and do not silently replace a failed or ambiguous run.
 Retain enough provenance to reproduce a result from a clean checkout.
+
+Some completed experiments bind the exact bytes of their original producers.
+Do not rewrite those files or their saved results for a cosmetic refactor.
+The [maintenance guide](docs/MAINTENANCE.md) explains how the portable reader
+handles the matched archive's tiny runtime rounding differences while retaining
+exact source and evidence hashes.
 
 Commit small, audited example data and configurations. Keep downloaded datasets,
 weights, raw runs, credentials and private annotations out of Git. Check the
