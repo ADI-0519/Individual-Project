@@ -30,9 +30,9 @@ jobs:
   tests:
     name: Offline tests (${{ matrix.os }}, Python ${{ matrix.python }})
     runs-on: ${{ matrix.os }}
-    # The last Windows suite passed after ~42 minutes, then hit the 45-minute
-    # ceiling during evidence replay. Retain every check and allow completion.
-    timeout-minutes: 60
+    # Recorded runs take 38-51 minutes before every archived replay completes.
+    # Keep the full cross-runtime checks instead of timing them out at the gate.
+    timeout-minutes: 90
     strategy:
       fail-fast: false
       matrix:
