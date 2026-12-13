@@ -8,6 +8,7 @@ import pytest
 
 from latent_probes import confound_aware_probe_fit as fit
 from latent_probes import confound_aware_source_qualification as qual
+from latent_probes.archived_matched_replay import replay_archive
 from latent_probes.contextual_claims import read_document
 from latent_probes.provided_fact_contract import canonical_bytes, digest
 from latent_probes.storage import file_sha256
@@ -51,7 +52,12 @@ class Tokenizer:
 
 @pytest.fixture(scope="module")
 def source_data():
-    bank, view, original = qual._baseline_inputs()
+    # Only archive loading uses the explicit portable reader. The frozen
+    # producer remains byte-identical, and the synthetic qualification tests
+    # still exercise the current runtime without global aggregation patches.
+    with pytest.MonkeyPatch.context() as patch:
+        patch.setattr(qual, "replay_baseline", replay_archive)
+        bank, view, original = qual._baseline_inputs()
     tokenizer = Tokenizer()
     prefixes = {row["prefix_id"]: row for row in view["prefixes"]}
     records, jobs_by_message = {}, {}

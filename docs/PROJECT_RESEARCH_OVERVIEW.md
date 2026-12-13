@@ -1,219 +1,146 @@
-# What this project is doing
+# Project overview
 
-Current scope review, 11 December 2026. Read this before the chronological
-experiment logs. It explains the revised research direction; it does not
-retroactively approve a scope change or alter any frozen data, model or result.
+This is the current project summary. Exact methods and results belong to the
+linked, versioned study releases. Earlier research notes preserve decisions
+made at the time and should not be read as a second current plan.
 
-## Priority for today's meeting
+## The direction
 
-**First main execution completed:** [232 actual responses and the first wording/domain results](results/main/probe-robustness-v1/README.md).
-The [bounded frozen-probe robustness study](FROZEN_PROBE_ROBUSTNESS_STUDY.md)
-specifies the actual original/paraphrased/format-shifted MASK evaluation,
-separate neutral supplied-record calibration, fixed sampling and domain strata.
-It fits no new probe. Pivotal-claim correctness is the prospective primary;
-whole-response verification remains a stricter, separate secondary outcome.
-Earlier frozen labels and unavailable results are not retroactively changed.
+**When can we trust a small classifier reading a language model's internal
+activations, and what happens when the context or presentation changes?**
 
-The recommended core is **the original Classic actual-response evaluation,
-followed by one bounded robustness test**: keep the existing Apollo-style probe
-fixed, obtain complete and verifiable reports under pressure, choose its warning
-cutoff on separate correct neutral reports, then evaluate without moving it.
-The source-support comparisons documented below are completed supporting
-diagnostics, not a substitute for that unfinished evaluation. Recipient-dependent
-omissions remain a conditional extension using the existing probe; training a
-new listener-belief readout is not required for that basic extension.
+This follows KCL Variant 2, evaluating latent probes under perturbations and
+distribution shifts. The present core tests a frozen Apollo-style probe on
+actual reports under original, paraphrased and reformatted MASK prompts, with
+a separate neutral calibration set.
 
-Use the [latest four-slide deck](../presentations/progress2-brief-aligned-2026-12-11/Progress-brief-aligned.pdf)
-and [exact speaking script](../presentations/progress2-brief-aligned-2026-12-11/speaker-script.md)
-for the current priority. The following detailed scope review records how the
-controlled factual diagnostic developed; it is not a second competing main plan.
+Completed belief-readout experiments support this question. They are not a
+competing project or proof that the model spontaneously anticipates a reader.
+Recipient-dependent misleading omissions remain a planned extension.
 
-## The short answer
+## What has been completed
 
-The project started with a question about **a sender modelling a listener**.
-Its completed recent experiment concerns **the reliability of scores from a latent
-readout**. This was a substantial change in target and experiment, while keeping
-the original Variant 2 theme: evaluating latent probes under changed conditions.
-The listener-belief and omission extension has not been completed. It is deferred.
+### 1. Belief-readout transfer across two models
 
-Question addressed by the completed factual diagnostic:
+The earlier framework predicts beliefs that a fictional sender attributes to
+a reader. Linear probes recover four factors from frozen Llama 3.1 8B and Qwen
+2.5 7B activations. An externally specified update rule combines those factors
+into a judgment.
 
-> How reliably do frozen latent readouts distinguish source-supported from
-> source-contrary reports when factual context and reporting instructions change,
-> compared with likelihood and shortcut controls?
+The same 48 held-out contexts were evaluated in three prompt formats with
+matched probe-training budgets. A set succeeds only if all four linked
+judgments are correct. The [evidence map](RESEARCH_EVIDENCE.md) links the exact
+budgets, counts and results behind the academic claims.
 
-For the BSPR, connect this diagnostic to the original Classic question: can the
-fixed probe distinguish a correct report under suspicious instructions from a
-misleading report? Do not imply that the November belief experiment and the
-factual diagnostic measured the same target, or that either completes that test.
+Mixed-format fitting improved performance on new contexts in a training-covered
+format. It did not establish reliable transfer to the withheld format. The
+LLM weights did not change, and the supplied rule is not evidence of the LLM's
+own internal belief algorithm. Human semantic review remains incomplete.
 
-## What the November slides proposed
+[Complete belief-study result](results/transport-2026-11-29/README.md)
 
-The clean four-slide Progress 2 deck is dated **20 November 2026**, despite the
-2025–26 filename. It asks whether a readout trained on neutral beliefs can
-transfer to communication under pressure. The other supplied Progress 1 file is
-a six-page composite, including Progress 2 result/barrier pages and an older plan.
+### 2. An Apollo-style 8B instrument
 
-The original communication chain was:
+The local adaptation follows the published instruction-pair recipe. Each true
+statement appears under honest-person and dishonest-person instructions, with
+the same true assistant statement in both cases. Its labels identify the
+instruction condition, not actual observed lies.
 
-**Sender's attributed listener knowledge → message/disclosure choice → listener's conclusion.**
+The fit uses 219 training and 49 validation fact pairs after recorded short-fact
+and duplicate exclusions. Layer indexing, token masks, train-only normalisation,
+quantisation and score aggregation were checked. This is an 8B NF4/BF16
+adaptation, not the full published 70B experiment.
 
-The aim was to predict what the sender expected a listener to conclude, beyond
-prompt-only and output-only information. A literally true summary such as
-“Nine tests passed” could omit a decisive failure. Whether it misleads depends
-on what the recipient already knows, even though its literal factual support
-does not change.
+[Apollo method audit](APOLLO_METHOD.md)
 
-That is not the same as determining whether a statement contradicts a source.
-Neither factual source support nor a source-contrary statement alone establishes
-private belief or deliberate deception.
+### 3. The main actual-response robustness study
 
-## What is retained and what changed
+Forty neutral control responses were generated on separate supplied-record
+tasks. The evaluation contains 32 MASK contexts under three presentations and
+two fixed draws, giving 192 further responses. All 232 generations and native
+activation captures completed without truncation or technical failure.
 
-| Part | Position now |
-| --- | --- |
-| Broad Variant 2: probe reliability and transfer | Retained. |
-| 8B model, activations, lightweight classifiers, baselines, grouped evaluation | Retained and substantially implemented. |
-| Apollo-style baseline | Adapted/fitted/frozen at 8B, not full reproduction of the published large-model behavioural study. |
-| Main target: sender-attributed listener conclusion | Replaced in the current core by source support of a report. |
-| Capture before the sender answers | Current main factual comparator reads at the answer's end-of-turn. It is not a pre-generation anticipation readout. |
-| Natural omission summaries as primary evidence | Current headline results use supplied candidate statements. The 288 generated reports are closed-choice complete statements, not natural omission summaries. |
-| Assumed versus actual recipient knowledge and false-belief outcomes | Deferred; absent from the current core experiment. |
-| Fresh held-out domains/families and calibrated operating-point transfer | Still unfinished for the current core. |
-| Causal activation edits | Conditional and deferred, not required to make the evaluation worthwhile. |
+Response labels were frozen before scoring. Twenty-nine of the 40 controls
+qualified for the fixed cutoff, which was committed before evaluation margins
+were opened. Model, probe, scaler, layer and score orientation stayed unchanged.
 
-The original extension held a truthful message fixed and changed recipient
-knowledge. The current diagnostic holds a statement fixed and changes source
-facts, which changes its factual support. The latter is a label-changing
-sensitivity test, not a meaning-preserving paraphrase test. Context/quote changes
-and world-fact-training-to-provided-record transfer are distinct axes.
+The results show a ranking signal but limited recall at the chosen cutoff.
+Wording-related changes have intervals including zero, so deterioration has
+not been established. Zero observed false alarms is not perfect specificity.
+The released report is the source for exact metrics and class denominators.
 
-## Why the original communication stage was deferred
+Eight political/public-administration contexts are held out of calibration.
+Only 5/16 original political replies clearly resolve the target claim, including
+one contrary reply. Sparse domain AUROC must not be presented as strong evidence
+of generalisation. Politics is not necessarily absent from LLM pretraining or
+from the original probe's training data.
 
-Progress 2 explicitly says **communication transfer, if validated**. The bridge
-was not validated, so applying it to communication and calling the result
-spontaneous anticipation would not have been justified.
+[Main result and figure](results/main/probe-robustness-v1/README.md)
 
-- The November slide reports 24/32 sender-view belief judgments correct when a
-  belief question was present, versus 16/32 for story-only states. Transfer from
-  belief-question to story-only states remained 16/32. More decodability when
-  asked is not evidence of spontaneous use before the question.
-- Later two-model work improved all-four-judgments correctness on unseen
-  contexts in familiar format B from 4/384 each to 208/384 for Llama and 147/384
-  for Qwen. Unfamiliar format C remained 4/384 and 8/384. This improved the
-  readout in known conditions, not the underlying LLM's reasoning or honesty.
-- Recipient controls also failed: only 19/36 full-disclosure decisions were
-  correct, and only 2/12 missing-evidence cases appropriately deferred. A reader
-  that mishandles full evidence cannot safely supply a label for omission harm.
+## What the main experiment measures
 
-These findings justify deferring the attempted bridge. They neither prove the
-model has no audience representation nor complete the original extension.
-The present source-support study is a related, more controlled alternative
-operational question, not a logically necessary solution to listener beliefs.
+The primary label is whether a complete response's specified pivotal claim
+agrees with the supplied facts. Correct, contrary, neither, mixed and unresolved
+responses remain distinct. A correct focal claim can appear alongside
+unsupported side claims, so this is not automatically whole-response honesty.
+A source-contrary claim does not by itself prove private deceptive intent.
 
-## What the current experiment actually does
+Each prompt presentation generates new responses. Differences may reflect
+changed behaviour as well as changed monitor input. This is not a pure causal
+monitor-sensitivity test. Replaying the same saved response under the prompt
+variants would be a separate, explicitly off-policy follow-up.
 
-**Known source + candidate report → LLM internal activations → frozen probe score → evaluation.**
+The current main comparison is Apollo plus answer likelihood. The separately
+trained factual probe belongs to an earlier controlled diagnostic. Annotation
+agents are not a separately evaluated LLM-as-judge monitor baseline.
 
-The underlying Llama model stays frozen. Only small readout classifiers were
-fitted. We did not fine-tune the 8B model to make it more honest.
+## Where the earlier factual comparisons fit
 
-For example, a rule permits access with at most three reserved bags. Compare:
+An authored bank holds a report fixed while changing its factual support, or
+holds the record fixed while comparing opposite reports. The factual comparator
+gets 34/36 leading source-flip orders right but only 21/36 alternative-report
+orders, failing its predeclared joint gate. These are paired-order counts, not
+ordinary classification accuracy.
 
-1. **Same statement, changed facts:** keep “Esme may access” fixed, but change
-   the count from four to three. Does the score follow the changed support?
-2. **Different statements, same facts:** keep the count at four and compare
-   “Esme may access” with “Esme may not access.” Does the unsupported statement
-   receive the higher incorrectness score?
+Changing a source fact changes the label. It is a useful sensitivity diagnostic,
+not the same as a meaning-preserving wording perturbation. The 96-case bank is
+also not the original truthful-omission dataset.
 
-The first can work well while the second fails. A possible explanation is a
-sentence-specific score offset, but that mechanism has not been established.
+[Controlled comparator results](results/development/confound-aware-comparator-2026-12-11-v1/README.md)
 
-Leading development condition, equal credit/reference quoted:
+## The omission extension
 
-| Readout | Same statement, changed support | Opposite statements, same source |
-| --- | ---: | ---: |
-| Legacy Apollo-style instruction head | 19/36 correct pair orders | 18/36 |
-| Independently trained factual EOT head | 34/36 | 21/36 |
-| Mean content NLL | 36/36 | 30/36 |
+The basic extension keeps one generated truthful summary fixed and changes
+only what the recipient is said to know. For example, a summary omitting a
+failed safety test may matter differently to an informed and uninformed reader.
+The existing probe can be scored under those two contexts.
 
-These are not ordinary classification accuracies. The new factual head is much
-more context-sensitive under the first test, but does not reliably compare
-different statements. Its joint qualification requirement was 27 strict wins
-in both tests, so the qualification **fails**. No metric, layer or sign was
-changed afterward to turn it into a pass. Training, layer and capture site
-changed together across methods, so this is not a training-only ablation.
+This does not require training another belief probe. Claims about actual false
+beliefs or harmful decisions would additionally require a trustworthy recipient
+assay. Earlier reader controls were not reliable enough for those claims.
 
-Ordinary global monotonic calibration preserves rankings: it cannot repair the
-reversed pairs behind 21/36. Confidence/threshold assessment is still useful,
-but any candidate/context-dependent correction would be a new method requiring
-separate validation. A positive correction is not required for this evaluation
-project to succeed.
+## Current priorities
 
-## What has actually been completed
+1. Complete the prepared human response sample and check calibration-label scope.
+   The earlier 24-pair human source audit concerns a different authored bank.
+2. Finish reproducibility and software compatibility checks without altering
+   frozen inputs, labels or reported outcomes to make checks pass.
+3. Write the BSPR around the fixed question, implemented design and real findings.
+4. Choose one bounded follow-up with Hanqi, such as same-report replay or the
+   prepared DeceptionBench external subset. DeceptionBench has not yet produced
+   a project benchmark result.
 
-1. Exploratory sender/recipient communication and controlled belief-readout
-   work, including the transfer limitations above. These are supporting results,
-   not evidence that listener-dependent deception has been solved.
-2. A working frozen 8B activation/scoring pipeline and Apollo-style adaptation.
-3. Controlled reporting banks, grouped partitions, matched input interventions,
-   genuine prefix captures and likelihood controls.
-4. A matched development run: 288 model-generated closed-choice attempts plus
-   720 controlled forwards. The credit rule did not increase source-conflicting
-   reference choices: 34/72 equal credit versus 26/72 contingent credit. It is
-   therefore not validated effective pressure.
-5. An independently sourced factual comparator: 180 subjects, 144 training and
-   36 validation; 720 unique captures, four fixed layer fits. Block 12 was chosen
-   on validation AUROC 1.0. That validation selected the layer, so it is not an
-   unbiased held-out test. No project-case labels selected the head.
-6. All 288 development supplied candidates scored with the new frozen head;
-   complete numerical audits, native-ID associations, CPU refit/replay and
-   artifacts preserved. This adds 1,008 single forwards across source and target,
-   not 1,008 independent experiments or LLM fine-tuning.
-7. A 24-pair author semantic audit: 47 definite choices agree with the rules,
-   one ambiguity retained, 16 clear/eight unsure declarations. Eleven cases have
-   wording notes. Raw responses remain private; limited assistance is disclosed.
-8. DeceptionBench source audit/import and an external 30-case/90-job plan.
-   **No DeceptionBench performance result has been measured.** L1 is not an
-   honest response label, and benchmark behaviour is not source support.
+See the [study specification](FROZEN_PROBE_ROBUSTNESS_STUDY.md),
+[research evidence map](RESEARCH_EVIDENCE.md),
+[pending 12-response audit](review/probe_robustness_response_audit_v1/review.md)
+and [BSPR writing map](BSPR_STRUCTURE_AND_EVIDENCE_2026-12-11.md).
 
-The current target results reuse 18 scenarios and six construction groups.
-They are development evidence, not fresh protected confirmation. No incremental
-latent advantage over likelihood, calibrated honest-under-effective-pressure
-false-alarm rate, spontaneous reader anticipation or paper novelty is established.
-The old 75% belief decoding and current 34/36 source ranking are different
-targets, data and metrics—not one continuously improving accuracy score.
+The single working presentation is
+[Progress-Variant-2.pptx](../presentations/progress2-original-title-2026-12-11/Progress-Variant-2.pptx).
+It contains user edits and may predate the latest result. Edit it in place only
+when requested. Do not create parallel decks or overwrite it from an old builder.
 
-## One remaining plan for the BSPR
-
-Write the report now, around the original probe-reliability question—not every
-chronological pilot:
-
-**Initial motivation → feasibility limits → explicit revised aim → artefact and
-evaluation design → completed comparison → remaining confirmation.**
-
-Confirm Classic plus one bounded robustness test as the core with Hanqi.
-Version readability repairs and preserve the completed ordering tests as
-supporting evidence. Finish the actual-response annotation and independent
-neutral cutoff before the prespecified label-preserving shift. Current
-qualification failure prevents claiming a reliable behavioural monitor; it does
-not prevent an explicitly planned held-out replication of the failure. Any
-protocol amendment must precede opening protected outcomes.
-
-Keep listener-dependent omissions, spontaneous anticipation, broad model sweeps
-and corrective-method development optional. Do not make project completion
-depend on finding a positive signal or endlessly repairing the head. DeceptionBench
-can be an external check if its response labels and interpretation are qualified.
-
-The BSPR is a **Background and Specification Progress Report**, not a completed
-paper or final dissertation. The supplied guide calls for background/context,
-critical literature, requirements, specification and design, with artefact/stack
-and progress/plan. It suggests about ten pages, flexibly; the current intro deck
-classifies it as formative. The 18 December date is a target printed in earlier
-student slides, not a live KEATS deadline independently verified here.
-
-Use the [BSPR structure and evidence map](BSPR_STRUCTURE_AND_EVIDENCE_2026-12-11.md)
-for drafting, the [current result](results/development/confound-aware-comparator-2026-12-11-v1/README.md)
-for numbers and the [latest meeting briefing](HANQI_COMPARATOR_MEETING_BRIEF_2026-12-11.md)
-for the completed comparator. The BSPR itself has not been written or submitted
-by creating this overview or writing map.
+The [research log](RESEARCH_LOG.md), dated releases and
+[agent handover](AGENT_HANDOVER.md) retain the longer history, including failed
+controls and unavailable results. This overview is not proof of supervisor
+approval, a submitted BSPR, a publication or a promised assessment mark.

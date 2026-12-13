@@ -2,6 +2,20 @@
 
 **Prepared: 13 December 2026, Europe/London.**
 
+**Maintenance update:** the user has subsequently authorised a code/documentation
+review and merge of the research branch into `main` once checks pass. The
+Python 3.12 matched-archive issue now has a scoped
+[portable reader](../src/latent_probes/archived_matched_replay.py), with exact
+artifact hashes and tightly bounded mean-only rounding checks. Both Python
+3.11 and 3.12 passed the 63 focused compatibility, qualification and audit
+tests. See [maintenance notes](MAINTENANCE.md),
+[the CV claim evidence map](RESEARCH_EVIDENCE.md) and
+[PR #3](https://github.com/ADI-0519/Individual-Project/pull/3) for current
+integration status. The older CI and branch descriptions below are the
+pre-maintenance snapshot, not instructions to repeat a resolved diagnosis or
+ignore the user's later merge authorisation. Human semantic validation is
+still pending and no experimental result has been changed.
+
 **Project:** Evaluating Latent Probes Under Perturbations and Distribution Shifts.
 
 **Student:** Aditya Ranjan, KCL individual project, 6CCSAPRJ; supervisor Dr Hanqi Yan.

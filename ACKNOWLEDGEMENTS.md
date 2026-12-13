@@ -1,17 +1,25 @@
-# Development provenance and research sources
+# Assistance and attribution
 
-Initial starter code, draft synthetic scenarios and documentation were generated with ChatGPT assistance on 18 November 2026. The user should review, understand, revise and validate the implementation, and record assistance as required by the module's actual policy. This starter is not a substitute for the student's independent research and evaluation.
+This supervised individual project uses AI assistance for code, literature
+review, draft scenarios, tests and documentation. The initial implementation
+was prepared with ChatGPT on 18 November 2026. Later agent-assisted reviews and
+experiments are identified in the research log and their saved records.
 
-No model weights, published probe weights, human-subject data or third-party repository code are bundled. The project is maintained in its public GitHub repository. The Apollo implementation is a smaller-model adaptation; it does not reproduce the paper's complete published experiment.
+The student is responsible for understanding the implementation, checking its
+results and disclosing assistance under the module's rules. Agent judgments
+are labelled as such. They are not human annotations or independent human
+approval, and this repository does not imply personal authorship of every
+generated line of code.
 
-On 22 November, AI agents assisted with literature review, synthetic-case semantic
-checking, execution infrastructure, integrity checks, tests and reporting tools.
-The independent semantic answers identify their reviewer as an agent. They do
-not represent human annotations, personal student authorship or independent
-human approval. The research log and saved protocols distinguish software tests,
-real model observations and the limits of their interpretation. The student
-remains responsible for understanding, evaluating and disclosing this assistance
-under the module's applicable policy.
+No language-model weights, credentials or private human-review exports are
+included. Small project-trained linear-probe artifacts are included where
+needed to reproduce published scores. They are not the authors' released 70B
+probe weights. The Apollo implementation is an 8B adaptation, not a reproduction
+of the complete published experiment.
+
+Third-party datasets and methods retain their own attribution and terms.
+The relevant protocols and result releases record their sources, revisions,
+licences and permitted interpretation.
 
 ## Methodological starting points
 

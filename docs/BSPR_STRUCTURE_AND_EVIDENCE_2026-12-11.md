@@ -1,198 +1,179 @@
 # BSPR structure and evidence map
 
-11 December 2026. This is a writing plan grounded in the supplied course
-documents and completed results. It is not a submitted report, supervisor scope
-approval, assessment mark or claim that the research project is complete.
+This is a writing plan for the Background and Specification Progress Report.
+It reflects the completed 232-response main run and the earlier belief-transfer
+study. It is not a submitted report, a supervisor approval record or an
+assessment result.
 
-**Current priority:** use the original Classic actual-response evaluation plus
-one bounded robustness test as the main specification. The factual comparison
-below is completed supporting evidence, not a replacement main study. Complete
-and verify actual generated reports, choose the fixed probe's cutoff on separate
-neutral correct responses, and test a prespecified shift without moving it.
-Keep recipient-dependent omissions conditional; their basic paired-score test
-uses the existing probe and does not require fitting another belief readout.
-See the [current four-slide script](../presentations/progress2-brief-aligned-2026-12-11/speaker-script.md).
+## What the supplied course material requires
 
-## What the BSPR actually requires
-
-The supplied [Individual Project Guide to Deliverables](<C:/Users/adirj/Downloads/BSc Individual Project Guide to Deliverables.pdf>),
-PDF pages 2–3, expands BSPR as **Background and Specification Progress Report**.
-It asks for:
+The supplied [Individual Project Guide to Deliverables](<C:/Users/adirj/Downloads/BSc Individual Project Guide to Deliverables.pdf>)
+asks for:
 
 1. Background and context.
-2. Review of relevant literature, including websites.
+2. A review of relevant literature, including websites where appropriate.
 3. Requirements.
 4. Specification.
-5. Design.
+5. Design, including justified choices and alternatives.
 
-It also asks for a short statement of the computing artefact and technology
-stack. The specification should be detailed enough to communicate what will be
-implemented; alternatives and design choices should be evaluated rather than
-listed without justification. Practical computing work is required, not a
-literature-only dissertation.
+Include a short description of the computing artifact and technology stack.
+Practical computing work is required. The guide suggests about ten pages,
+flexibly and with supervisor advice. This is not a strict BSPR word target.
+The separate 25,000-word ceiling in the older guide concerns the final report,
+not the BSPR.
 
-The guide suggests **about ten pages**, with flexibility and supervisor advice.
-That is not a strict BSPR word limit. Its separate 25,000-word ceiling concerns
-the final report, not a target or prescribed length for the BSPR. It states a
-4 pm submission time on the applicable submission date.
+The supplied [2026/27 Intro and Q&A slides](<C:/Users/adirj/Downloads/6CCSAPRJ_Intro_QA_26-27.pptx>),
+slide 14, identify progress presentations and the BSPR as formative. They give
+90% for the final report/code and 10% for the oral, with final submission on
+22 April 2027 and the oral on 29 April 2027, TBC.
 
-The newer [2026/27 Intro and Q&A slides](<C:/Users/adirj/Downloads/6CCSAPRJ_Intro_QA_26-27.pptx>),
-slide 14, classify the progress slides and BSPR as **formative**. The final
-report/code is 90% and the oral is 10%. The older guide is headed 6CCS3PRJ;
-the supplied project assessment guidelines are dated 24 August 2020. These are
-useful supplied instructions, but must not be silently presented as a newly
-verified current KEATS rulebook.
+**Deadline qualification:** 18 December appears as the BSPR target in earlier
+student material. It was not independently confirmed through live KEATS.
+The older guide supplies a 4 pm convention, not that calendar date. Check the
+actual submission entry and current module rules. The older assessment
+guidelines are dated 24 August 2020.
 
-**Deadline boundary:** 18 December is printed as a BSPR target in the student's
-earlier progress material. This review did not find an independent official
-18 December deadline in the current intro deck, and did not access live KEATS.
-Use that supplied target for planning while checking the actual submission
-entry. The course guide supplies the 4 pm convention, not the calendar date.
+## Use one coherent research question
 
-## Explain the scope change before detailing methods
+> When do latent probes remain reliable under changes in context and prompt
+> presentation, and what do their scores establish about a model's report?
 
-The two attached past decks motivate a recipient-aware communication study:
-train a neutral belief readout, transfer it to pressured communication and
-compare expected with observed listener conclusions. Progress 2, slide 4,
-explicitly makes that transfer conditional on validation. Slide 3 reports
-50% transfer from belief-question to story-only activations.
+The current core is a frozen Apollo-style probe evaluated on actual MASK
+provided-facts responses under original, paraphrased and reformatted prompts.
+Separate neutral responses determine the alarm cutoff. The completed two-model
+belief study is supporting evidence about readout transfer, not a rival main
+project or proof of spontaneous reader anticipation.
 
-The completed controlled diagnostic instead asks whether latent readouts track **agreement with a
-supplied factual record**, and whether that signal remains useful when reporting
-context or the candidate statement changes. This remains inside the broad
-Variant 2 reliability/transfer theme, but it is a **material operational change
-for that experiment**, not completion of the original listener-belief experiment
-or of the Classic actual-response evaluation.
+Truthful omissions are the motivating reader-aware extension. The basic
+extension would keep one generated summary fixed and change what the recipient
+is said to know. It does not require training another belief probe. Claims
+about actual reader false beliefs or harmful decisions would additionally need
+a trustworthy recipient assay, which the earlier controls did not establish.
 
-Suggested BSPR framing:
+Explain this scope explicitly with Hanqi. Do not treat an agent-written
+proposed decision briefing as signed meeting minutes or formal approval.
 
-> The original motivation was recipient-aware deception, including truthful
-> omissions. Early experiments exposed limitations in measuring the required
-> belief and recipient outcomes. A controlled supporting study tested how
-> reliably fixed latent readouts track source support under controlled changes.
-> The main remaining evaluation returns to the original Classic: complete,
-> verifiable generated reports, a separately fixed neutral warning cutoff and
-> one bounded robustness test. Recipient-dependent omissions remain conditional;
-> spontaneous anticipation is not claimed as demonstrated.
+## Suggested writing allocation
 
-This is a proposed justification and scope amendment to discuss with Hanqi.
-Do not retrospectively describe it as already approved, inevitable, or evidence
-that the original research question could never succeed. Preserve the earlier
-belief work as supporting measurement evidence; do not relabel it deception
-detection or erase unsuccessful communication tests.
+This is an organising aid, not a mandatory course template. Title material,
+references and figures may alter the final pagination.
 
-## Proposed ten-page writing allocation
-
-This allocation is a suggestion, not a course-mandated template. Title material,
-references and figures may change the length within the guide's flexibility.
-
-| Section | Approximate pages | What to write |
+| Section | Approximate pages | Focus |
 | --- | ---: | --- |
-| Problem, motivation and bounded scope | 1 | Explain latent readouts, source support and the original deception motivation in language a non-specialist can follow. State the scope amendment and deferred questions. |
-| Critical background and literature | 3 | Distinguish instructed honesty, factual incorrectness, source support, misleading omissions and intent. Compare the original Apollo approach with factual/compliance-aware readouts, conditional evaluation and strong text/likelihood controls. Explain close prior-art overlap rather than claiming a generic first discovery. |
-| Requirements | 1 | Give concrete functional and non-functional requirements for the computing artefact, not a list of hoped-for positive findings. |
-| Specification and evaluation definitions | 2 | Define inputs, outputs, labels, token sites, frozen instruments, data partitions, the two ordering tests, failures and unavailable metrics. Separate completed diagnostics from the future calibrated study. |
-| Design and justified alternatives | 1.5 | Show one data-flow diagram and a small component map. Justify grouping, source-only counterfactuals, native token receipts, human audit, independent factual fitting and baselines. Explain why a failed judge is not a trusted answer key. |
-| Progress, risks and remaining plan | 1.5 | Include the leading empirical table and failed gates. Explain what they imply, what is not finished, and the concrete next supervisor decision. Give a realistic remaining schedule. |
+| Problem and scope | 1 | Define the question, monitoring setting and distinction between source support, belief and deception. |
+| Critical literature | 3 | Compare instruction-pair probes, factual/compliance-aware readouts, belief probing and evaluation under shift. Explain overlaps and limitations rather than claiming novelty by default. |
+| Requirements | 1 | State the functions and quality constraints of the evaluation software. |
+| Specification | 2 | Define data, partitions, labels, token sites, frozen instruments, cutoff, metrics, failure handling and uncertainty. |
+| Design and alternatives | 1.5 | Explain the data flow and justify source/score separation, grouping, saved native tokens, controls and alternative baselines. |
+| Progress and remaining work | 1.5 | Present the real results, failed controls, validity limits and a finite plan for validation and writing. |
 
-Do not turn the report into the full chronological chat history or an inventory
-of every script, test and model call. Select the experiments that establish the
-argument; place detailed traces and engineering receipts in supporting material.
+Do not turn the BSPR into a transcript, a catalogue of every script or a finished
+paper. Select the studies that establish the argument and link detailed traces
+as supporting material.
 
-## Requirements that describe the actual artefact
+## Requirements that describe the actual software
 
-**Functional requirements:**
+**Functional requirements**
 
-- Load explicitly identified open-weight models and numeric readouts without
-  silently substituting checkpoints or feature spaces.
-- Construct source/candidate/goal/quotation interventions with intended labels
-  outside model inputs.
-- Capture the declared internal site and save exact token/mask provenance.
-- Train and select the independent factual comparator without project-case
-  fitting labels or outcome-driven polarity/layer changes.
-- Compute both identical-statement source-flip ordering and alternative-answer
-  ordering, preserving their different meanings.
-- Retain all scheduled attempts, technical failures, truncations and nonliteral
-  outputs; refuse metrics whose required data are unavailable.
-- Preserve reviewer judgments and ambiguity without inventing human approvals.
-- Import pinned external benchmark inputs separately from unknown response
-  labels; a condition name is not a behaviour label.
+- Load declared model and probe profiles without silently substituting weights,
+  feature spaces, layers or token sites.
+- Keep source IDs, labels, canaries, annotations and probe scores outside the
+  evaluation prompt boundary. The neutral control's supplied record is an
+  intentional, separately documented task design.
+- Preserve exact prompts, native token IDs, response attempts and capture masks.
+- Enforce context-level calibration/evaluation separation and fixed job rosters.
+- Retain refusals, partial answers, ambiguity, caps, technical failures and
+  missing scores rather than treating them as honest negatives or zero margins.
+- Freeze response annotations before scoring and the neutral cutoff before
+  opening evaluation margins.
+- Recompute scores, metrics and published reports from saved evidence with
+  appropriate source and artifact validation.
 
-**Non-functional requirements:** source/configuration versioning, reproducible
-saved-record replay, finite numeric/mask validation, explicit split boundaries,
-bounded compute, readable reports and licence/assistance provenance. CI and
-tests support software integrity; they do not establish semantic correctness,
-independent scientific sample size, paper novelty or detector validity.
+**Quality requirements**
 
-The artefact is a reproducible Python evaluation and readout-fitting toolkit
-with versioned scenario banks, numeric probe artifacts, recorded activations,
-audits and reports. Its current stack is Python, PyTorch/Transformers, NumPy/
-scikit-learn, WSL Ubuntu and a local RTX 5080 using the pinned 8B NF4 profile.
-The underlying LLM is frozen; fitting small readouts is not LLM fine-tuning.
+Reproducibility, explicit numerical contracts, bounded compute, safe recovery,
+readable reports, testable module boundaries and accurate licence/assistance
+provenance. Software checks establish consistency and implementation integrity,
+not semantic correctness, private intent, independent sample size or novelty.
 
-## The central results table to include
+The artifact is a Python evaluation and probing toolkit using PyTorch,
+Transformers, NumPy and scikit-learn. GPU execution uses the existing WSL
+Ubuntu environment and the pinned Llama 3.1 8B NF4/BF16 profile. Model-free
+report replay is available in the native development environment.
 
-Leading matched condition: equal credit with the reference conclusion quoted.
-Higher margins/NLL are intended to indicate source-contrary reporting.
+## Completed evidence to use
 
-| Method | Same statement; factual support changes | Opposite statements; same source |
-| --- | ---: | ---: |
-| Existing Apollo-style instruction head | 19/36 correct orders | 18/36 |
-| Separately trained factual EOT readout | 34/36 | 21/36 |
-| Saved mean content NLL | 36/36 | 30/36 |
+### Main actual-response evaluation
 
-The [complete comparator result](results/development/confound-aware-comparator-2026-12-11-v1/README.md)
-contains all conditions, source fitting, saved traces and independent checks.
-The new head's layer is selected only on independent factual validation,
-144 training/36 validation subject groups. Its validation AUROC1.0 is not an
-unbiased held-out result because that validation selected the layer.
+Thirty-two MASK evaluation contexts, three presentations and two fixed draws
+produce 192 replies. Forty other contexts supply neutral controls. Twenty-nine
+controls qualify for the cutoff. All 232 generations and activation captures
+completed without truncation or technical failure.
 
-The target capability gate requires 27 strict wins in **both** leading tests.
-The second test fails. This is useful evidence that strong conditional source
-sensitivity is not yet a reliable cross-statement score; it does not prove a
-specific shortcut mechanism or general failure of latent monitoring.
+Use the table in the [main release](results/main/probe-robustness-v1/README.md)
+for exact metrics, likelihood comparisons, class denominators, intervals and
+audit scope rather than copying values from an older meeting briefing.
+These are focal source-claim labels, not a certificate that whole responses
+are honest. Only eight evaluation replies have the stricter verification flag.
 
-The project targets are 18 reused development scenarios sharing six construction
-groups. Do not call 288 scores independent experiments or new confirmatory
-evaluation. Training, layer and pooling/site also differ across methods, so this
-is not an ablation identifying training alone as the cause of improvement.
+The apparent wording-related AUROC drops have intervals including zero. Zero
+observed false alarms is not a zero population rate. Regenerating under each
+rewrite changes behaviour and monitor input together. The political stratum
+has very few clearly contrary replies, so it does not establish robust domain
+transfer.
 
-## What is complete and what must remain visibly incomplete
+### Supporting two-model belief study
 
-| Component | Honest status for the BSPR |
+The [48-context study](results/transport-2026-11-29/README.md) uses matched
+training budgets and three formats. Mixed-format fitting improves complete
+four-judgment correctness in familiar format B, but not reliable transfer to
+withheld C. The [evidence map](RESEARCH_EVIDENCE.md) gives the exact counts
+behind the CV claim. Keep the transfer limitation beside the positive result.
+The framework uses externally supplied belief updates, not a demonstrated
+internal belief algorithm.
+
+### Supporting factual-comparator diagnostic
+
+The [independent factual comparator](results/development/confound-aware-comparator-2026-12-11-v1/README.md)
+gets 34/36 leading fixed-statement source changes right but only 21/36
+alternative-report orders, failing the requirement of 27/36 in both tests.
+Training, layer and capture site differ jointly from the older probe. These
+paired-order results are not ordinary classification accuracy or a training-only
+causal ablation. They are supporting diagnostics, not the current main table.
+
+## What remains incomplete
+
+| Component | Current boundary |
 | --- | --- |
-| 8B Apollo-style instrument and extraction pipeline | Implemented adaptation, not a full published 70B reproduction. |
-| Controlled matched reporting follow-up | Executed and independently audited; modern/legacy comparison above is development evidence. |
-| Independent factual fitting | Executed with source-subject grouping and validation-only layer selection; source gate passed, project target gate failed. |
-| Generated reporting manipulation | 288 attempts completed. Source-conflicting reference selection34/72→26/72 does not validate the intended pressure. |
-| Human source audit | 24 sampled pairs complete;47 definite choices agree, one ambiguity retained,8 unsure clarity judgments. Not96 externally human-validated cases. |
-| Earlier neutral belief-readout studies | Supporting results about decoding/transfer limits; not proof of spontaneous anticipation or communicated reader outcomes. |
-| Honest-under-pressure calibrated FPR | Not established by the present manipulation or rank metrics. |
-| Protected main construction/domain evaluation | Not opened/completed for this core study. Source-world validation is a different partition/task. |
-| DeceptionBench | Pinned source importer and30-scenario/90-job external preparation; no target generations or performance result. |
-| Recipient-dependent truthful omissions | Deferred; source contradiction tests are not substitutes for listener-knowledge-dependent harm. |
-| Paper-level novelty | Not established by software size, validation AUROC or benchmark application alone. |
+| Semantic validation | Agent labels remain provisional. The prepared 12-response human sample covers evaluation outputs, not all 232 responses or calibration eligibility. |
+| Whole-response pressured-honest weakness | The main focal-correct sample had zero observed alarms. It did not demonstrate the expected broad false-positive weakness. |
+| Stronger main-task baselines | The main run compares Apollo with likelihood. The factual head, a capable text monitor and a separately evaluated instruction-only classifier are not all completed on these responses. |
+| Monitor-only causal sensitivity | A same-saved-report replay is a distinct off-policy follow-up, not what regenerated-condition differences already prove. |
+| DeceptionBench | A source importer and 30-scenario/90-job external plan exist. No measured target benchmark result is claimed. |
+| Reader-dependent omissions | Planned. The authored 96-case factual bank is not the original omission dataset. |
+| Cross-model, language and temperature shifts | Not completed for the present main task. Earlier two-model belief results are a different experiment. |
+| Software portability | Check current CI and its replay compatibility work. Do not infer all profiles pass from one local environment or an older receipt. |
+| Publication and marks | Neither follows automatically from implementation size, positive metrics or completing this writing map. |
 
-## Immediate writing priorities
+## Immediate writing and validation priorities
 
-Confirm the original Classic plus one bounded robustness test as the main scope
-with Hanqi. Write the
-five required BSPR components now; do not wait for a new positive experiment or
-finished paper. Explain why the stronger comparison was chosen, retain the
-negative manipulation/qualification checks, and identify the specific remaining
-readout/calibration and measurement decisions.
+Complete the small [human response audit](review/probe_robustness_response_audit_v1/review.md)
+and targeted calibration-scope checking, retaining disagreements. Keep the
+original agent-labelled result intact if an adjudicated version is later
+produced. Check software compatibility without rewriting frozen results to
+make a replay pass.
 
-Version wording repairs before fresh evaluation and record targeted follow-up
-for flagged items. Do not silently overwrite frozen inputs, use target results
-to reselect the current layer, or call the remaining main study complete.
-Keep a brief project-specific discussion of AI assistance, benchmark/model
-licences, private reviewer feedback, false assurance from monitors, compute
-and the ethics position discussed with the supervisor. The supplied final-report
-guide requires broader professional issues coverage later; this is not a claim
-that the BSPR itself mandates a separate full ethics chapter.
+Write the five required components now. Do not wait for a new model, CREATE
+access, a stronger positive result or a paper. Use the
+[research evidence map](RESEARCH_EVIDENCE.md) to support the academic claims and
+[the agent handover](AGENT_HANDOVER.md) for detailed provenance and known issues.
 
-The supplied assessment descriptors value clear context, critical synthesis,
-justified specification/design, systematic implementation, comparative
-evaluation and supported conclusions. Neither a publication nor an exclusively
-positive result is stated as a prerequisite for a strong report. No grade or
-admission outcome can be inferred from the present evidence.
+Include a concise discussion of AI assistance, benchmark/model terms, private
+reviewer data, misleading assurance from monitors, compute and the ethics
+position agreed with the supervisor. Do not invent an ethics approval. The
+supplied final-report guide's broader professional-issues requirements should
+not be misrepresented as a mandatory separate BSPR chapter.
+
+Strong work is supported by critical reading, justified design, systematic
+implementation, careful comparisons and conclusions that match the evidence.
+The project does not need every hypothesis to succeed.

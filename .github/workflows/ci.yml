@@ -61,6 +61,8 @@ jobs:
         run: uv sync --locked --group dev
       - name: Run offline fixture tests with coverage
         run: uv run --locked python -m pytest tests -m "not model" --cov=latent_probes --cov-report=term-missing --cov-report=xml
+      - name: Verify main robustness results and reproduce the report without models
+        run: uv run --locked python scripts/check_probe_robustness_release.py
       - name: Replay every audited format-adaptation metric without models
         run: >-
           uv run --locked python docs/results/format-adaptation-2026-11-27/replay/replay.py replay

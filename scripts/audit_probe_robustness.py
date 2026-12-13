@@ -75,7 +75,15 @@ class Checks:
             )
             for index, (got, want) in enumerate(zip(actual, expected, strict=True)):
                 self.equal(got, want, f"{label}[{index}]")
-        elif type(expected) in {int, float}:
+        elif type(expected) is bool:
+            self.require(
+                type(actual) is bool and actual == expected, label + ": boolean discrepancy"
+            )
+        elif type(expected) is int:
+            self.require(
+                type(actual) is int and actual == expected, label + ": integer discrepancy"
+            )
+        elif type(expected) is float:
             self.require(
                 type(actual) in {int, float} and math.isfinite(actual), label + ": numeric type"
             )

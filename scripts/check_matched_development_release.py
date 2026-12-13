@@ -8,8 +8,8 @@ from pathlib import Path
 from audit_matched_development import audit, load, same
 from check_behavioral_specificity_sdist import check_archive
 
+from latent_probes.archived_matched_replay import replay_archive as replay_run
 from latent_probes.matched_reporting_behaviour import replay
-from latent_probes.matched_reporting_run import replay_run
 from latent_probes.sampled_source_audit import verify_packet
 
 ROOT = Path(__file__).resolve().parents[1]
